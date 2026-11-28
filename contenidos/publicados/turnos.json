@@ -94,5 +94,21 @@
       "hora_recomendada_utc": "2026-11-28T15:00:00+00:00",
       "programado_utc": "2026-11-28T15:00:00Z"
     }
+  },
+  "2026-11-28-tarde": {
+    "es": {
+      "guion": "dientes-de-leche-3d",
+      "firma": "die_hook>die_jaw>die_count>die_roots>die_push>die_enamel>die_cavity>die_norepair>die_shark>die_outro",
+      "video_id": "V97fULjPylM",
+      "hora_recomendada_utc": "2026-11-28T22:00:00+00:00",
+      "programado_utc": "2026-11-28T22:00:00Z"
+    },
+    "en": {
+      "guion": "baby-teeth-3d",
+      "firma": "die_hook>die_jaw>die_count>die_roots>die_push>die_enamel>die_cavity>die_norepair>die_shark>die_outro",
+      "video_id": "j1sndfxLG8s",
+      "hora_recomendada_utc": "2026-11-28T22:00:00+00:00",
+      "programado_utc": "2026-11-28T22:00:00Z"
+    }
   }
 }
