@@ -110,5 +110,23 @@
       "hora_recomendada_utc": "2026-11-28T22:00:00+00:00",
       "programado_utc": "2026-11-28T22:00:00Z"
     }
+  },
+  "2026-11-28-carrusel": {
+    "es": {
+      "guion": "001-rayo",
+      "facebook_post_id": "1434853879715110_122106892779557238",
+      "instagram_id": "18111127655257703",
+      "instagram_error": "",
+      "hora_recomendada_utc": "2026-11-28T17:00:00+00:00"
+    }
+  },
+  "2026-11-28-imagen": {
+    "es": {
+      "guion": "001-gps-4-satelites",
+      "facebook_post_id": "1434853879715110_122106893271557238",
+      "instagram_id": "17980162712935764",
+      "instagram_error": "",
+      "hora_recomendada_utc": "2026-11-29T00:00:00+00:00"
+    }
   }
 }
