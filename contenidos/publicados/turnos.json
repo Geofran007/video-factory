@@ -160,5 +160,21 @@
       "hora_recomendada_utc": "2026-11-29T22:00:00+00:00",
       "programado_utc": "2026-11-29T22:00:00Z"
     }
+  },
+  "2026-11-30-manana": {
+    "es": {
+      "guion": "rayas-de-las-cebras-3d",
+      "firma": "ceb_hook>ceb_unique>ceb_skin>ceb_ideas>ceb_flies>ceb_miss>ceb_africa>ceb_family>ceb_experiment>ceb_outro",
+      "video_id": "rtZhddm7ITk",
+      "hora_recomendada_utc": "2026-11-30T14:00:00+00:00",
+      "programado_utc": "2026-11-30T14:00:00Z"
+    },
+    "en": {
+      "guion": "zebra-stripes-3d",
+      "firma": "ceb_hook>ceb_unique>ceb_skin>ceb_ideas>ceb_flies>ceb_miss>ceb_africa>ceb_family>ceb_experiment>ceb_outro",
+      "video_id": "0Mv0c1GFSb8",
+      "hora_recomendada_utc": "2026-11-30T14:00:00+00:00",
+      "programado_utc": "2026-11-30T14:00:00Z"
+    }
   }
 }
