@@ -128,5 +128,21 @@
       "instagram_error": "",
       "hora_recomendada_utc": "2026-11-29T00:00:00+00:00"
     }
+  },
+  "2026-11-29-manana": {
+    "es": {
+      "guion": "sin-luna-3d",
+      "firma": "luna_hook>sl_vanish>sl_fade>sl_tide_pull>sl_tide_none>sl_coral_sync>lun_tilt>sl_wobble>sl_stars>lun_outro",
+      "video_id": "Dxw4DtSQ-fM",
+      "hora_recomendada_utc": "2026-11-29T14:00:00+00:00",
+      "programado_utc": "2026-11-29T14:00:00Z"
+    },
+    "en": {
+      "guion": "no-moon-3d",
+      "firma": "luna_hook>sl_vanish>sl_fade>sl_tide_pull>sl_tide_none>sl_coral_sync>lun_tilt>sl_wobble>sl_stars>lun_outro",
+      "video_id": "nY-B25ITDSs",
+      "hora_recomendada_utc": "2026-11-29T14:00:00+00:00",
+      "programado_utc": "2026-11-29T14:00:00Z"
+    }
   }
 }
