@@ -176,5 +176,23 @@
       "hora_recomendada_utc": "2026-11-30T14:00:00+00:00",
       "programado_utc": "2026-11-30T14:00:00Z"
     }
+  },
+  "2026-11-29-carrusel": {
+    "es": {
+      "guion": "002-corazon",
+      "facebook_post_id": "1434853879715110_122107970685557238",
+      "instagram_id": "18107796773635488",
+      "instagram_error": "",
+      "hora_recomendada_utc": "2026-11-29T17:00:00+00:00"
+    }
+  },
+  "2026-11-29-imagen": {
+    "es": {
+      "guion": "002-huracan-26-grados",
+      "facebook_post_id": "1434853879715110_122107971375557238",
+      "instagram_id": "18122245388045810",
+      "instagram_error": "",
+      "hora_recomendada_utc": "2026-11-30T00:00:00+00:00"
+    }
   }
 }
