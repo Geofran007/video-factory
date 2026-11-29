@@ -144,5 +144,21 @@
       "hora_recomendada_utc": "2026-11-29T14:00:00+00:00",
       "programado_utc": "2026-11-29T14:00:00Z"
     }
+  },
+  "2026-11-29-tarde": {
+    "es": {
+      "guion": "como-vuela-un-cohete-3d",
+      "firma": "coh_hook>coh_balloon>coh_newton>coh_vacuum>coh_tanks>coh_mass>coh_stages>coh_orbit>coh_land>coh_outro",
+      "video_id": "mvyt0AuJT3k",
+      "hora_recomendada_utc": "2026-11-29T22:00:00+00:00",
+      "programado_utc": "2026-11-29T22:00:00Z"
+    },
+    "en": {
+      "guion": "how-rockets-fly-3d",
+      "firma": "coh_hook>coh_balloon>coh_newton>coh_vacuum>coh_tanks>coh_mass>coh_stages>coh_orbit>coh_land>coh_outro",
+      "video_id": "N3ofxnyDURo",
+      "hora_recomendada_utc": "2026-11-29T22:00:00+00:00",
+      "programado_utc": "2026-11-29T22:00:00Z"
+    }
   }
 }
