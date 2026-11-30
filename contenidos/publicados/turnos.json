@@ -194,5 +194,21 @@
       "instagram_error": "",
       "hora_recomendada_utc": "2026-11-30T00:00:00+00:00"
     }
+  },
+  "2026-11-30-tarde": {
+    "es": {
+      "guion": "arboles-hechos-de-aire-3d",
+      "firma": "arb_hook>arb_question>arb_pot>arb_leaf>arb_photo>arb_carbon>arb_water>arb_rings>arb_hyperion>arb_outro",
+      "video_id": "X5OKMZQn84c",
+      "hora_recomendada_utc": "2026-11-30T22:00:00+00:00",
+      "programado_utc": "2026-11-30T22:00:00Z"
+    },
+    "en": {
+      "guion": "trees-made-of-air-3d",
+      "firma": "arb_hook>arb_question>arb_pot>arb_leaf>arb_photo>arb_carbon>arb_water>arb_rings>arb_hyperion>arb_outro",
+      "video_id": "CSR9LTT2EVQ",
+      "hora_recomendada_utc": "2026-11-30T22:00:00+00:00",
+      "programado_utc": "2026-11-30T22:00:00Z"
+    }
   }
 }

@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "1378863064186571",
+  "facebook_programado_unix": "1796076000",
+  "instagram_media_id": "",
+  "instagram_error": "Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿De dónde sacan su peso los árboles? 🌳",
+  "job_id": "20261130-002302-3cfd04",
+  "sent_at": "2026-11-30T00:34:37+00:00"
+}
