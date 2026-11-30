@@ -210,5 +210,14 @@
       "hora_recomendada_utc": "2026-11-30T22:00:00+00:00",
       "programado_utc": "2026-11-30T22:00:00Z"
     }
+  },
+  "2026-11-30-carrusel": {
+    "es": {
+      "guion": "003-colibries",
+      "facebook_post_id": "1434853879715110_122108768721557238",
+      "instagram_id": "17918163621560834",
+      "instagram_error": "",
+      "hora_recomendada_utc": "2026-11-30T17:00:00+00:00"
+    }
   }
 }
