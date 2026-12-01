@@ -219,5 +219,21 @@
       "instagram_error": "",
       "hora_recomendada_utc": "2026-11-30T17:00:00+00:00"
     }
+  },
+  "2026-12-01-manana": {
+    "es": {
+      "guion": "pulpo-3d",
+      "firma": "pul_hook>pul_hearts>pul_blue>pul_swim>pul_brain>pul_camo>pul_squeeze>pul_ink>pul_taste>pul_outro",
+      "video_id": "8hdsLCh9L-8",
+      "hora_recomendada_utc": "2026-12-01T14:00:00+00:00",
+      "programado_utc": "2026-12-01T14:00:00Z"
+    },
+    "en": {
+      "guion": "octopus-3d",
+      "firma": "pul_hook>pul_hearts>pul_blue>pul_swim>pul_brain>pul_camo>pul_squeeze>pul_ink>pul_taste>pul_outro",
+      "video_id": "4QiX-QWVhkA",
+      "hora_recomendada_utc": "2026-12-01T14:00:00+00:00",
+      "programado_utc": "2026-12-01T14:00:00Z"
+    }
   }
 }
