@@ -235,5 +235,21 @@
       "hora_recomendada_utc": "2026-12-01T14:00:00+00:00",
       "programado_utc": "2026-12-01T14:00:00Z"
     }
+  },
+  "2026-12-02-manana": {
+    "es": {
+      "guion": "cielo-azul-3d",
+      "firma": "cielo_hook>cielo_prism>cielo_molecules>cielo_scatter>cielo_everywhere>cielo_violet>cielo_sunset>cielo_moon>cielo_outro",
+      "video_id": "lPg_35W3gg4",
+      "hora_recomendada_utc": "2026-12-02T14:00:00+00:00",
+      "programado_utc": "2026-12-02T14:00:00Z"
+    },
+    "en": {
+      "guion": "blue-sky-3d",
+      "firma": "cielo_hook>cielo_prism>cielo_molecules>cielo_scatter>cielo_everywhere>cielo_violet>cielo_sunset>cielo_moon>cielo_outro",
+      "video_id": "l3emtKKsZsg",
+      "hora_recomendada_utc": "2026-12-02T14:00:00+00:00",
+      "programado_utc": "2026-12-02T14:00:00Z"
+    }
   }
 }
