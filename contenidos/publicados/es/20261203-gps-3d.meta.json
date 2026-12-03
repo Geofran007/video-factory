@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "1918492209137339",
+  "facebook_programado_unix": "1796306400",
+  "instagram_media_id": "",
+  "instagram_error": "Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿Cómo sabe tu celular dónde estás? 📍🛰️",
+  "job_id": "20261203-022803-a2b150",
+  "sent_at": "2026-12-03T02:42:51+00:00"
+}

@@ -251,5 +251,21 @@
       "hora_recomendada_utc": "2026-12-02T14:00:00+00:00",
       "programado_utc": "2026-12-02T14:00:00Z"
     }
+  },
+  "2026-12-03-manana": {
+    "es": {
+      "guion": "gps-3d",
+      "firma": "gps_hook>gps_sats>gps_clock>gps_listen>gps_distance>gps_spheres>gps_four>gps_micro>gps_relativity>gps_outro",
+      "video_id": "ZsH-vop4paU",
+      "hora_recomendada_utc": "2026-12-03T14:00:00+00:00",
+      "programado_utc": "2026-12-03T14:00:00Z"
+    },
+    "en": {
+      "guion": "gps-3d",
+      "firma": "gps_hook>gps_sats>gps_clock>gps_listen>gps_distance>gps_spheres>gps_four>gps_micro>gps_relativity>gps_outro",
+      "video_id": "pxAAVEsHa1U",
+      "hora_recomendada_utc": "2026-12-03T14:00:00+00:00",
+      "programado_utc": "2026-12-03T14:00:00Z"
+    }
   }
 }
