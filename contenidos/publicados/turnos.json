@@ -342,5 +342,14 @@
       "hora_recomendada_utc": "2026-12-05T14:00:00+00:00",
       "programado_utc": "2026-12-05T14:00:00Z"
     }
+  },
+  "2026-12-05-carrusel": {
+    "es": {
+      "guion": "005-pulpo",
+      "facebook_post_id": "1434853879715110_122111836479557238",
+      "instagram_id": "18091754501301114",
+      "instagram_error": "",
+      "hora_recomendada_utc": "2026-12-05T17:00:00+00:00"
+    }
   }
 }
