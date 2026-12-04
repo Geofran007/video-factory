@@ -267,5 +267,32 @@
       "hora_recomendada_utc": "2026-12-03T14:00:00+00:00",
       "programado_utc": "2026-12-03T14:00:00Z"
     }
+  },
+  "2026-12-03-imagen": {
+    "es": {
+      "guion": "003-tsunami-avion",
+      "facebook_post_id": "1434853879715110_122111671935557238",
+      "instagram_id": "18125876402002898",
+      "instagram_error": "",
+      "hora_recomendada_utc": "2026-12-04T00:00:00+00:00"
+    }
+  },
+  "2026-12-04-carrusel": {
+    "es": {
+      "guion": "004-volcanes",
+      "facebook_post_id": "1434853879715110_122111672337557238",
+      "instagram_id": "18017871704969368",
+      "instagram_error": "",
+      "hora_recomendada_utc": "2026-12-04T17:00:00+00:00"
+    }
+  },
+  "2026-12-04-imagen": {
+    "es": {
+      "guion": "004-abejas-cera",
+      "facebook_post_id": "1434853879715110_122111672781557238",
+      "instagram_id": "17921816913496644",
+      "instagram_error": "",
+      "hora_recomendada_utc": "2026-12-05T00:00:00+00:00"
+    }
   }
 }
