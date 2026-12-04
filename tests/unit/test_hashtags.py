@@ -11,7 +11,7 @@ QUEUED = sorted(p for d in ("cola", "largos") for p in (ROOT / "contenidos" / d)
 
 
 def test_long_moon_video_gets_space_tags():
-    c = VideoContent.model_validate_json(next((ROOT / "contenidos/largos/en").glob("001-*.json")).read_text(encoding="utf-8"))
+    c = VideoContent.model_validate_json((ROOT / "contenidos/publicados/en/20261127-what-if-the-moon-vanished.json").read_text(encoding="utf-8"))
     tags = choose(c)
     assert len(tags) == 5 and tags[1] == "#science" and "#space" in tags[:3]
     assert "#shorts" not in tags and "#curiousleo" not in tags

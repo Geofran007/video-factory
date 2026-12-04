@@ -7,6 +7,7 @@ name: Publicar imágenes
 on:
   schedule:
     - cron: "37 */2 * * *"
+    - cron: "7 1-23/2 * * *"   # dos horarios: GitHub a veces descarta muchas ejecuciones programadas
   workflow_dispatch:
     inputs:
       modo:

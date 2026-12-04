@@ -59,14 +59,17 @@ def caption(card: dict) -> str:
 
 
 def slots_now(canal: str, cfg: dict, now: dt.datetime) -> list[tuple[str, str, dt.datetime]]:
-    """Turnos de imágenes que tocan (tipo, turno, hora UTC): desde 3 h antes hasta 6 h después de su hora local."""
+    """Turnos de imágenes que tocan (tipo, turno, hora UTC): desde horizonte_h antes (Facebook los deja programados)
+    hasta 6 h después de su hora local. GitHub a veces corre el workflow una sola vez al día, así que cada ejecución
+    adelanta los turnos de las próximas horas."""
+    ahead = dt.timedelta(hours=cfg.get("horizonte_h", 3))
     out = []
     for p in cfg["publicaciones"]:
-        for offset in (-1, 0, 1):
+        for offset in (-1, 0, 1, 2):
             day = (now + dt.timedelta(days=offset)).date().isoformat()
             local = dt.datetime.fromisoformat(f"{day}T{p['hora']}:00").replace(tzinfo=turnos.ZoneInfo(cfg["zonas"][canal]))
             when = local.astimezone(dt.timezone.utc)
-            if when - dt.timedelta(hours=3) <= now <= when + dt.timedelta(hours=6):
+            if when - ahead <= now <= when + dt.timedelta(hours=6):
                 out.append((p["tipo"], f"{day}-{p['tipo']}", when))
     return sorted(out, key=lambda x: x[2])
 

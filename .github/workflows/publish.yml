@@ -8,6 +8,7 @@ name: Publicar en YouTube
 on:
   schedule:
     - cron: "17 */3 * * *"   # en un minuto poco usado: las horas en punto son las que más se retrasan
+    - cron: "47 1-23/3 * * *"   # un segundo horario: GitHub a veces descarta muchas ejecuciones programadas
   workflow_dispatch:
     inputs:
       canales:
@@ -151,21 +152,37 @@ jobs:
           CANALES_TURNO: ${{ steps.cola.outputs.canales }}
           # "si" = YouTube hace público el video a la hora del turno. Sin la variable, queda privado.
           YT_PROGRAMAR: ${{ vars.YT_PROGRAMAR }}
+        # GitHub a veces dispara este workflow una sola vez al día: cada ejecución programada llena, uno tras otro,
+        # todos los turnos pendientes de las próximas horas (config/horarios.json → horizonte_h), con YouTube y
+        # Facebook programados a su hora. Tope: 3 turnos (6 subidas), por la cuota diaria de la API de YouTube.
         run: |
-          case "$CANALES" in ambos) list="es en" ;; *) list="$CANALES" ;; esac
-          extra=(); [ "$PRUEBA" = "true" ] && extra=(--dry-run)
-          if [ "$FORMATO" = "largo" ]; then extra+=(--largo); fi
-          if [ -n "$CANALES_TURNO" ]; then list="$CANALES_TURNO"; fi
-          status=0
-          for c in $list; do
-            echo "::group::Canal $c"
-            g=GUION_${c^^}; sel=(); [ -n "${!g}" ] && sel=(--guion "${!g}")
-            TIKTOK_NEW_TOKEN_FILE="$RUNNER_TEMP/tiktok_$c.txt"               python scripts/publish_queue.py --canal "$c" --visibility "$VISIBILIDAD" "${extra[@]}" "${sel[@]}" || status=1
-            echo "::endgroup::"
-            # El inglés se basa en el español: si este falla, ambos se reintentan juntos en el siguiente intento.
-            if [ $status -ne 0 ]; then break; fi
+          start=$(date +%s); hechos=0
+          while :; do
+            case "$CANALES" in ambos) list="es en" ;; *) list="$CANALES" ;; esac
+            extra=(); [ "$PRUEBA" = "true" ] && extra=(--dry-run)
+            if [ "$FORMATO" = "largo" ]; then extra+=(--largo); fi
+            if [ -n "$CANALES_TURNO" ]; then list="$CANALES_TURNO"; fi
+            echo "=== Turno ${PUBLISH_SLOT}: $list ($FORMATO)"
+            status=0
+            for c in $list; do
+              echo "::group::Canal $c"
+              g=GUION_${c^^}; sel=(); [ -n "${!g}" ] && sel=(--guion "${!g}")
+              TIKTOK_NEW_TOKEN_FILE="$RUNNER_TEMP/tiktok_$c.txt"               python scripts/publish_queue.py --canal "$c" --visibility "$VISIBILIDAD" "${extra[@]}" "${sel[@]}" || status=1
+              echo "::endgroup::"
+              # El inglés se basa en el español: si este falla, ambos se reintentan juntos en el siguiente intento.
+              if [ $status -ne 0 ]; then break; fi
+            done
+            hechos=$((hechos + 1))
+            # Solo las ejecuciones programadas siguen con el siguiente turno; se para ante un fallo, al tope o tras 3 h.
+            [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ $status -eq 0 ] && [ $hechos -lt 3 ] || exit $status
+            [ $(( $(date +%s) - start )) -lt 10800 ] || exit 0
+            python3 scripts/turnos.py > "$RUNNER_TEMP/turno.txt"
+            PUBLISH_SLOT=$(sed -n 's/^turno=//p' "$RUNNER_TEMP/turno.txt")
+            CANALES_TURNO=$(sed -n 's/^canales=//p' "$RUNNER_TEMP/turno.txt")
+            FORMATO=$(sed -n 's/^formato=//p' "$RUNNER_TEMP/turno.txt")
+            [ -n "$PUBLISH_SLOT" ] || exit 0
+            export PUBLISH_SLOT
           done
-          exit $status
 
       # TikTok cambia el refresh token en cada uso: se guarda el nuevo como secreto (necesita GH_SECRETS_TOKEN,
       # un token de GitHub con permiso "Secrets: read and write" solo para este repositorio).

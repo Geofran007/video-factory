@@ -116,3 +116,20 @@ def test_long_slot_needs_more_margin():
 def test_three_long_slots_per_week():
     week = [dt.date(2026, 11, 30) + dt.timedelta(days=i) for i in range(7)]
     assert [turnos.DAYS[d.weekday()] for d in week if turnos.DAYS[d.weekday()] in LONG["largos"]["dias"]] == ["martes", "jueves", "sabado"]
+
+
+def test_one_run_a_day_keeps_every_slot():
+    # GitHub llegó a disparar el workflow una vez al día a horas distintas: con 36 h de horizonte y hasta
+    # 3 turnos por ejecución (como en publish.yml) no se pierde ningún turno de Shorts ni de largos.
+    cfg = {**CFG, "horizonte_h": 36, "largos": {"dias": ["martes", "jueves", "sabado"], "hora": "10:00", "margen_min": 240}}
+    ledger = {}
+    for run in ("2026-11-30T13:48", "2026-12-01T05:50", "2026-12-02T02:42", "2026-12-03T02:26", "2026-12-04T03:10",
+                "2026-12-05T01:00", "2026-12-05T23:30"):
+        for _ in range(3):
+            slot, due = turnos.next_slot(at(run), cfg, ledger, BOTH, BOTH)
+            if not slot:
+                break
+            ledger[slot] = {c: {} for c in due}
+    days = [f"2026-12-0{d}" for d in range(2, 7)]
+    assert all(f"{d}-{n}" in ledger for d in days for n in ("manana", "tarde"))
+    assert {"2026-12-03-largo", "2026-12-05-largo"} <= set(ledger)

@@ -88,6 +88,15 @@ def test_daily_slot_window():
     assert carrusel.slots_now("es", cfg, at("2026-11-28T08:00")) == []  # 3:00 en Ecuador: nada pendiente
 
 
+def test_slots_ahead_when_runs_are_rare():
+    # Con horizonte de 36 h, una sola ejecución deja programados los turnos de hoy y de mañana en Facebook.
+    cfg = {"publicaciones": [{"tipo": "carrusel", "hora": "12:00"}, {"tipo": "imagen", "hora": "19:00"}],
+           "zonas": {"es": "America/Guayaquil"}, "horizonte_h": 36}
+    now = dt.datetime(2026, 12, 3, 2, 26, tzinfo=dt.timezone.utc)  # 21:26 del 2/12 en Ecuador
+    assert [s[1] for s in carrusel.slots_now("es", cfg, now)] == [
+        "2026-12-02-imagen", "2026-12-03-carrusel", "2026-12-03-imagen"]
+
+
 def test_single_image_goes_to_instagram_without_carousel(tmp_path, env):
     s = Fake()
     res = MetaCarousel("es", session=s, sleep=lambda _: None).publish_carousel(imgs(tmp_path, 1), "hola")
