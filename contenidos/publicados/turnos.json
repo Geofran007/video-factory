@@ -294,5 +294,53 @@
       "instagram_error": "",
       "hora_recomendada_utc": "2026-12-05T00:00:00+00:00"
     }
+  },
+  "2026-12-04-manana": {
+    "es": {
+      "guion": "huracanes-3d",
+      "firma": "hur_hook>hur_warm>hur_rise>hur_pull>hur_spin>hur_eye>hur_cat5>hur_land>hur_equator>hur_outro",
+      "video_id": "smatahC5hW4",
+      "hora_recomendada_utc": "2026-12-04T14:00:00+00:00",
+      "programado_utc": "2026-12-04T14:00:00Z"
+    },
+    "en": {
+      "guion": "hurricanes-3d",
+      "firma": "hur_hook>hur_warm>hur_rise>hur_pull>hur_spin>hur_eye>hur_cat5>hur_land>hur_equator>hur_outro",
+      "video_id": "MzE1GU-Hl54",
+      "hora_recomendada_utc": "2026-12-04T14:00:00+00:00",
+      "programado_utc": "2026-12-04T14:00:00Z"
+    }
+  },
+  "2026-12-04-tarde": {
+    "es": {
+      "guion": "brujula-3d",
+      "firma": "ima_hook>ima_magnet>ima_domains>ima_poles>ima_core>ima_north>ima_moving>ima_animals>ima_flip>ima_outro",
+      "video_id": "Ogcbf48brRc",
+      "hora_recomendada_utc": "2026-12-04T22:00:00+00:00",
+      "programado_utc": "2026-12-04T22:00:00Z"
+    },
+    "en": {
+      "guion": "compass-3d",
+      "firma": "ima_hook>ima_magnet>ima_domains>ima_poles>ima_core>ima_north>ima_moving>ima_animals>ima_flip>ima_outro",
+      "video_id": "9DUmMQeEtZQ",
+      "hora_recomendada_utc": "2026-12-04T22:00:00+00:00",
+      "programado_utc": "2026-12-04T22:00:00Z"
+    }
+  },
+  "2026-12-05-manana": {
+    "es": {
+      "guion": "arcoiris-3d",
+      "firma": "arco_hook>arco_recipe>arco_drop>arco_split>arco_many>arco_cone>arco_circle>arco_double>arco_yours>arco_outro",
+      "video_id": "HNPiH4qVUQg",
+      "hora_recomendada_utc": "2026-12-05T14:00:00+00:00",
+      "programado_utc": "2026-12-05T14:00:00Z"
+    },
+    "en": {
+      "guion": "rainbow-3d",
+      "firma": "arco_hook>arco_recipe>arco_drop>arco_split>arco_many>arco_cone>arco_circle>arco_double>arco_yours>arco_outro",
+      "video_id": "bgiDCuopdbc",
+      "hora_recomendada_utc": "2026-12-05T14:00:00+00:00",
+      "programado_utc": "2026-12-05T14:00:00Z"
+    }
   }
 }

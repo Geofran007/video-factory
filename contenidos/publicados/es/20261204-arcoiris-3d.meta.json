@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "1002546709116667",
+  "facebook_programado_unix": "1796479200",
+  "instagram_media_id": "",
+  "instagram_error": "Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿Cómo se forma el arcoíris? 🌈",
+  "job_id": "20261204-051917-2e60d0",
+  "sent_at": "2026-12-04T05:33:47+00:00"
+}
