@@ -360,5 +360,14 @@
       "hora_recomendada_utc": "2026-12-05T15:00:00+00:00",
       "programado_utc": "2026-12-05T15:00:00Z"
     }
+  },
+  "2026-12-05-imagen": {
+    "es": {
+      "guion": "006-microondas-rejilla",
+      "facebook_post_id": "1434853879715110_122112193899557238",
+      "instagram_id": "18118604813017116",
+      "instagram_error": "",
+      "hora_recomendada_utc": "2026-12-06T00:00:00+00:00"
+    }
   }
 }
