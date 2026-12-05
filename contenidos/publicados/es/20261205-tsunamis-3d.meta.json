@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "1026079046529401",
+  "facebook_programado_unix": "1796594400",
+  "instagram_media_id": "",
+  "instagram_error": "Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿Cómo se forma un tsunami? 🌊",
+  "job_id": "20261205-144254-33d903",
+  "sent_at": "2026-12-05T14:58:25+00:00"
+}

@@ -379,13 +379,52 @@
       "hora_recomendada_utc": "2026-12-06T17:00:00+00:00"
     }
   },
-  "2026-12-06-imagen": {
+  "2026-12-05-tarde": {
     "es": {
-      "guion": "007-arboles-aire",
-      "facebook_post_id": "1434853879715110_122112757611557238",
-      "instagram_id": "",
-      "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
-      "hora_recomendada_utc": "2026-12-07T00:00:00+00:00"
+      "guion": "agujeros-negros-3d",
+      "firma": "bh_hook>bh_star>bh_collapse>bh_horizon>bh_light>bh_grid>bh_spaghetti>bh_photo>bh_sun>bh_outro",
+      "video_id": "beJYhXfDXdM",
+      "hora_recomendada_utc": "2026-12-05T22:00:00+00:00",
+      "programado_utc": "2026-12-05T22:00:00Z"
+    },
+    "en": {
+      "guion": "black-holes-3d",
+      "firma": "bh_hook>bh_star>bh_collapse>bh_horizon>bh_light>bh_grid>bh_spaghetti>bh_photo>bh_sun>bh_outro",
+      "video_id": "LW7q6riKayI",
+      "hora_recomendada_utc": "2026-12-05T22:00:00+00:00",
+      "programado_utc": "2026-12-05T22:00:00Z"
+    }
+  },
+  "2026-12-06-manana": {
+    "es": {
+      "guion": "estrellas-fugaces-3d",
+      "firma": "met_hook>met_grain>met_burn>met_burn>met_hook>met_orbit>met_radiant>met_watch>sl_stars>met_outro",
+      "video_id": "xWU-zl0bwjU",
+      "hora_recomendada_utc": "2026-12-06T14:00:00+00:00",
+      "programado_utc": "2026-12-06T14:00:00Z"
+    },
+    "en": {
+      "guion": "shooting-stars-3d",
+      "firma": "met_hook>met_grain>met_burn>met_burn>met_hook>met_orbit>met_radiant>met_watch>sl_stars>met_outro",
+      "video_id": "Mzl65cZwyWg",
+      "hora_recomendada_utc": "2026-12-06T14:00:00+00:00",
+      "programado_utc": "2026-12-06T14:00:00Z"
+    }
+  },
+  "2026-12-06-tarde": {
+    "es": {
+      "guion": "tsunamis-3d",
+      "firma": "tsu_hook>tsu_quake>tsu_lift>tsu_spread>tsu_speed>tsu_small>tsu_grow>tsu_retreat>tsu_pacific>tsu_outro",
+      "video_id": "V3kyuQ8ZKt0",
+      "hora_recomendada_utc": "2026-12-06T22:00:00+00:00",
+      "programado_utc": "2026-12-06T22:00:00Z"
+    },
+    "en": {
+      "guion": "tsunamis-3d",
+      "firma": "tsu_hook>tsu_quake>tsu_lift>tsu_spread>tsu_speed>tsu_small>tsu_grow>tsu_retreat>tsu_pacific>tsu_outro",
+      "video_id": "CsAbQz3wZSg",
+      "hora_recomendada_utc": "2026-12-06T22:00:00+00:00",
+      "programado_utc": "2026-12-06T22:00:00Z"
     }
   }
 }
