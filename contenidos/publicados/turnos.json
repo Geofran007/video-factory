@@ -435,5 +435,21 @@
       "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
       "hora_recomendada_utc": "2026-12-07T00:00:00+00:00"
     }
+  },
+  "2026-12-07-manana": {
+    "es": {
+      "guion": "eclipses-3d",
+      "firma": "ecl_hook>ecl_size>ecl_same>ecl_solar>ecl_path>ecl_tilt>ecl_lunar>ecl_red>ecl_future>ecl_outro",
+      "video_id": "YvBKa8BpFoU",
+      "hora_recomendada_utc": "2026-12-07T14:00:00+00:00",
+      "programado_utc": "2026-12-07T14:00:00Z"
+    },
+    "en": {
+      "guion": "eclipses-3d",
+      "firma": "ecl_hook>ecl_size>ecl_same>ecl_solar>ecl_path>ecl_tilt>ecl_lunar>ecl_red>ecl_future>ecl_outro",
+      "video_id": "SmzhjLitvhc",
+      "hora_recomendada_utc": "2026-12-07T14:00:00+00:00",
+      "programado_utc": "2026-12-07T14:00:00Z"
+    }
   }
 }
