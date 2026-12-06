@@ -451,5 +451,23 @@
       "hora_recomendada_utc": "2026-12-07T14:00:00+00:00",
       "programado_utc": "2026-12-07T14:00:00Z"
     }
+  },
+  "2026-12-07-carrusel": {
+    "es": {
+      "guion": "007-huellas",
+      "facebook_post_id": "1434853879715110_122113243599557238",
+      "instagram_id": "",
+      "instagram_error": "Publicar carrusel en Instagram falló (403): Application request limit reached",
+      "hora_recomendada_utc": "2026-12-07T17:00:00+00:00"
+    }
+  },
+  "2026-12-07-imagen": {
+    "es": {
+      "guion": "009-esmalte",
+      "facebook_post_id": "1434853879715110_122113244079557238",
+      "instagram_id": "",
+      "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
+      "hora_recomendada_utc": "2026-12-08T00:00:00+00:00"
+    }
   }
 }
