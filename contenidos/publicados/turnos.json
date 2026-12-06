@@ -469,5 +469,21 @@
       "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
       "hora_recomendada_utc": "2026-12-08T00:00:00+00:00"
     }
+  },
+  "2026-12-07-tarde": {
+    "es": {
+      "guion": "como-vuela-un-avion-3d",
+      "firma": "avi_hook>avi_forces>avi_wing>avi_down>avi_pressure>avi_myth>avi_takeoff>avi_high>avi_upside>avi_outro",
+      "video_id": "idKsFrFX4oI",
+      "hora_recomendada_utc": "2026-12-07T22:00:00+00:00",
+      "programado_utc": "2026-12-07T22:00:00Z"
+    },
+    "en": {
+      "guion": "how-planes-fly-3d",
+      "firma": "avi_hook>avi_forces>avi_wing>avi_down>avi_pressure>avi_myth>avi_takeoff>avi_high>avi_upside>avi_outro",
+      "video_id": "PYcO-aeAXhk",
+      "hora_recomendada_utc": "2026-12-07T22:00:00+00:00",
+      "programado_utc": "2026-12-07T22:00:00Z"
+    }
   }
 }
