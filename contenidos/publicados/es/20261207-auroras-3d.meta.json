@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "960646063646039",
+  "facebook_programado_unix": "1796738400",
+  "instagram_media_id": "",
+  "instagram_error": "Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿Qué son las auroras? 🌌",
+  "job_id": "20261207-103354-ed78d8",
+  "sent_at": "2026-12-07T10:48:34+00:00"
+}

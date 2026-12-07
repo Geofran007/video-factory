@@ -485,5 +485,30 @@
       "hora_recomendada_utc": "2026-12-07T22:00:00+00:00",
       "programado_utc": "2026-12-07T22:00:00Z"
     }
+  },
+  "2026-12-08-manana": {
+    "es": {
+      "guion": "auroras-3d",
+      "firma": "aur_hook>aur_wind>aur_shield>aur_poles>aur_collide>aur_colors>aur_south>aur_storm>aur_jupiter>aur_outro",
+      "video_id": "_DbS-g0NSpk",
+      "hora_recomendada_utc": "2026-12-08T14:00:00+00:00",
+      "programado_utc": "2026-12-08T14:00:00Z"
+    },
+    "en": {
+      "guion": "auroras-3d",
+      "firma": "aur_hook>aur_wind>aur_shield>aur_poles>aur_collide>aur_colors>aur_south>aur_storm>aur_jupiter>aur_outro",
+      "video_id": "4TMCHEGax14",
+      "hora_recomendada_utc": "2026-12-08T14:00:00+00:00",
+      "programado_utc": "2026-12-08T14:00:00Z"
+    }
+  },
+  "2026-12-08-largo": {
+    "es": {
+      "guion": "geminidas-la-lluvia-de-estrellas",
+      "firma": "met_hook>met_rain>sl_stars>met_grain>met_grain>met_burn>met_burn>met_burn>met_rain>met_orbit>met_orbit>met_orbit>met_orbit>met_orbit>sol_surface>met_radiant>met_radiant>met_watch>sl_fade>met_watch>met_rain>met_watch>met_burn>met_rain>met_rain>met_radiant>met_watch>met_watch>sl_stars>sl_stars>met_outro",
+      "video_id": "TMMbxOV6MEs",
+      "hora_recomendada_utc": "2026-12-08T15:00:00+00:00",
+      "programado_utc": "2026-12-08T15:00:00Z"
+    }
   }
 }
