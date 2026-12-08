@@ -528,5 +528,14 @@
       "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
       "hora_recomendada_utc": "2026-12-09T00:00:00+00:00"
     }
+  },
+  "2026-12-09-carrusel": {
+    "es": {
+      "guion": "009-agujeros-negros",
+      "facebook_post_id": "1434853879715110_122114040039557238",
+      "instagram_id": "",
+      "instagram_error": "Publicar carrusel en Instagram falló (403): Application request limit reached",
+      "hora_recomendada_utc": "2026-12-09T17:00:00+00:00"
+    }
   }
 }
