@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "1886110289250212",
+  "facebook_programado_unix": "1796824800",
+  "instagram_media_id": "",
+  "instagram_error": "Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿Y si la Tierra fuera un cubo? 🧊🌍",
+  "job_id": "20261208-125116-c559a6",
+  "sent_at": "2026-12-08T13:06:04+00:00"
+}

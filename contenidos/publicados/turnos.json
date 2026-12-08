@@ -537,5 +537,53 @@
       "instagram_error": "Publicar carrusel en Instagram falló (403): Application request limit reached",
       "hora_recomendada_utc": "2026-12-09T17:00:00+00:00"
     }
+  },
+  "2026-12-08-tarde": {
+    "es": {
+      "guion": "desviar-asteroide-3d",
+      "firma": "din_asteroid>ast_binary>coh_hook>ast_dart>ast_dart>ast_shrink>ast_deflect>ast_hera>ast_watch>ast_outro",
+      "video_id": "CMmEbeAEANE",
+      "hora_recomendada_utc": "2026-12-08T22:00:00+00:00",
+      "programado_utc": "2026-12-08T22:00:00Z"
+    },
+    "en": {
+      "guion": "deflect-asteroid-3d",
+      "firma": "din_asteroid>ast_binary>coh_hook>ast_dart>ast_dart>ast_shrink>ast_deflect>ast_hera>ast_watch>ast_outro",
+      "video_id": "H0q-BGet1CQ",
+      "hora_recomendada_utc": "2026-12-08T22:00:00+00:00",
+      "programado_utc": "2026-12-08T22:00:00Z"
+    }
+  },
+  "2026-12-09-manana": {
+    "es": {
+      "guion": "tierra-cubo-3d",
+      "firma": "cub_hook>cub_gravity>cub_seas>cub_air>cub_edge>cub_day>cub_round>cub_round>mit_bulge>cub_outro",
+      "video_id": "iJ-2Fk9CEjU",
+      "hora_recomendada_utc": "2026-12-09T14:00:00+00:00",
+      "programado_utc": "2026-12-09T14:00:00Z"
+    },
+    "en": {
+      "guion": "cube-earth-3d",
+      "firma": "cub_hook>cub_gravity>cub_seas>cub_air>cub_edge>cub_day>cub_round>cub_round>mit_bulge>cub_outro",
+      "video_id": "Pm70UyHZ3lE",
+      "hora_recomendada_utc": "2026-12-09T14:00:00+00:00",
+      "programado_utc": "2026-12-09T14:00:00Z"
+    }
+  },
+  "2026-12-09-tarde": {
+    "es": {
+      "guion": "fin-de-los-dinosaurios-3d",
+      "firma": "din_hook>din_asteroid>din_impact>din_crater>din_dust>din_cold>din_extinct>din_mammals>din_birds>din_outro",
+      "video_id": "9TcSfw2zhmg",
+      "hora_recomendada_utc": "2026-12-09T22:00:00+00:00",
+      "programado_utc": "2026-12-09T22:00:00Z"
+    },
+    "en": {
+      "guion": "end-of-the-dinosaurs-3d",
+      "firma": "din_hook>din_asteroid>din_impact>din_crater>din_dust>din_cold>din_extinct>din_mammals>din_birds>din_outro",
+      "video_id": "Zot3amPMs5c",
+      "hora_recomendada_utc": "2026-12-09T22:00:00+00:00",
+      "programado_utc": "2026-12-09T22:00:00Z"
+    }
   }
 }

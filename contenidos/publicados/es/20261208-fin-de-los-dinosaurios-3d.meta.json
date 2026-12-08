@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "1748156793495472",
+  "facebook_programado_unix": "1796853600",
+  "instagram_media_id": "",
+  "instagram_error": "Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿Qué acabó con los dinosaurios? ☄️🦖",
+  "job_id": "20261208-131929-505450",
+  "sent_at": "2026-12-08T13:35:26+00:00"
+}
