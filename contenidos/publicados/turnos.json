@@ -585,5 +585,14 @@
       "hora_recomendada_utc": "2026-12-09T22:00:00+00:00",
       "programado_utc": "2026-12-09T22:00:00Z"
     }
+  },
+  "2026-12-09-imagen": {
+    "es": {
+      "guion": "011-internet-cables",
+      "facebook_post_id": "1434853879715110_122114345253557238",
+      "instagram_id": "",
+      "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
+      "hora_recomendada_utc": "2026-12-10T00:00:00+00:00"
+    }
   }
 }
