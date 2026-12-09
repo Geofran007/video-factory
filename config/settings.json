@@ -11,6 +11,7 @@
     "preset": "medium",
     "jpeg_quality": 94,
     "render_scale": 1.5,
+    "detail_3d": 2,
     "render_workers": "auto"
   },
   "video_long": {
