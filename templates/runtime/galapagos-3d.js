@@ -27,8 +27,13 @@
   const outBack = (p) => { const c = 1.7; return 1 + (c + 1) * (p - 1) ** 3 + c * (p - 1) ** 2; };
 
   // index.html?o=h → video horizontal (1920×1080); sin el parámetro, vertical como siempre.
-  const LAND = new URLSearchParams(location.search).get('o') === 'h';
-  const [GW, GH, W, H] = LAND ? [1280, 720, 1920, 1080] : [720, 1280, 1080, 1920];
+  const QS = new URLSearchParams(location.search);
+  const LAND = QS.get('o') === 'h';
+  const [W, H] = LAND ? [1920, 1080] : [1080, 1920];
+  // Resolución de la escena 3D respecto al video: 1 = nativa (antes 2/3, luego estirada y algo borrosa).
+  // ?rs=1.5 dibuja a más resolución y la reduce (supermuestreo): bordes más finos, pero más lento sin GPU.
+  const RS = Math.min(2, Math.max(0.5, parseFloat(QS.get('rs')) || 1));
+  const [GW, GH] = [Math.round(W * RS), Math.round(H * RS)];
   const SW = LAND ? 480 : 270, SH = LAND ? 270 : 480;
   const FOCUS = 0.36;        // la acción se centra arriba del presentador
   const LABEL_TOP = LAND ? 130 : 430;     // debajo del cartel de texto
@@ -128,7 +133,7 @@
       pos.set([Math.cos(a) * Math.cos(el) * R, Math.sin(el) * R, Math.sin(a) * Math.cos(el) * R], i * 3);
     }
     const g = new T.BufferGeometry(); g.setAttribute('position', new T.BufferAttribute(pos, 3));
-    return new T.Points(g, new T.PointsMaterial({ color: 0xdfe8ff, size: 2.2, sizeAttenuation: false, fog: false }));
+    return new T.Points(g, new T.PointsMaterial({ color: 0xdfe8ff, size: 2.2 * GW / (LAND ? 1280 : 720), sizeAttenuation: false, fog: false }));
   }
 
   // Un solo par de renderizadores WebGL para todas las escenas: Chrome limita los contextos activos (~16).
@@ -139,7 +144,8 @@
     const renderer = new T.WebGLRenderer({ canvas: glc, antialias: true, preserveDrawingBuffer: true });
     renderer.setPixelRatio(1); renderer.setSize(GW, GH, false);
     renderer.localClippingEnabled = true;
-    const gw = GW / 4, gh = GH / 4;
+    // El brillo se dibuja chico y se desenfoca: mismo tamaño que antes para que el halo no cambie.
+    const gw = LAND ? 320 : 180, gh = LAND ? 180 : 320;
     const glowC = document.createElement('canvas'); glowC.width = gw; glowC.height = gh;
     const glowR = new T.WebGLRenderer({ canvas: glowC, alpha: true, antialias: false, preserveDrawingBuffer: true });
     glowR.setPixelRatio(1); glowR.setSize(gw, gh, false); glowR.setClearColor(0x000000, 0);

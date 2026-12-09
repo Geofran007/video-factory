@@ -30,6 +30,18 @@ _CHROMIUM_ARGS = ["--disable-gpu", "--font-render-hinting=none", "--disable-lcd-
                   "--mute-audio", "--disable-extensions", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
 
 
+def page_query(timeline: Timeline, cfg: dict[str, Any]) -> str:
+    """Parámetros de la plantilla: o=h para horizontal y rs = resolución de la escena 3D respecto al video
+    (config video.render_scale; 1.5 = supermuestreo, bordes más nítidos a cambio de un render más lento)."""
+    params = []
+    if timeline.width > timeline.height:
+        params.append("o=h")
+    scale = float(cfg.get("render_scale", 1))
+    if scale != 1:
+        params.append(f"rs={scale:g}")
+    return "?" + "&".join(params) if params else ""
+
+
 def _render_segment(job: dict[str, Any]) -> dict[str, Any]:
     """Se ejecuta en un proceso hijo: renderiza los frames [start, end) en un MP4 parcial."""
     from playwright.sync_api import sync_playwright
@@ -174,7 +186,7 @@ class PlaywrightRenderer:
         bounds = [round(total * k / workers) for k in range(workers + 1)]
         base = {
             "fps": timeline.fps, "width": timeline.width, "height": timeline.height,
-            "page_url": page.resolve().as_uri() + ("?o=h" if timeline.width > timeline.height else ""), "timeline": json.loads(timeline.model_dump_json()),
+            "page_url": page.resolve().as_uri() + page_query(timeline, self.cfg), "timeline": json.loads(timeline.model_dump_json()),
             "ffmpeg": binary("ffmpeg"), "preset": self.cfg.get("preset", "medium"), "crf": int(self.cfg.get("crf", 20)),
             "quality": int(self.cfg.get("jpeg_quality", 88)),
         }
