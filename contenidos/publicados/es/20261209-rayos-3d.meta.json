@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "1167940129316466",
+  "facebook_programado_unix": "1796911200",
+  "instagram_media_id": "",
+  "instagram_error": "Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿Qué es un rayo? ⚡",
+  "job_id": "20261209-055253-0b80e5",
+  "sent_at": "2026-12-09T06:22:04+00:00"
+}

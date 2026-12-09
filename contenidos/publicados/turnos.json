@@ -619,5 +619,30 @@
       "instagram_error": "Publicar carrusel en Instagram falló (403): Application request limit reached",
       "hora_recomendada_utc": "2026-12-10T17:00:00+00:00"
     }
+  },
+  "2026-12-10-manana": {
+    "es": {
+      "guion": "rayos-3d",
+      "firma": "ray_hook>ray_cloud>ray_charges>ray_leader>ray_strike>ray_heat>ray_thunder>ray_count>ray_tower>ray_outro",
+      "video_id": "2KzzBtf9mnI",
+      "hora_recomendada_utc": "2026-12-10T14:00:00+00:00",
+      "programado_utc": "2026-12-10T14:00:00Z"
+    },
+    "en": {
+      "guion": "lightning-3d",
+      "firma": "ray_hook>ray_cloud>ray_charges>ray_leader>ray_strike>ray_heat>ray_thunder>ray_count>ray_tower>ray_outro",
+      "video_id": "4ie8GiZ2kHE",
+      "hora_recomendada_utc": "2026-12-10T14:00:00+00:00",
+      "programado_utc": "2026-12-10T14:00:00Z"
+    }
+  },
+  "2026-12-10-largo": {
+    "es": {
+      "guion": "tsunamis-la-ciencia-de-la-ola-gigante",
+      "firma": "tsu_hook>tsu_small>sub_plates>sub_plates>sub_push>tsu_quake>tsu_quake>tsu_lift>tsu_spread>tsu_spread>tsu_speed>tsu_small>tsu_pacific>tsu_grow>tsu_grow>tsu_hook>tsu_retreat>tsu_pacific>sub_row>tsu_speed>tsu_speed>tsu_retreat>tsu_retreat>tsu_retreat>tsu_retreat>tsu_grow>tsu_grow>tsu_pacific>tsu_small>tsu_outro",
+      "video_id": "hhWshtc0CZ4",
+      "hora_recomendada_utc": "2026-12-10T15:00:00+00:00",
+      "programado_utc": "2026-12-10T15:00:00Z"
+    }
   }
 }
