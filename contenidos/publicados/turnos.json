@@ -610,5 +610,14 @@
       "hora_recomendada_utc": "",
       "programado_utc": ""
     }
+  },
+  "2026-12-10-carrusel": {
+    "es": {
+      "guion": "010-ojos",
+      "facebook_post_id": "1434853879715110_122114530419557238",
+      "instagram_id": "",
+      "instagram_error": "Publicar carrusel en Instagram falló (403): Application request limit reached",
+      "hora_recomendada_utc": "2026-12-10T17:00:00+00:00"
+    }
   }
 }
