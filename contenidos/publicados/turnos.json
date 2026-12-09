@@ -594,5 +594,21 @@
       "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
       "hora_recomendada_utc": "2026-12-10T00:00:00+00:00"
     }
+  },
+  "manual-48214738923": {
+    "es": {
+      "guion": "colibries-3d",
+      "firma": "col_hook>col_beats>col_eight>col_lift>col_hover>col_back>col_heart>col_torpor>col_ecuador>col_outro",
+      "video_id": "phaFPpH1esU",
+      "hora_recomendada_utc": "",
+      "programado_utc": ""
+    },
+    "en": {
+      "guion": "hummingbirds-3d",
+      "firma": "col_hook>col_beats>col_eight>col_lift>col_hover>col_back>col_heart>col_torpor>col_ecuador>col_outro",
+      "video_id": "080G8m1eGYs",
+      "hora_recomendada_utc": "",
+      "programado_utc": ""
+    }
   }
 }
