@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "1507818584637789",
+  "facebook_programado_unix": "1796997600",
+  "instagram_media_id": "",
+  "instagram_error": "Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "Imanes tan fuertes que hacen flotar una rana 🐸🧲",
+  "job_id": "20261210-205307-a3a04c",
+  "sent_at": "2026-12-10T21:13:44+00:00"
+}

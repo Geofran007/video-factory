@@ -644,5 +644,53 @@
       "hora_recomendada_utc": "2026-12-10T15:00:00+00:00",
       "programado_utc": "2026-12-10T15:00:00Z"
     }
+  },
+  "2026-12-10-tarde": {
+    "es": {
+      "guion": "corazon-3d",
+      "firma": "cor_hook>cor_size>cor_two>cor_lungs>cor_body>cor_spark>cor_squeeze>cor_valves>cor_liters>cor_outro",
+      "video_id": "_u9UFjK6ZC8",
+      "hora_recomendada_utc": "2026-12-10T22:00:00+00:00",
+      "programado_utc": "2026-12-10T22:00:00Z"
+    },
+    "en": {
+      "guion": "heart-3d",
+      "firma": "cor_hook>cor_size>cor_two>cor_lungs>cor_body>cor_spark>cor_squeeze>cor_valves>cor_liters>cor_outro",
+      "video_id": "o5DhNLPnizw",
+      "hora_recomendada_utc": "2026-12-10T22:00:00+00:00",
+      "programado_utc": "2026-12-10T22:00:00Z"
+    }
+  },
+  "2026-12-11-manana": {
+    "es": {
+      "guion": "imanes-potentes-3d",
+      "firma": "mag_frog>ima_poles>mag_crane>mag_crane>mag_train>mag_mri>mag_frog>mag_blood>ima_core>ima_outro",
+      "video_id": "sxJ-cxKqhK8",
+      "hora_recomendada_utc": "2026-12-11T14:00:00+00:00",
+      "programado_utc": "2026-12-11T14:00:00Z"
+    },
+    "en": {
+      "guion": "powerful-magnets-3d",
+      "firma": "mag_frog>ima_poles>mag_crane>mag_crane>mag_train>mag_mri>mag_frog>mag_blood>ima_core>ima_outro",
+      "video_id": "D0VCxNaGtTo",
+      "hora_recomendada_utc": "2026-12-11T14:00:00+00:00",
+      "programado_utc": "2026-12-11T14:00:00Z"
+    }
+  },
+  "2026-12-11-tarde": {
+    "es": {
+      "guion": "huellas-dactilares-3d",
+      "firma": "hue_hook>hue_womb>hue_ridges>hue_patterns>hue_unique>hue_twins>hue_touch>hue_police>hue_koala>hue_outro",
+      "video_id": "fEoLQXvkkt4",
+      "hora_recomendada_utc": "2026-12-11T22:00:00+00:00",
+      "programado_utc": "2026-12-11T22:00:00Z"
+    },
+    "en": {
+      "guion": "fingerprints-3d",
+      "firma": "hue_hook>hue_womb>hue_ridges>hue_patterns>hue_unique>hue_twins>hue_touch>hue_police>hue_koala>hue_outro",
+      "video_id": "m-OAvZv89fQ",
+      "hora_recomendada_utc": "2026-12-11T22:00:00+00:00",
+      "programado_utc": "2026-12-11T22:00:00Z"
+    }
   }
 }
