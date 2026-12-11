@@ -692,5 +692,37 @@
       "hora_recomendada_utc": "2026-12-11T22:00:00+00:00",
       "programado_utc": "2026-12-11T22:00:00Z"
     }
+  },
+  "2026-12-12-manana": {
+    "es": {
+      "guion": "como-se-forma-un-diamante-3d",
+      "firma": "dia_hook>dia_carbon>dia_graphite>dia_deep>dia_pressure>dia_age>dia_pipe>dia_hard>dia_star>dia_outro",
+      "video_id": "dPxl3Xtqvl8",
+      "hora_recomendada_utc": "2026-12-12T14:00:00+00:00",
+      "programado_utc": "2026-12-12T14:00:00Z"
+    },
+    "en": {
+      "guion": "how-diamonds-form-3d",
+      "firma": "dia_hook>dia_carbon>dia_graphite>dia_deep>dia_pressure>dia_age>dia_pipe>dia_hard>dia_star>dia_outro",
+      "video_id": "qpgoZm0gmXg",
+      "hora_recomendada_utc": "2026-12-12T14:00:00+00:00",
+      "programado_utc": "2026-12-12T14:00:00Z"
+    }
+  },
+  "2026-12-12-largo": {
+    "es": {
+      "guion": "se-puede-controlar-el-metal",
+      "firma": "ima_hook>mag_crane>ima_magnet>ima_magnet>ima_poles>ima_poles>ima_domains>ima_domains>mag_crane>mag_crane>mag_crane>mag_train>mag_train>mag_mri>mag_mri>mag_mri>mag_frog>mag_frog>mag_blood>mag_blood>ima_core>ima_north>ima_moving>aur_shield>ima_animals>ima_flip>mag_crane>mag_crane>ima_outro",
+      "video_id": "nCwdWdzTOgw",
+      "hora_recomendada_utc": "2026-12-12T15:00:00+00:00",
+      "programado_utc": "2026-12-12T15:00:00Z"
+    },
+    "en": {
+      "guion": "could-you-control-metal",
+      "firma": "ima_hook>mag_crane>ima_magnet>ima_magnet>ima_poles>ima_poles>ima_domains>ima_domains>mag_crane>mag_crane>mag_crane>mag_train>mag_train>mag_mri>mag_mri>mag_mri>mag_frog>mag_frog>mag_blood>mag_blood>ima_core>ima_north>ima_moving>aur_shield>ima_animals>ima_flip>mag_crane>mag_crane>ima_outro",
+      "video_id": "AXuMy1JSc_k",
+      "hora_recomendada_utc": "2026-12-12T15:00:00+00:00",
+      "programado_utc": "2026-12-12T15:00:00Z"
+    }
   }
 }
