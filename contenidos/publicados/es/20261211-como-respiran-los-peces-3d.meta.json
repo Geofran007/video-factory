@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "3203111136550073",
+  "facebook_programado_unix": "1797112800",
+  "instagram_media_id": "",
+  "instagram_error": "Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿Cómo respiran los peces? 🐟",
+  "job_id": "20261211-115134-0defbb",
+  "sent_at": "2026-12-11T12:08:14+00:00"
+}

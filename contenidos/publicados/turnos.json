@@ -724,5 +724,21 @@
       "hora_recomendada_utc": "2026-12-12T15:00:00+00:00",
       "programado_utc": "2026-12-12T15:00:00Z"
     }
+  },
+  "2026-12-12-tarde": {
+    "es": {
+      "guion": "como-respiran-los-peces-3d",
+      "firma": "pez_hook>pez_oxygen>pez_mouth>pez_gills>pez_lamellae>pez_counter>pez_co2>pez_air>pez_shark>pez_outro",
+      "video_id": "lj08gCPuQzc",
+      "hora_recomendada_utc": "2026-12-12T22:00:00+00:00",
+      "programado_utc": "2026-12-12T22:00:00Z"
+    },
+    "en": {
+      "guion": "how-fish-breathe-3d",
+      "firma": "pez_hook>pez_oxygen>pez_mouth>pez_gills>pez_lamellae>pez_counter>pez_co2>pez_air>pez_shark>pez_outro",
+      "video_id": "HgQ0ceKE3Ho",
+      "hora_recomendada_utc": "2026-12-12T22:00:00+00:00",
+      "programado_utc": "2026-12-12T22:00:00Z"
+    }
   }
 }
