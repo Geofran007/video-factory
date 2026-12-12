@@ -740,5 +740,21 @@
       "hora_recomendada_utc": "2026-12-12T22:00:00+00:00",
       "programado_utc": "2026-12-12T22:00:00Z"
     }
+  },
+  "2026-12-13-manana": {
+    "es": {
+      "guion": "hielo-flota-3d",
+      "firma": "hie_hook>hie_compare>hie_molecule>hie_liquid>hie_lattice>hie_expand>hie_iceberg>hie_lake>hie_snow>hie_outro",
+      "video_id": "Iodn5bj1BG8",
+      "hora_recomendada_utc": "2026-12-13T14:00:00+00:00",
+      "programado_utc": "2026-12-13T14:00:00Z"
+    },
+    "en": {
+      "guion": "ice-floats-3d",
+      "firma": "hie_hook>hie_compare>hie_molecule>hie_liquid>hie_lattice>hie_expand>hie_iceberg>hie_lake>hie_snow>hie_outro",
+      "video_id": "mHtfxykNEv0",
+      "hora_recomendada_utc": "2026-12-13T14:00:00+00:00",
+      "programado_utc": "2026-12-13T14:00:00Z"
+    }
   }
 }

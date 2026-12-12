@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "29905236739162495",
+  "facebook_programado_unix": "1797170400",
+  "instagram_media_id": "",
+  "instagram_error": "Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿Por qué el hielo flota? 🧊",
+  "job_id": "20261212-064827-06116e",
+  "sent_at": "2026-12-12T07:01:23+00:00"
+}
