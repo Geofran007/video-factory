@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "910658308770072",
+  "facebook_programado_unix": "1797199200",
+  "instagram_media_id": "",
+  "instagram_error": "Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿Por qué la Luna cambia de forma? 🌙",
+  "job_id": "20261212-145302-ce73ea",
+  "sent_at": "2026-12-12T15:06:01+00:00"
+}

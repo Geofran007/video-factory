@@ -756,5 +756,21 @@
       "hora_recomendada_utc": "2026-12-13T14:00:00+00:00",
       "programado_utc": "2026-12-13T14:00:00Z"
     }
+  },
+  "2026-12-13-tarde": {
+    "es": {
+      "guion": "fases-de-la-luna-3d",
+      "firma": "luna_hook>luna_myth>luna_half>luna_orbit>luna_new>luna_quarter>luna_full>luna_cycle>luna_face>luna_outro",
+      "video_id": "hmli-qaDtJU",
+      "hora_recomendada_utc": "2026-12-13T22:00:00+00:00",
+      "programado_utc": "2026-12-13T22:00:00Z"
+    },
+    "en": {
+      "guion": "how-eyes-see-3d",
+      "firma": "ojo_hook>ojo_parts>ojo_pupil>ojo_rays>ojo_cells>ojo_colors>ojo_flip>ojo_blind>ojo_saccade>ojo_outro",
+      "video_id": "lbQutaaZ4XQ",
+      "hora_recomendada_utc": "2026-12-13T22:00:00+00:00",
+      "programado_utc": "2026-12-13T22:00:00Z"
+    }
   }
 }
