@@ -1,0 +1,153 @@
+{
+  "topic": "How the Moon and the Sun make tides",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Why does the sea rise and fall twice a day? 🌊🌙",
+  "hook": "Why does the sea rise and fall twice a day, every day?",
+  "presenter": "perro",
+  "description": "The Moon pulls harder on Earth's near side than on its far side, stretching the oceans into two bulges; Earth spins inside them, so there are two high tides a day. The Sun adds about half as much. And tides slow our spin: 1.4 billion years ago a day lasted just over 18 hours. Original 3D animation.",
+  "hashtags": [
+    "tides",
+    "moon",
+    "ocean",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "thank-the-moon-for-earths-lengthening-day",
+      "url": "https://news.wisc.edu/thank-the-moon-for-earths-lengthening-day",
+      "publisher": "news.wisc.edu"
+    },
+    {
+      "title": "tides02 cause.html",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
+      "publisher": "oceanservice.noaa.gov"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "The Sun's tide-generating force is about half the Moon's.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "1.4 billion years ago a day lasted just over 18 hours.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://news.wisc.edu/thank-the-moon-for-earths-lengthening-day"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "sl_tide_spin",
+      "narration": "Why does the sea rise and fall twice a day, every day?",
+      "on_screen_text": "Why are there tides?",
+      "highlight_words": [
+        "tides?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sl_tide_pull",
+      "narration": "The Moon pulls harder on the side of Earth that's closer to it, and that stretches the oceans.",
+      "on_screen_text": "The Moon stretches the sea",
+      "highlight_words": [
+        "stretches"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sl_tide_spin",
+      "narration": "Earth spins inside those two bulges of water. That's why many coasts get two high tides a day.",
+      "on_screen_text": "Two high tides a day",
+      "highlight_words": [
+        "Two"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sl_tide_sun",
+      "narration": "The Sun makes tides too, with about half the Moon's force.",
+      "on_screen_text": "The Sun helps too",
+      "highlight_words": [
+        "Sun"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ecl_size",
+      "narration": "Mini challenge: the Sun is four hundred times wider than the Moon. So why does the Moon win at tides?",
+      "on_screen_text": "Why does the Moon win?",
+      "highlight_words": [
+        "win?"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "sl_tide_why",
+      "narration": "Because it's far, far closer, and tidal force fades very quickly with distance.",
+      "on_screen_text": "Because it's closer!",
+      "highlight_words": [
+        "closer!"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sl_day",
+      "narration": "And tides slowly brake Earth's spin. One point four billion years ago, a day lasted just over eighteen hours.",
+      "on_screen_text": "18-hour days",
+      "highlight_words": [
+        "18-hour"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "sl_moon",
+      "narration": "Send this to someone who loves the sea, and look at the Moon differently tonight.",
+      "on_screen_text": "Look at the Moon tonight",
+      "highlight_words": [
+        "Moon"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

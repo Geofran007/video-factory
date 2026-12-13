@@ -1,0 +1,166 @@
+{
+  "topic": "NORAD has tracked Santa since 1955",
+  "language": "en",
+  "category": "ciencia",
+  "title": "The military agency that tracks Santa 🎅📡",
+  "hook": "Did you know there's a military agency that tracks Santa every Christmas Eve? It's no joke.",
+  "presenter": "perro",
+  "description": "Since 1955, NORAD has shared where the sleigh is every Christmas Eve. It all started with a misprinted phone number in an ad. Plus: why Kiribati gets Christmas first. Original 3D animation.",
+  "hashtags": [
+    "christmas",
+    "santa",
+    "norad",
+    "funfacts",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "NORAD Tracks Santa",
+      "url": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Time zone",
+      "url": "https://en.wikipedia.org/wiki/Time_zone",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "NORAD has tracked Santa every Christmas Eve since 1955, after a misprinted phone number.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Kiribati uses UTC+14, the most advanced time zone.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Time_zone"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "nav_radar",
+      "narration": "Did you know there's a military agency that tracks Santa every Christmas Eve? It's no joke.",
+      "on_screen_text": "The military tracks Santa",
+      "highlight_words": [
+        "military"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_radar",
+      "narration": "It's called NORAD, and since 1955 it has shared where the sleigh is every Christmas Eve.",
+      "on_screen_text": "NORAD tracks him",
+      "highlight_words": [
+        "NORAD"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "nav_radar",
+      "narration": "It all began with a misprinted phone number in an ad. Kids called, and the officers decided to play along.",
+      "on_screen_text": "It began with a mistake",
+      "highlight_words": [
+        "mistake"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_kids",
+      "narration": "Today millions of families follow the trip online as night sweeps around the planet.",
+      "on_screen_text": "Millions follow along",
+      "highlight_words": [
+        "Millions"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_zones",
+      "narration": "But Santa has a trick: time zones. Midnight doesn't arrive everywhere at once.",
+      "on_screen_text": "The time-zone trick",
+      "highlight_words": [
+        "time-zone"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_zones",
+      "narration": "The first places to reach Christmas are Pacific islands like Kiribati, fourteen hours ahead of world time.",
+      "on_screen_text": "Kiribati goes first",
+      "highlight_words": [
+        "Kiribati"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_kids",
+      "narration": "And don't forget the letters: millions of kids write each year, and in several countries the post office has special addresses to answer them.",
+      "on_screen_text": "Millions of letters",
+      "highlight_words": [
+        "letters"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_hook",
+      "narration": "Real reindeer exist and live in the cold north, though of course none of them can fly.",
+      "on_screen_text": "Real reindeer",
+      "highlight_words": [
+        "Real"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s9",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "nav_outro",
+      "narration": "This Christmas Eve, look for him on the map with your family. Merry Christmas!",
+      "on_screen_text": "Merry Christmas!",
+      "highlight_words": [
+        "Christmas!"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

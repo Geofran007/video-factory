@@ -1,0 +1,179 @@
+{
+  "topic": "La física del viaje de Papá Noel",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Podría Papá Noel repartir todos los regalos? 🎅",
+  "hook": "Cada veinticuatro de diciembre, Papá Noel tiene que repartir regalos por todo el mundo en una sola noche.",
+  "presenter": "perro",
+  "description": "Hacemos las cuentas con física real: cerca de dos mil millones de menores de 15 años, el truco de los husos horarios, unas seis mil casas por segundo y un trineo cientos de veces más rápido que un cohete. Animación 3D propia.",
+  "hashtags": [
+    "navidad",
+    "papanoel",
+    "fisica",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Atmospheric entry",
+      "url": "https://en.wikipedia.org/wiki/Atmospheric_entry",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Time zone",
+      "url": "https://en.wikipedia.org/wiki/Time_zone",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "World population",
+      "url": "https://en.wikipedia.org/wiki/World_population",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Alrededor de una cuarta parte de la población mundial tiene menos de 15 años.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/World_population"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Los husos horarios van de UTC−12 a UTC+14.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Time_zone"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Un objeto que atraviesa el aire a gran velocidad comprime y calienta el aire que tiene delante.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Atmospheric_entry"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "nav_hook",
+      "narration": "Cada veinticuatro de diciembre, Papá Noel tiene que repartir regalos por todo el mundo en una sola noche.",
+      "on_screen_text": "Una sola noche",
+      "highlight_words": [
+        "noche"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_kids",
+      "narration": "Primero, cuántos niños hay. En el mundo viven cerca de dos mil millones de personas menores de quince años.",
+      "on_screen_text": "≈ 2.000 millones de niños",
+      "highlight_words": [
+        "niños"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_zones",
+      "narration": "Pero Papá Noel tiene un truco: los husos horarios. La medianoche no llega a todo el mundo a la vez.",
+      "on_screen_text": "El truco de los husos",
+      "highlight_words": [
+        "husos"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_zones",
+      "narration": "Si empieza en las islas del Pacífico, donde primero es Navidad, y viaja hacia el oeste siguiendo la noche, tiene más de treinta horas.",
+      "on_screen_text": "Más de 30 horas",
+      "highlight_words": [
+        "30"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "nav_speed",
+      "narration": "Aun así, las cuentas son locas: tendría que visitar unas seis mil casas por segundo.",
+      "on_screen_text": "6.000 casas por segundo",
+      "highlight_words": [
+        "6.000"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "met_burn",
+      "narration": "Y aquí viene el problema. A esa velocidad, el aire delante del trineo se comprimiría y se calentaría muchísimo.",
+      "on_screen_text": "El aire se calienta",
+      "highlight_words": [
+        "calienta"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "met_burn",
+      "narration": "Le pasaría lo mismo que a una estrella fugaz: brillaría como un meteoro cruzando el cielo.",
+      "on_screen_text": "Como una estrella fugaz",
+      "highlight_words": [
+        "fugaz"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_hook",
+      "narration": "Entonces, con la física normal, es imposible. Por eso la Navidad necesita un poco de magia.",
+      "on_screen_text": "Hace falta magia",
+      "highlight_words": [
+        "magia"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s9",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "nav_outro",
+      "narration": "Mándaselo a alguien que todavía espera a Papá Noel. ¡Feliz Navidad!",
+      "on_screen_text": "¡Feliz Navidad!",
+      "highlight_words": [
+        "Navidad!"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

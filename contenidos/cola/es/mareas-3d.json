@@ -1,0 +1,153 @@
+{
+  "topic": "Cómo la Luna y el Sol producen las mareas",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Por qué el mar sube y baja dos veces al día? 🌊🌙",
+  "hook": "¿Por qué el mar sube y baja dos veces al día, todos los días?",
+  "presenter": "perro",
+  "description": "La Luna tira más fuerte del lado cercano de la Tierra que del lejano y estira los océanos en dos abultamientos; la Tierra gira dentro de ellos y por eso hay dos mareas altas al día. El Sol aporta cerca de la mitad. Y las mareas frenan nuestro giro: hace 1.400 millones de años el día duraba poco más de 18 horas. Animación 3D propia.",
+  "hashtags": [
+    "mareas",
+    "luna",
+    "oceano",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "thank-the-moon-for-earths-lengthening-day",
+      "url": "https://news.wisc.edu/thank-the-moon-for-earths-lengthening-day",
+      "publisher": "news.wisc.edu"
+    },
+    {
+      "title": "tides02 cause.html",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
+      "publisher": "oceanservice.noaa.gov"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "La fuerza de marea del Sol es cerca de la mitad de la de la Luna.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Hace 1.400 millones de años el día duraba poco más de 18 horas.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://news.wisc.edu/thank-the-moon-for-earths-lengthening-day"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "sl_tide_spin",
+      "narration": "¿Por qué el mar sube y baja dos veces al día, todos los días?",
+      "on_screen_text": "¿Por qué hay mareas?",
+      "highlight_words": [
+        "mareas?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sl_tide_pull",
+      "narration": "La Luna tira con más fuerza del lado de la Tierra que está más cerca, y así estira los océanos.",
+      "on_screen_text": "La Luna estira el mar",
+      "highlight_words": [
+        "estira"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sl_tide_spin",
+      "narration": "La Tierra gira dentro de esos dos abultamientos de agua. Por eso muchas costas tienen dos mareas altas al día.",
+      "on_screen_text": "Dos mareas altas al día",
+      "highlight_words": [
+        "Dos"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sl_tide_sun",
+      "narration": "El Sol también produce mareas, con cerca de la mitad de la fuerza de la Luna.",
+      "on_screen_text": "El Sol también ayuda",
+      "highlight_words": [
+        "Sol"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ecl_size",
+      "narration": "Mini reto: el Sol es cuatrocientas veces más ancho que la Luna. ¿Por qué la Luna le gana en las mareas?",
+      "on_screen_text": "¿Por qué gana la Luna?",
+      "highlight_words": [
+        "gana"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "sl_tide_why",
+      "narration": "Porque está muchísimo más cerca, y la fuerza de las mareas se debilita muy rápido con la distancia.",
+      "on_screen_text": "¡Porque está más cerca!",
+      "highlight_words": [
+        "cerca!"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sl_day",
+      "narration": "Y las mareas frenan poco a poco el giro de la Tierra. Hace mil cuatrocientos millones de años, el día duraba poco más de dieciocho horas.",
+      "on_screen_text": "Días de 18 horas",
+      "highlight_words": [
+        "18"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "sl_moon",
+      "narration": "Mándaselo a alguien que ama el mar, y esta noche mira la Luna con otros ojos.",
+      "on_screen_text": "Mira la Luna esta noche",
+      "highlight_words": [
+        "Luna"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

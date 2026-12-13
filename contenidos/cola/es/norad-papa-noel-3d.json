@@ -1,0 +1,166 @@
+{
+  "topic": "NORAD sigue a Papá Noel desde 1955",
+  "language": "es",
+  "category": "ciencia",
+  "title": "Los militares que siguen a Papá Noel 🎅📡",
+  "hook": "¿Sabías que hay militares que siguen a Papá Noel cada Nochebuena? Y no es broma.",
+  "presenter": "perro",
+  "description": "Desde 1955, NORAD publica cada Nochebuena por dónde va el trineo. Todo empezó con un número de teléfono mal impreso en un anuncio. Además: por qué Kiribati recibe la Navidad primero. Animación 3D propia.",
+  "hashtags": [
+    "navidad",
+    "papanoel",
+    "norad",
+    "curiosidades",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "NORAD Tracks Santa",
+      "url": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Time zone",
+      "url": "https://en.wikipedia.org/wiki/Time_zone",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "NORAD sigue a Papá Noel cada Nochebuena desde 1955, por un número de teléfono mal impreso.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Kiribati usa UTC+14, el huso horario más adelantado.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Time_zone"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "nav_radar",
+      "narration": "¿Sabías que hay militares que siguen a Papá Noel cada Nochebuena? Y no es broma.",
+      "on_screen_text": "Militares siguen a Papá Noel",
+      "highlight_words": [
+        "Militares"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_radar",
+      "narration": "Se llama NORAD, y desde 1955 publica por dónde va el trineo cada Nochebuena.",
+      "on_screen_text": "NORAD lo sigue",
+      "highlight_words": [
+        "NORAD"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "nav_radar",
+      "narration": "Todo empezó por un número de teléfono mal impreso en un anuncio. Los niños llamaron, y los militares decidieron seguir el juego.",
+      "on_screen_text": "Empezó con un error",
+      "highlight_words": [
+        "error"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_kids",
+      "narration": "Hoy millones de familias siguen el viaje en internet, mientras la noche recorre el planeta.",
+      "on_screen_text": "Millones lo siguen",
+      "highlight_words": [
+        "Millones"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_zones",
+      "narration": "Pero Papá Noel tiene un truco: los husos horarios. La medianoche no llega a todo el mundo a la vez.",
+      "on_screen_text": "El truco de los husos",
+      "highlight_words": [
+        "husos"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_zones",
+      "narration": "Las primeras en recibir la Navidad son islas del Pacífico, como Kiribati, que van catorce horas por delante del reloj mundial.",
+      "on_screen_text": "Kiribati va primero",
+      "highlight_words": [
+        "Kiribati"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_kids",
+      "narration": "Y no olvidemos las cartas: millones de niños escriben cada año, y en varios países el correo tiene direcciones especiales para responderlas.",
+      "on_screen_text": "Millones de cartas",
+      "highlight_words": [
+        "cartas"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_hook",
+      "narration": "Los renos existen de verdad y viven en las zonas frías del norte, aunque, claro, ninguno puede volar.",
+      "on_screen_text": "Renos de verdad",
+      "highlight_words": [
+        "verdad"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s9",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "nav_outro",
+      "narration": "Esta Nochebuena, búscalo en el mapa con tu familia. ¡Feliz Navidad!",
+      "on_screen_text": "¡Feliz Navidad!",
+      "highlight_words": [
+        "Navidad!"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

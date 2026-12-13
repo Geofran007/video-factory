@@ -1,0 +1,153 @@
+{
+  "topic": "What would happen without the Sun",
+  "language": "en",
+  "category": "ciencia",
+  "title": "What if the Sun went out? ☀️",
+  "hook": "What would happen if, all of a sudden, the Sun went out forever?",
+  "presenter": "perro",
+  "description": "Sunlight takes about 8 minutes to reach us, so for that long we wouldn't notice. Then Earth would fly off in a straight line, the sky would turn black, photosynthesis would stop and the cold would arrive within weeks. Don't worry: the Sun has about 5 billion years left. Original 3D animation.",
+  "hashtags": [
+    "sun",
+    "space",
+    "whatif",
+    "science",
+    "astronomy",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Sun",
+      "url": "https://en.wikipedia.org/wiki/Sun",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sunlight",
+      "url": "https://en.wikipedia.org/wiki/Sunlight",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Sunlight takes about 8 minutes to reach Earth.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sunlight"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The Sun is about 4.6 billion years old with about 5 billion years left in its current stage.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sun"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "sol_hook",
+      "narration": "What would happen if, all of a sudden, the Sun went out forever?",
+      "on_screen_text": "What if the Sun went out?",
+      "highlight_words": [
+        "out?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "sol_light",
+      "narration": "Sunlight takes about eight minutes to reach Earth. So for eight minutes we'd still see a Sun that no longer exists.",
+      "on_screen_text": "8 minutes of light",
+      "highlight_words": [
+        "8"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bh_sun",
+      "narration": "Then, with nothing holding it, Earth would fly off in a straight line into space.",
+      "on_screen_text": "In a straight line",
+      "highlight_words": [
+        "straight"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sl_fade",
+      "narration": "By day, the sky would turn black. Only the stars would remain, and we'd lose the Moon too, because it shines with sunlight.",
+      "on_screen_text": "Goodbye, daytime",
+      "highlight_words": [
+        "daytime"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "arb_photo",
+      "narration": "Plants use sunlight to make their food. Without light, photosynthesis would stop right away.",
+      "on_screen_text": "No photosynthesis",
+      "highlight_words": [
+        "photosynthesis"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "hie_lake",
+      "narration": "Without heat, the air and the surface would cool fast. Within weeks it would be colder than any winter.",
+      "on_screen_text": "Extreme cold",
+      "highlight_words": [
+        "cold"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sol_age",
+      "narration": "The good news: the Sun is about four point six billion years old, with about five billion more to go.",
+      "on_screen_text": "5 billion years left",
+      "highlight_words": [
+        "5"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "sol_outro",
+      "narration": "Send this to someone who loves sunny days, and go enjoy it.",
+      "on_screen_text": "Enjoy the Sun",
+      "highlight_words": [
+        "Sun"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

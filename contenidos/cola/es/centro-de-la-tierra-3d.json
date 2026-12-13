@@ -1,0 +1,166 @@
+{
+  "topic": "Las capas de la Tierra hasta el núcleo",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Qué hay en el centro de la Tierra? 🌍🔥",
+  "hook": "Si cavaras un agujero justo debajo de tus pies, ¿qué encontrarías en el centro de la Tierra?",
+  "presenter": "perro",
+  "description": "El centro está a unos 6.400 km. Bajamos por la corteza, el manto de roca caliente y el núcleo de hierro: la parte de afuera es líquida y crea el campo magnético; la de adentro es sólida por la enorme presión y está a unos 5.400 °C. Animación 3D propia.",
+  "hashtags": [
+    "planetatierra",
+    "geologia",
+    "nucleo",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Dynamo theory",
+      "url": "https://en.wikipedia.org/wiki/Dynamo_theory",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Earth's inner core",
+      "url": "https://en.wikipedia.org/wiki/Earth%27s_inner_core",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "La superficie del núcleo interno está a unos 5.400 °C, similar a la superficie del Sol.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Earth%27s_inner_core"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El campo magnético terrestre se genera por el movimiento del hierro líquido del núcleo externo.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dynamo_theory"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "ima_core",
+      "narration": "Si cavaras un agujero justo debajo de tus pies, ¿qué encontrarías en el centro de la Tierra?",
+      "on_screen_text": "¿Qué hay en el centro?",
+      "highlight_words": [
+        "centro?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "mit_hook",
+      "narration": "El centro está a unos seis mil cuatrocientos kilómetros. Como ir de Quito a Nueva York… pero hacia abajo.",
+      "on_screen_text": "6.400 km hacia abajo",
+      "highlight_words": [
+        "6.400"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sub_plates",
+      "narration": "La corteza es la capa de roca donde vivimos. Bajo los océanos mide unos pocos kilómetros, y bajo las montañas, decenas.",
+      "on_screen_text": "La corteza",
+      "highlight_words": [
+        "corteza"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sub_melt",
+      "narration": "Debajo está el manto: roca muy caliente que, a lo largo de millones de años, se mueve despacio como una pasta.",
+      "on_screen_text": "El manto",
+      "highlight_words": [
+        "manto"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ima_core",
+      "narration": "Más abajo, a casi tres mil kilómetros, empieza el núcleo: una enorme bola de hierro y níquel.",
+      "on_screen_text": "El núcleo de hierro",
+      "highlight_words": [
+        "hierro"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ima_north",
+      "narration": "Su parte de afuera es líquida, y al moverse crea el campo magnético que hace funcionar las brújulas.",
+      "on_screen_text": "Hierro líquido en movimiento",
+      "highlight_words": [
+        "líquido"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sol_surface",
+      "narration": "Y en el centro, la temperatura llega a unos cinco mil cuatrocientos grados: parecida a la superficie del Sol.",
+      "on_screen_text": "Tan caliente como el Sol",
+      "highlight_words": [
+        "Sol"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "ima_core",
+      "narration": "Pero el núcleo interno es sólido. La presión es tan enorme que el hierro no puede derretirse.",
+      "on_screen_text": "Sólido por la presión",
+      "highlight_words": [
+        "presión"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s9",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "and_outro",
+      "narration": "Mándaselo a alguien curioso. ¿Hasta dónde te gustaría bajar?",
+      "on_screen_text": "¿Hasta dónde bajarías?",
+      "highlight_words": [
+        "bajarías?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

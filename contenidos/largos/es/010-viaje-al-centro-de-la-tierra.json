@@ -50,7 +50,7 @@
       "id": "s4",
       "role": "development",
       "type": "scene3d",
-      "model3d": "cue_giant",
+      "model3d": "sub_plates",
       "narration": "El agujero más profundo que hemos hecho es el pozo de Kola, en Rusia: algo más de doce kilómetros.",
       "on_screen_text": "El récord: 12 km",
       "highlight_words": [
@@ -64,7 +64,7 @@
       "id": "s5",
       "role": "development",
       "type": "scene3d",
-      "model3d": "cue_giant",
+      "model3d": "sub_plates",
       "narration": "Parece mucho, pero es apenas un rasguño: ni siquiera atravesó la corteza.",
       "on_screen_text": "Apenas un rasguño",
       "highlight_words": [
@@ -77,7 +77,7 @@
       "id": "s6",
       "role": "development",
       "type": "scene3d",
-      "model3d": "cue_giant",
+      "model3d": "sub_plates",
       "narration": "Tardaron casi veinte años en perforarlo, y tuvieron que parar porque la roca estaba demasiado caliente.",
       "on_screen_text": "Demasiado caliente",
       "highlight_words": [
@@ -287,7 +287,7 @@
       "id": "s22",
       "role": "development",
       "type": "scene3d",
-      "model3d": "hue_womb",
+      "model3d": "tsu_quake",
       "narration": "¿Cómo lo sabemos, si nadie ha llegado? Escuchando los terremotos.",
       "on_screen_text": "¿Cómo lo sabemos?",
       "highlight_words": [

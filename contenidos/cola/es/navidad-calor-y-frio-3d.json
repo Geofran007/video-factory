@@ -1,0 +1,179 @@
+{
+  "topic": "Las estaciones y la inclinación de la Tierra en diciembre",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Por qué hay Navidad con nieve y Navidad en la playa? ☀️❄️",
+  "hook": "En Navidad, unos hacen muñecos de nieve y otros van a la playa. ¿Cómo puede ser el mismo día?",
+  "presenter": "perro",
+  "description": "En diciembre es invierno en el norte y verano en el sur. No es por la distancia al Sol: la Tierra está más cerca a principios de enero. La clave es el eje inclinado unos 23,4°. Y en Ecuador no hay cuatro estaciones marcadas, sino épocas de lluvia y secas. Animación 3D propia.",
+  "hashtags": [
+    "navidad",
+    "estaciones",
+    "planetatierra",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Apsis",
+      "url": "https://en.wikipedia.org/wiki/Apsis",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Axial tilt",
+      "url": "https://en.wikipedia.org/wiki/Axial_tilt",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Climate of Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Climate_of_Ecuador",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "La Tierra está más cerca del Sol a principios de enero (perihelio).",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Apsis"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El eje de la Tierra está inclinado unos 23,4°.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Axial_tilt"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "En Ecuador no hay cuatro estaciones marcadas, sino épocas lluviosas y secas.",
+      "scene_id": "s8",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Climate_of_Ecuador"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "est_december",
+      "narration": "En Navidad, unos hacen muñecos de nieve y otros van a la playa. ¿Cómo puede ser el mismo día?",
+      "on_screen_text": "¿Nieve o playa?",
+      "highlight_words": [
+        "playa?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "est_hook",
+      "narration": "Mientras en Nueva York hace frío, en Buenos Aires o en Sídney es pleno verano.",
+      "on_screen_text": "Frío aquí, calor allá",
+      "highlight_words": [
+        "calor"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "est_distance",
+      "narration": "Mucha gente cree que es por la distancia: que en verano estamos más cerca del Sol.",
+      "on_screen_text": "¿Es la distancia?",
+      "highlight_words": [
+        "distancia?"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "est_distance",
+      "narration": "Pero es al revés: la Tierra está más cerca del Sol a principios de enero, justo cuando en el norte es invierno.",
+      "on_screen_text": "Más cerca en enero",
+      "highlight_words": [
+        "enero"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "est_tilt",
+      "narration": "El verdadero secreto es que el eje de la Tierra está inclinado, unos veintitrés grados y medio.",
+      "on_screen_text": "Un planeta inclinado",
+      "highlight_words": [
+        "inclinado"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "est_december",
+      "narration": "En diciembre, el hemisferio sur queda inclinado hacia el Sol, y el norte, alejado.",
+      "on_screen_text": "El sur mira al Sol",
+      "highlight_words": [
+        "sur"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "est_equator",
+      "narration": "¿Y en Ecuador? En la línea ecuatorial el Sol pega casi de frente todo el año.",
+      "on_screen_text": "Ecuador: Sol todo el año",
+      "highlight_words": [
+        "Ecuador"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "est_equator",
+      "narration": "Por eso allí no hay cuatro estaciones marcadas, sino épocas de lluvia y épocas secas.",
+      "on_screen_text": "Lluvias y sequía",
+      "highlight_words": [
+        "Lluvias"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s9",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "est_outro",
+      "narration": "¿Cómo es la Navidad donde vives, con frío o con calor? Cuéntamelo en los comentarios.",
+      "on_screen_text": "¿Frío o calor?",
+      "highlight_words": [
+        "calor?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

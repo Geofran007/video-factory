@@ -1,0 +1,179 @@
+{
+  "topic": "Seasons and Earth's tilt in December",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Why is Christmas snowy for some and sunny for others? ☀️❄️",
+  "hook": "At Christmas, some people build snowmen and others go to the beach. How can it be the same day?",
+  "presenter": "perro",
+  "description": "In December it's winter in the north and summer in the south. It's not about distance to the Sun: Earth is closest in early January. The key is the axis tilted about 23.4°. And Ecuador has rainy and dry seasons instead of four marked seasons. Original 3D animation.",
+  "hashtags": [
+    "christmas",
+    "seasons",
+    "earth",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Apsis",
+      "url": "https://en.wikipedia.org/wiki/Apsis",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Axial tilt",
+      "url": "https://en.wikipedia.org/wiki/Axial_tilt",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Climate of Ecuador",
+      "url": "https://en.wikipedia.org/wiki/Climate_of_Ecuador",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Earth is closest to the Sun in early January (perihelion).",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Apsis"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Earth's axis is tilted about 23.4°.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Axial_tilt"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Ecuador has rainy and dry seasons rather than four marked seasons.",
+      "scene_id": "s8",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Climate_of_Ecuador"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "est_december",
+      "narration": "At Christmas, some people build snowmen and others go to the beach. How can it be the same day?",
+      "on_screen_text": "Snow or beach?",
+      "highlight_words": [
+        "beach?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "est_hook",
+      "narration": "While it's freezing in New York, it's high summer in Buenos Aires and Sydney.",
+      "on_screen_text": "Cold here, hot there",
+      "highlight_words": [
+        "hot"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "est_distance",
+      "narration": "Many people think it's about distance: that in summer we're closer to the Sun.",
+      "on_screen_text": "Is it distance?",
+      "highlight_words": [
+        "distance?"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "est_distance",
+      "narration": "But it's the opposite: Earth is closest to the Sun in early January, right when it's winter in the north.",
+      "on_screen_text": "Closest in January",
+      "highlight_words": [
+        "January"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "est_tilt",
+      "narration": "The real secret is that Earth's axis is tilted, about twenty-three and a half degrees.",
+      "on_screen_text": "A tilted planet",
+      "highlight_words": [
+        "tilted"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "est_december",
+      "narration": "In December, the southern hemisphere tilts toward the Sun and the north tilts away.",
+      "on_screen_text": "The south faces the Sun",
+      "highlight_words": [
+        "south"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "est_equator",
+      "narration": "And on the equator? There the Sun shines almost straight down all year long.",
+      "on_screen_text": "Equator: Sun all year",
+      "highlight_words": [
+        "Equator"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "est_equator",
+      "narration": "That's why there are no four clear seasons there, just wet seasons and dry seasons.",
+      "on_screen_text": "Wet and dry",
+      "highlight_words": [
+        "Wet"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s9",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "est_outro",
+      "narration": "What's Christmas like where you live, cold or hot? Tell me in the comments.",
+      "on_screen_text": "Cold or hot?",
+      "highlight_words": [
+        "hot?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

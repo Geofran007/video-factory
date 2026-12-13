@@ -1,0 +1,153 @@
+{
+  "topic": "Qué pasaría sin el Sol",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Qué pasaría si el Sol se apagara? ☀️",
+  "hook": "¿Qué pasaría si, de un momento a otro, el Sol se apagara para siempre?",
+  "presenter": "perro",
+  "description": "La luz del Sol tarda unos 8 minutos en llegar: durante ese tiempo no lo notaríamos. Después, la Tierra saldría disparada en línea recta, el cielo se volvería negro, la fotosíntesis se detendría y el frío llegaría en semanas. Pero tranquilo: al Sol le quedan unos 5.000 millones de años. Animación 3D propia.",
+  "hashtags": [
+    "sol",
+    "espacio",
+    "quepasariasi",
+    "ciencia",
+    "astronomia",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Sun",
+      "url": "https://en.wikipedia.org/wiki/Sun",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sunlight",
+      "url": "https://en.wikipedia.org/wiki/Sunlight",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "La luz del Sol tarda unos 8 minutos en llegar a la Tierra.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sunlight"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El Sol tiene unos 4.600 millones de años y le quedan unos 5.000 millones en su etapa actual.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sun"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "sol_hook",
+      "narration": "¿Qué pasaría si, de un momento a otro, el Sol se apagara para siempre?",
+      "on_screen_text": "¿Y si el Sol se apagara?",
+      "highlight_words": [
+        "apagara?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "sol_light",
+      "narration": "La luz del Sol tarda unos ocho minutos en llegar a la Tierra. Así que durante ocho minutos seguiríamos viendo un Sol que ya no existe.",
+      "on_screen_text": "8 minutos de luz",
+      "highlight_words": [
+        "8"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bh_sun",
+      "narration": "Después, sin nada que la sujete, la Tierra saldría disparada en línea recta hacia el espacio.",
+      "on_screen_text": "En línea recta",
+      "highlight_words": [
+        "recta"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sl_fade",
+      "narration": "De día, el cielo se volvería negro. Solo quedarían las estrellas, y ya no veríamos la Luna, porque brilla con luz del Sol.",
+      "on_screen_text": "Adiós, día",
+      "highlight_words": [
+        "día"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "arb_photo",
+      "narration": "Las plantas usan la luz del Sol para fabricar su alimento. Sin luz, la fotosíntesis se detendría de inmediato.",
+      "on_screen_text": "Sin fotosíntesis",
+      "highlight_words": [
+        "fotosíntesis"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "hie_lake",
+      "narration": "Sin calor, el aire y la superficie se enfriarían rápido. En pocas semanas haría un frío peor que el de cualquier invierno.",
+      "on_screen_text": "Un frío extremo",
+      "highlight_words": [
+        "frío"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "sol_age",
+      "narration": "La buena noticia: el Sol tiene unos cuatro mil seiscientos millones de años y le quedan unos cinco mil millones más.",
+      "on_screen_text": "Le quedan 5.000 millones",
+      "highlight_words": [
+        "5.000"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "sol_outro",
+      "narration": "Mándaselo a alguien que ama los días de sol, y sal a disfrutarlo.",
+      "on_screen_text": "Disfruta el Sol",
+      "highlight_words": [
+        "Sol"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

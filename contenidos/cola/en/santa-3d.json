@@ -1,0 +1,179 @@
+{
+  "topic": "The physics of Santa's trip",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Could Santa deliver every present? 🎅",
+  "hook": "Every December twenty-fourth, Santa has to deliver presents all over the world in a single night.",
+  "presenter": "perro",
+  "description": "We do the math with real physics: nearly two billion people under 15, the time-zone trick, about six thousand homes per second and a sleigh hundreds of times faster than a rocket. Original 3D animation.",
+  "hashtags": [
+    "christmas",
+    "santa",
+    "physics",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Atmospheric entry",
+      "url": "https://en.wikipedia.org/wiki/Atmospheric_entry",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Time zone",
+      "url": "https://en.wikipedia.org/wiki/Time_zone",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "World population",
+      "url": "https://en.wikipedia.org/wiki/World_population",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "About a quarter of the world's population is under 15.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/World_population"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Time zones range from UTC−12 to UTC+14.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Time_zone"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "An object moving through air at high speed compresses and heats the air in front of it.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Atmospheric_entry"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "nav_hook",
+      "narration": "Every December twenty-fourth, Santa has to deliver presents all over the world in a single night.",
+      "on_screen_text": "A single night",
+      "highlight_words": [
+        "night"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_kids",
+      "narration": "First, how many children are there? Nearly two billion people in the world are under fifteen.",
+      "on_screen_text": "≈ 2 billion kids",
+      "highlight_words": [
+        "kids"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_zones",
+      "narration": "But Santa has a trick: time zones. Midnight doesn't arrive everywhere at once.",
+      "on_screen_text": "The time-zone trick",
+      "highlight_words": [
+        "time-zone"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_zones",
+      "narration": "If he starts in the Pacific islands, where Christmas comes first, and travels west following the night, he gets more than thirty hours.",
+      "on_screen_text": "Over 30 hours",
+      "highlight_words": [
+        "30"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "nav_speed",
+      "narration": "Even so, the numbers are wild: he'd have to visit about six thousand homes per second.",
+      "on_screen_text": "6,000 homes per second",
+      "highlight_words": [
+        "6,000"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "met_burn",
+      "narration": "And here's the problem. At that speed, the air in front of the sleigh would be squeezed and heated enormously.",
+      "on_screen_text": "The air heats up",
+      "highlight_words": [
+        "heats"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "met_burn",
+      "narration": "The same thing that happens to a shooting star: it would glow like a meteor streaking across the sky.",
+      "on_screen_text": "Like a shooting star",
+      "highlight_words": [
+        "shooting"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "nav_hook",
+      "narration": "So with ordinary physics, it's impossible. That's why Christmas needs a little magic.",
+      "on_screen_text": "It takes magic",
+      "highlight_words": [
+        "magic"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s9",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "nav_outro",
+      "narration": "Send this to someone who's still waiting for Santa. Merry Christmas!",
+      "on_screen_text": "Merry Christmas!",
+      "highlight_words": [
+        "Christmas!"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}
