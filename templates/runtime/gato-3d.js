@@ -4,7 +4,7 @@
   'use strict';
   const K = window.VF && window.VF.three && window.VF.three.kit;
   if (!K) return;
-  const { T, PI, W, H, COL, clamp, smooth, lerp, prog, outBack, rng, stage, glowSprite, onGlow, tr } = K;
+  const { T, PI, W, H, FX, COL, clamp, smooth, lerp, prog, outBack, rng, stage, glowSprite, onGlow, tr } = K;
 
   K.addEN({
     'boca arriba': 'upside down', 'oído interno': 'inner ear', 'primero gira adelante': 'the front turns first',
@@ -18,6 +18,7 @@
   // Gato: dos mitades que giran por separado sobre el eje del cuerpo (x). Cabeza hacia +x.
   function cat(scene, { color = 0xe8913a, stripe = 0xb8662a } = {}) {
     const root = new T.Group(); scene.add(root);
+    const lids = [];
     const fur = new T.MeshStandardMaterial({ color, flatShading: true, roughness: 0.9 });
     const dark = new T.MeshStandardMaterial({ color: stripe, flatShading: true, roughness: 0.9 });
     const front = new T.Group(), back = new T.Group(); root.add(front, back);
@@ -26,7 +27,21 @@
     head.add(new T.Mesh(new T.SphereGeometry(0.32, 14, 10), fur));
     [-1, 1].forEach((s) => {
       const ear = new T.Mesh(new T.ConeGeometry(0.11, 0.22, 4), dark); ear.position.set(0.02, 0.3, s * 0.16); ear.rotation.x = s * 0.25; head.add(ear);
-      const eye = new T.Mesh(new T.SphereGeometry(0.05, 8, 6), new T.MeshBasicMaterial({ color: 0x2a3a10 })); eye.position.set(0.27, 0.08, s * 0.12); head.add(eye);
+      if (!FX) {
+        const eye = new T.Mesh(new T.SphereGeometry(0.05, 8, 6), new T.MeshBasicMaterial({ color: 0x2a3a10 })); eye.position.set(0.27, 0.08, s * 0.12); head.add(eye);
+        return;
+      }
+      // Con ?fx=1, ojo expresivo: globo claro, iris ámbar, pupila vertical de gato, brillo y párpado que parpadea.
+      const g = new T.Group(); g.position.set(0.2, 0.09, s * 0.15); g.rotation.y = -s * 0.45; g.scale.setScalar(1.35); head.add(g);
+      g.add(new T.Mesh(new T.SphereGeometry(0.085, 24, 16), new T.MeshStandardMaterial({ color: 0xf4f1e6, roughness: 0.25 })));
+      const iris = new T.Mesh(new T.SphereGeometry(0.062, 24, 16), new T.MeshStandardMaterial({ color: 0xc9a227, roughness: 0.3 }));
+      iris.position.x = 0.03; iris.scale.set(0.5, 1, 1); g.add(iris);
+      const pupil = new T.Mesh(new T.SphereGeometry(0.04, 16, 12), new T.MeshBasicMaterial({ color: 0x0b0b0b }));
+      pupil.position.x = 0.052; pupil.scale.set(0.35, 1, 0.35); g.add(pupil);
+      const shine = new T.Mesh(new T.SphereGeometry(0.014, 8, 6), new T.MeshBasicMaterial({ color: 0xffffff }));
+      shine.position.set(0.08, 0.025, -s * 0.02); g.add(shine);
+      const lid = new T.Mesh(new T.SphereGeometry(0.093, 24, 16), fur); lid.visible = false; g.add(lid);
+      lids.push(lid);
     });
     const nose = new T.Mesh(new T.SphereGeometry(0.04, 6, 4), new T.MeshBasicMaterial({ color: 0xd86a7a })); nose.position.set(0.32, -0.02, 0); head.add(nose);
     const ear3 = onGlow(new T.Mesh(new T.TorusGeometry(0.08, 0.025, 6, 16), new T.MeshBasicMaterial({ color: 0x8fd0ff, transparent: true, opacity: 0 })));
@@ -43,7 +58,9 @@
       legs.b.forEach((p) => { p.rotation.z = lerp(0, -1.2, tuckB); });
       front.rotation.z = arch * 0.15; back.rotation.z = -arch * 0.15;
     };
-    return { root, pose, ear3, head, front, back };
+    // Parpadeo cada ~3,2 s (rápido: 0,18 s); sin efecto si los ojos son los simples.
+    const blink = (lt) => { const ph = (lt + 0.7) % 3.2; const c = ph < 0.18 ? Math.sin(ph / 0.18 * PI) : 0; lids.forEach((l) => { l.visible = c > 0.02; l.scale.y = Math.max(c, 0.02); }); };
+    return { root, pose, ear3, head, front, back, blink };
   }
 
   // Secuencia de enderezamiento en función de p (0..1): boca arriba → gira adelante → gira atrás → patas abajo.
@@ -85,7 +102,7 @@
       const k = clamp(lt / dur);
       let p = lerp(range[0], range[1], variant === 'hook' || variant === 'outro' ? smooth(clamp(lt / (dur * 0.6))) : k);
       const pose = righting(p);
-      C.pose(pose);
+      C.pose(pose); C.blink(lt);
       const fallY = variant === 'land' ? lerp(1.6, 0.95, smooth(clamp((lt - dur * 0.3) / (dur * 0.4)))) : lerp(4.2, 1.0, smooth(p));
       C.root.position.set(0, variant === 'hook' || variant === 'outro' ? lerp(4.5, 0.95, smooth(clamp(lt / (dur * 0.6)))) : fallY + (variant === 'land' ? 0 : 0.4), 0);
       C.root.rotation.y = variant === 'hook' ? 0.5 : 0.35;

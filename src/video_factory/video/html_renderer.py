@@ -42,6 +42,8 @@ def page_query(timeline: Timeline, cfg: dict[str, Any]) -> str:
     detail = float(cfg.get("detail_3d", 1))  # templates/runtime/detalle-3d.js: más caras en las figuras 3D
     if detail != 1:
         params.append(f"det={detail:g}")
+    if cfg.get("efectos_3d"):  # sombras suaves, superficies lisas y ojos expresivos
+        params.append("fx=1")
     return "?" + "&".join(params) if params else ""
 
 

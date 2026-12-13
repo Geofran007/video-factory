@@ -34,6 +34,8 @@
   // ?rs=1.5 dibuja a más resolución y la reduce (supermuestreo): bordes más finos, pero más lento sin GPU.
   const RS = Math.min(2, Math.max(0.5, parseFloat(QS.get('rs')) || 1));
   const [GW, GH] = [Math.round(W * RS), Math.round(H * RS)];
+  // ?fx=1 (config video.efectos_3d): sombras suaves y superficies lisas en las formas redondas.
+  const FX = QS.get('fx') === '1';
   const SW = LAND ? 480 : 270, SH = LAND ? 270 : 480;
   const FOCUS = 0.36;        // la acción se centra arriba del presentador
   const LABEL_TOP = LAND ? 130 : 430;     // debajo del cartel de texto
@@ -144,6 +146,9 @@
     const renderer = new T.WebGLRenderer({ canvas: glc, antialias: true, preserveDrawingBuffer: true });
     renderer.setPixelRatio(1); renderer.setSize(GW, GH, false);
     renderer.localClippingEnabled = true;
+    if (FX) {
+      renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap;
+    }
     // El brillo se dibuja chico y se desenfoca: mismo tamaño que antes para que el halo no cambie.
     const gw = LAND ? 320 : 180, gh = LAND ? 180 : 320;
     const glowC = document.createElement('canvas'); glowC.width = gw; glowC.height = gh;
@@ -168,6 +173,10 @@
     camera.setViewOffset(GW, GH, 0, Math.round((0.5 - focus) * GH), GW, GH);
     scene.add(new T.HemisphereLight(0xa8bfff, 0x1c1a22, hemi));
     const moonL = new T.DirectionalLight(0xe4ecff, moon); moonL.position.set(-6, 12, 9); scene.add(moonL);
+    if (FX) {
+      moonL.castShadow = true; moonL.shadow.mapSize.set(2048, 2048); moonL.shadow.radius = 6; moonL.shadow.bias = -0.0008;
+      Object.assign(moonL.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14, near: 0.5, far: 60 });
+    }
     const warm = new T.DirectionalLight(0xffc896, 0.35); warm.position.set(8, 4, -6); scene.add(warm);
     if (stars) scene.add(starField());
 
@@ -236,7 +245,20 @@
       }
     }
 
+    const ROUND = /^(Sphere|Cylinder|Capsule|Torus|Lathe|Tube|Cone)Geometry$/;
+    function applyFx() {
+      scene.traverse((o) => {
+        if (!o.isMesh || o.userData.fx) return;
+        o.userData.fx = true;
+        const mats = Array.isArray(o.material) ? o.material : [o.material];
+        if (mats.some((m) => m.transparent || m.blending === T.AdditiveBlending)) return;
+        o.castShadow = o.receiveShadow = true;
+        if (ROUND.test(o.geometry.type)) mats.forEach((m) => { if (m.flatShading) { m.flatShading = false; m.needsUpdate = true; } });
+      });
+    }
+
     st.draw = (lt, dur) => {
+      if (FX) applyFx();
       camera.updateMatrixWorld();
       camera.layers.set(0); camera.layers.enable(GLOW);
       renderer.render(scene, camera);
@@ -937,7 +959,7 @@
   // ------------------------------------------------------------------ kit reutilizable
   // Otros módulos 3D a pantalla completa (andes-3d.js, …) usan el mismo escenario, etiquetas y brillo.
   window.VF.three.kit = {
-    T, PI, W, H, LAND, COL, GLOW, clamp, smooth, lerp, prog, outBack, hash, noise2, rng,
+    T, PI, W, H, LAND, FX, COL, GLOW, clamp, smooth, lerp, prog, outBack, hash, noise2, rng,
     stage, ocean, smoke, glowSprite, onGlow, rockTex, mantleMaterial, arrow, islandMesh, island,
     addEN: (dict) => Object.assign(EN, dict), tr,
   };
