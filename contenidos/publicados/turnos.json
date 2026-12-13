@@ -788,5 +788,14 @@
       "hora_recomendada_utc": "2026-12-14T14:00:00+00:00",
       "programado_utc": "2026-12-14T14:00:00Z"
     }
+  },
+  "manual-49159094907": {
+    "en": {
+      "guion": "geminids-the-shooting-star-shower",
+      "firma": "met_hook>met_rain>sl_stars>met_grain>met_grain>met_burn>met_burn>met_burn>met_rain>met_orbit>met_orbit>met_orbit>met_orbit>met_orbit>sol_surface>met_radiant>met_radiant>met_watch>sl_fade>met_watch>met_rain>met_watch>met_burn>met_rain>met_rain>met_radiant>met_watch>met_watch>sl_stars>sl_stars>met_outro",
+      "video_id": "dPGhl_5ijik",
+      "hora_recomendada_utc": "",
+      "programado_utc": ""
+    }
   }
 }
