@@ -156,7 +156,7 @@ jobs:
         # todos los turnos pendientes de las próximas horas (config/horarios.json → horizonte_h), con YouTube y
         # Facebook programados a su hora. Tope: 3 turnos (6 subidas), por la cuota diaria de la API de YouTube.
         run: |
-          start=$(date +%s); hechos=0
+          start=$(date +%s); hechos=0; fallidos=""
           while :; do
             case "$CANALES" in ambos) list="es en" ;; *) list="$CANALES" ;; esac
             extra=(); [ "$PRUEBA" = "true" ] && extra=(--dry-run)
@@ -173,14 +173,20 @@ jobs:
               if [ $status -ne 0 ]; then break; fi
             done
             hechos=$((hechos + 1))
-            # Solo las ejecuciones programadas siguen con el siguiente turno; se para ante un fallo, al tope o tras 3 h.
-            [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ $status -eq 0 ] && [ $hechos -lt 3 ] || exit $status
-            [ $(( $(date +%s) - start )) -lt 10800 ] || exit 0
-            python3 scripts/turnos.py > "$RUNNER_TEMP/turno.txt"
+            # Un turno que falla no bloquea a los demás: se anota, se salta en esta ejecución y se sigue con el siguiente.
+            if [ $status -ne 0 ]; then
+              fallidos="$fallidos $PUBLISH_SLOT"
+              echo "::error::El turno $PUBLISH_SLOT falló; se sigue con el siguiente."
+            fi
+            # Solo las ejecuciones programadas siguen con el siguiente turno; se para al tope o tras 3 h.
+            final=0; [ -n "$fallidos" ] && final=1
+            [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ $hechos -lt 3 ] || exit $final
+            [ $(( $(date +%s) - start )) -lt 10800 ] || exit $final
+            TURNOS_SALTAR="$fallidos" python3 scripts/turnos.py > "$RUNNER_TEMP/turno.txt"
             PUBLISH_SLOT=$(sed -n 's/^turno=//p' "$RUNNER_TEMP/turno.txt")
             CANALES_TURNO=$(sed -n 's/^canales=//p' "$RUNNER_TEMP/turno.txt")
             FORMATO=$(sed -n 's/^formato=//p' "$RUNNER_TEMP/turno.txt")
-            [ -n "$PUBLISH_SLOT" ] || exit 0
+            [ -n "$PUBLISH_SLOT" ] || exit $final
             export PUBLISH_SLOT
           done
 

@@ -94,33 +94,52 @@ class MetaPublisher:
         return vid
 
     # ------------------------------------------------------------------ Instagram
-    def instagram_reel(self, video: Path, caption: str, wait_s: int = 600) -> str:
+    def instagram_reel(self, video: Path, caption: str, wait_s: int = 900, attempts: int = 2) -> str:
+        """Sube y publica un Reel. Instagram responde a veces 400 «ProcessingFailedError» a la subida aunque sí
+        recibió el video y lo termina de procesar minutos después (diagnóstico del 2026-12-10): por eso, tras un
+        error de subida, se sigue consultando el contenedor; solo si queda en ERROR se prueba con uno nuevo."""
+        last = ""
+        for attempt in range(1, attempts + 1):
+            cid, upload_error = self._ig_upload(video, caption)
+            code, status = self._ig_wait(cid, wait_s)
+            if code == "FINISHED":
+                if upload_error:
+                    log.info("Instagram: la subida respondió error, pero el video se procesó bien (%s)", cid)
+                pub = _check(self.http.post(f"{GRAPH}/{self.ig_id}/media_publish",
+                                            data={"creation_id": cid, "access_token": self.token}, timeout=60),
+                             "Publicar Reel en Instagram")
+                return pub["id"]
+            last = f"Instagram no procesó el video ({code}): {status}" + (f" · {upload_error}" if upload_error else "")
+            log.warning("Instagram, intento %s de %s: %s", attempt, attempts, last)
+        raise MetaError(last)
+
+    def _ig_upload(self, video: Path, caption: str) -> tuple[str, str]:
         cont = _check(self.http.post(f"{GRAPH}/{self.ig_id}/media", data={
             "media_type": "REELS", "upload_type": "resumable", "caption": caption[:2200], "share_to_feed": "true",
             "access_token": self.token}, timeout=60), "Crear contenedor de Instagram")
         cid = cont["id"]
         # Meta devuelve la dirección de subida («uri»); si no, se arma con el id del contenedor.
         upload_url = cont.get("uri") or f"{RUPLOAD}/ig-api-upload/v27.0/{cid}"
-        log.info("Instagram: contenedor %s (campos: %s)", cid, ", ".join(sorted(cont)))
         body = video.read_bytes()
-        _check(self.http.post(upload_url, data=body, timeout=1800,
-                              headers={"Authorization": f"OAuth {self.token}", "offset": "0", "file_size": str(len(body)),
-                                       "Content-Type": "application/octet-stream"}),
-               "Subir Reel a Instagram")
+        try:
+            _check(self.http.post(upload_url, data=body, timeout=1800,
+                                  headers={"Authorization": f"OAuth {self.token}", "offset": "0", "file_size": str(len(body)),
+                                           "Content-Type": "application/octet-stream"}),
+                   "Subir Reel a Instagram")
+            return cid, ""
+        except (MetaError, requests.RequestException) as exc:
+            return cid, str(exc)[:300]
+
+    def _ig_wait(self, cid: str, wait_s: int) -> tuple[str, str]:
         waited = 0
         while True:
             st = _check(self.http.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": self.token},
                                       timeout=30), "Estado del Reel de Instagram")
-            code = st.get("status_code")
-            if code == "FINISHED":
-                break
-            if code in ("ERROR", "EXPIRED") or waited >= wait_s:
-                raise MetaError(f"Instagram no procesó el video ({code}): {st.get('status', '')}")
-            self.sleep(10)
-            waited += 10
-        pub = _check(self.http.post(f"{GRAPH}/{self.ig_id}/media_publish", data={"creation_id": cid, "access_token": self.token},
-                                    timeout=60), "Publicar Reel en Instagram")
-        return pub["id"]
+            code = st.get("status_code", "")
+            if code in ("FINISHED", "ERROR", "EXPIRED") or waited >= wait_s:
+                return code, st.get("status", "")
+            self.sleep(15)
+            waited += 15
 
     # ------------------------------------------------------------------ ambos
     def publish(self, video: Path, caption: str, duration_s: float, publish_at: int | None = None) -> MetaResult:

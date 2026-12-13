@@ -17,7 +17,7 @@
   "video_long": {
     "width": 1920,
     "height": 1080,
-    "min_duration_s": 181,
+    "min_duration_s": 165,
     "max_duration_s": 480,
     "max_words_per_cue": 8,
     "max_output_mb": 500

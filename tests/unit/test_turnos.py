@@ -133,3 +133,10 @@ def test_one_run_a_day_keeps_every_slot():
     days = [f"2026-12-0{d}" for d in range(2, 7)]
     assert all(f"{d}-{n}" in ledger for d in days for n in ("manana", "tarde"))
     assert {"2026-12-03-largo", "2026-12-05-largo"} <= set(ledger)
+
+
+def test_failed_slot_does_not_block_the_next():
+    now = at("2026-11-25T18:17")
+    first = turnos.next_slot(now, CFG, {}, BOTH)[0]
+    assert first == "2026-11-25-tarde"
+    assert turnos.next_slot(now, CFG, {}, BOTH, skip={first})[0] == "2026-11-26-manana"

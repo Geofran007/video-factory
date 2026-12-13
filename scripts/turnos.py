@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import os
 import random
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -38,9 +39,10 @@ def target(slot: str, canal: str, cfg: dict) -> dt.datetime | None:
 
 
 def next_slot(now: dt.datetime, cfg: dict, ledger: dict, queued: dict[str, bool],
-              queued_long: dict[str, bool] | None = None) -> tuple[str, list[str]]:
+              queued_long: dict[str, bool] | None = None, skip: set[str] | None = None) -> tuple[str, list[str]]:
     """Primer turno con canales por llenar dentro del horizonte: (turno, canales), o ("", []).
-    Los turnos «AAAA-MM-DD-largo» (semanales) son de videos largos y usan su propia cola y margen."""
+    Los turnos «AAAA-MM-DD-largo» (semanales) son de videos largos y usan su propia cola y margen.
+    skip: turnos que ya fallaron en esta ejecución (no deben bloquear a los siguientes)."""
     hi = now + dt.timedelta(hours=cfg["horizonte_h"])
     found = []
     for offset in range(-1, 4):
@@ -50,6 +52,8 @@ def next_slot(now: dt.datetime, cfg: dict, ledger: dict, queued: dict[str, bool]
             names.append("largo")
         for name in names:
             slot = f"{date.isoformat()}-{name}"
+            if skip and slot in skip:
+                continue
             long = name == "largo"
             lo = now + dt.timedelta(minutes=cfg["largos"].get("margen_min", 240) if long else cfg["margen_min"])
             times = {c: target(slot, c, cfg) for c in CHANNELS}
@@ -99,7 +103,8 @@ def record(path: Path, slot: str, canal: str, entry: dict) -> None:
 def main() -> int:
     queued = {c: any((QUEUE / c).glob("*.json")) for c in CHANNELS}
     queued_long = {c: any((ROOT / "contenidos" / "largos" / c).glob("*.json")) for c in CHANNELS}
-    slot, due = next_slot(dt.datetime.now(dt.timezone.utc), load(CONFIG), load(LEDGER), queued, queued_long)
+    skip = set(os.environ.get("TURNOS_SALTAR", "").split())
+    slot, due = next_slot(dt.datetime.now(dt.timezone.utc), load(CONFIG), load(LEDGER), queued, queued_long, skip)
     print(f"turno={slot}")
     print(f"canales={' '.join(due)}")
     print(f"formato={'largo' if slot.endswith('-largo') else 'short'}")

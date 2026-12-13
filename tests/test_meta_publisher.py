@@ -58,7 +58,7 @@ def test_facebook_scheduled_and_instagram_published(tmp_path, env):
 
 
 def test_instagram_failure_does_not_undo_facebook(tmp_path, env):
-    s = Fake(ig_status=("ERROR",))
+    s = Fake(ig_status=("ERROR", "ERROR"))  # dos intentos, los dos con error
     res = meta.MetaPublisher("es", session=s, sleep=lambda _: None).publish(video(tmp_path), "x", 50)
     assert res.facebook_id == "V1" and not res.instagram_id and "ERROR" in res.instagram_error
 
@@ -85,3 +85,32 @@ def test_instagram_off_without_switch(tmp_path, env, monkeypatch):
     s = Fake()
     res = meta.MetaPublisher("es", session=s).publish(video(tmp_path), "x", 50)
     assert res.facebook_id == "V1" and not res.instagram_id and not any("/media" in c[1] for c in s.calls)
+
+
+class FlakyUpload(Fake):
+    """Instagram responde 400 a la subida (como en producción) aunque el contenedor termina bien."""
+
+    def post(self, url, data=None, headers=None, timeout=None):
+        if "ig-api-upload" in url or (headers or {}).get("Content-Type") == "application/octet-stream":
+            self.calls.append(("POST", url, {}, headers or {}))
+            return Resp({"debug_info": {"type": "ProcessingFailedError"}}, status=400)
+        return super().post(url, data, headers, timeout)
+
+
+def test_instagram_publishes_when_upload_400_but_container_finishes(tmp_path, env):
+    s = FlakyUpload(ig_status=("IN_PROGRESS", "IN_PROGRESS", "FINISHED"))
+    res = meta.MetaPublisher("es", session=s, sleep=lambda _: None).publish(video(tmp_path), "x", 50)
+    assert res.instagram_id == "IG1" and res.instagram_error == ""
+
+
+def test_instagram_retries_with_new_container_after_error(tmp_path, env):
+    s = FlakyUpload(ig_status=("ERROR", "FINISHED"))
+    res = meta.MetaPublisher("es", session=s, sleep=lambda _: None).publish(video(tmp_path), "x", 50)
+    assert res.instagram_id == "IG1"
+    assert len([c for c in s.calls if c[1].endswith("/IG/media")]) == 2
+
+
+def test_instagram_gives_up_after_two_errors(tmp_path, env):
+    s = FlakyUpload(ig_status=("ERROR", "ERROR"))
+    res = meta.MetaPublisher("es", session=s, sleep=lambda _: None).publish(video(tmp_path), "x", 50)
+    assert res.facebook_id == "V1" and not res.instagram_id and "ERROR" in res.instagram_error
