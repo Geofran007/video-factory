@@ -772,5 +772,21 @@
       "hora_recomendada_utc": "2026-12-13T22:00:00+00:00",
       "programado_utc": "2026-12-13T22:00:00Z"
     }
+  },
+  "2026-12-14-manana": {
+    "es": {
+      "guion": "por-que-brilla-el-sol-3d",
+      "firma": "sol_hook>sol_core>sol_fusion>sol_mass>sol_surface>sol_light>sol_age>sol_giant>sol_walk>sol_outro",
+      "video_id": "QKMQzqkdoSw",
+      "hora_recomendada_utc": "2026-12-14T14:00:00+00:00",
+      "programado_utc": "2026-12-14T14:00:00Z"
+    },
+    "en": {
+      "guion": "moon-origin-3d",
+      "firma": "lun_hook>lun_young>lun_theia>lun_impact>lun_ring>lun_form>lun_close>lun_rocks>lun_tilt>lun_outro",
+      "video_id": "OSIoGi3-n5U",
+      "hora_recomendada_utc": "2026-12-14T14:00:00+00:00",
+      "programado_utc": "2026-12-14T14:00:00Z"
+    }
   }
 }
