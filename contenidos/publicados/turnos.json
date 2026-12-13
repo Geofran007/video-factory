@@ -806,5 +806,21 @@
       "hora_recomendada_utc": "",
       "programado_utc": ""
     }
+  },
+  "2026-12-14-tarde": {
+    "es": {
+      "guion": "sol-apagado-3d",
+      "firma": "sol_hook>sol_light>bh_sun>sl_fade>arb_photo>hie_lake>sol_age>sol_outro",
+      "video_id": "2dsFc34JC2o",
+      "hora_recomendada_utc": "2026-12-14T22:00:00+00:00",
+      "programado_utc": "2026-12-14T22:00:00Z"
+    },
+    "en": {
+      "guion": "sun-goes-out-3d",
+      "firma": "sol_hook>sol_light>bh_sun>sl_fade>arb_photo>hie_lake>sol_age>sol_outro",
+      "video_id": "Ik0Q-T-55A0",
+      "hora_recomendada_utc": "2026-12-14T22:00:00+00:00",
+      "programado_utc": "2026-12-14T22:00:00Z"
+    }
   }
 }
