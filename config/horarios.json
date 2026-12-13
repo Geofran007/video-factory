@@ -1,6 +1,6 @@
 {
   "turnos": {
-    "manana": "09:00",
+    "manana": "11:00",
     "tarde": "17:00"
   },
   "zonas": {
@@ -15,7 +15,7 @@
       "jueves",
       "sabado"
     ],
-    "hora": "10:00",
+    "hora": "18:00",
     "margen_min": 240
   },
   "publicaciones": [
