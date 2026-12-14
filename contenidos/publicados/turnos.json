@@ -831,5 +831,21 @@
       "hora_recomendada_utc": "",
       "programado_utc": ""
     }
+  },
+  "2026-12-15-manana": {
+    "es": {
+      "guion": "navidad-calor-y-frio-3d",
+      "firma": "est_december>est_hook>est_distance>est_distance>est_tilt>est_december>est_equator>est_equator>est_outro",
+      "video_id": "hU8HXakvUTc",
+      "hora_recomendada_utc": "2026-12-15T16:00:00+00:00",
+      "programado_utc": "2026-12-15T16:00:00Z"
+    },
+    "en": {
+      "guion": "hot-and-cold-christmas-3d",
+      "firma": "est_december>est_hook>est_distance>est_distance>est_tilt>est_december>est_equator>est_equator>est_outro",
+      "video_id": "odOLTWUtIbw",
+      "hora_recomendada_utc": "2026-12-15T16:00:00+00:00",
+      "programado_utc": "2026-12-15T16:00:00Z"
+    }
   }
 }
