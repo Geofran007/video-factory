@@ -847,5 +847,37 @@
       "hora_recomendada_utc": "2026-12-15T16:00:00+00:00",
       "programado_utc": "2026-12-15T16:00:00Z"
     }
+  },
+  "2026-12-15-tarde": {
+    "es": {
+      "guion": "mareas-3d",
+      "firma": "sl_tide_spin>sl_tide_pull>sl_tide_spin>sl_tide_sun>ecl_size>sl_tide_why>sl_day>sl_moon",
+      "video_id": "0IwGVpvSC4Y",
+      "hora_recomendada_utc": "2026-12-15T22:00:00+00:00",
+      "programado_utc": "2026-12-15T22:00:00Z"
+    },
+    "en": {
+      "guion": "tides-3d",
+      "firma": "sl_tide_spin>sl_tide_pull>sl_tide_spin>sl_tide_sun>ecl_size>sl_tide_why>sl_day>sl_moon",
+      "video_id": "rQR-2JMrPGM",
+      "hora_recomendada_utc": "2026-12-15T22:00:00+00:00",
+      "programado_utc": "2026-12-15T22:00:00Z"
+    }
+  },
+  "2026-12-15-largo": {
+    "es": {
+      "guion": "se-puede-controlar-un-rayo",
+      "firma": "ray_hook>ray_heat>ray_count>ray_cloud>ray_charges>ray_charges>ray_cloud>ray_cloud>ray_leader>ray_strike>ray_heat>ray_heat>ray_thunder>ray_thunder>ray_count>ray_tower>ray_tower>ray_tower>ray_tower>ray_strike>ray_leader>ray_leader>aur_storm>aur_storm>ray_hook>ray_hook>ray_hook>ray_count>ray_strike>ray_strike>ray_outro",
+      "video_id": "7Qdk-In9-MY",
+      "hora_recomendada_utc": "2026-12-15T23:00:00+00:00",
+      "programado_utc": "2026-12-15T23:00:00Z"
+    },
+    "en": {
+      "guion": "could-you-control-lightning",
+      "firma": "ray_hook>ray_heat>ray_count>ray_cloud>ray_charges>ray_charges>ray_cloud>ray_cloud>ray_leader>ray_strike>ray_heat>ray_heat>ray_thunder>ray_thunder>ray_count>ray_tower>ray_tower>ray_tower>ray_tower>ray_strike>ray_leader>ray_leader>aur_storm>aur_storm>ray_hook>ray_hook>ray_hook>ray_count>ray_strike>ray_strike>ray_outro",
+      "video_id": "JqgWhmPEf_E",
+      "hora_recomendada_utc": "2026-12-15T23:00:00+00:00",
+      "programado_utc": "2026-12-15T23:00:00Z"
+    }
   }
 }
