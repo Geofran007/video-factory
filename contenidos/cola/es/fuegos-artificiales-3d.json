@@ -1,0 +1,161 @@
+{
+  "topic": "La química de los colores de los fuegos artificiales",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿De dónde salen los colores de los fuegos artificiales? 🎆",
+  "hook": "¿De dónde salen los colores de los fuegos artificiales?",
+  "presenter": "perro",
+  "description": "Cada color viene de un metal: estroncio para el rojo, bario para el verde, cobre para el azul y sodio para el amarillo. El calor sube los electrones del metal a un nivel más alto y, al bajar, sueltan luz de un color propio. Animación 3D propia.",
+  "hashtags": [
+    "fuegosartificiales",
+    "anonuevo",
+    "quimica",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Fireworks",
+      "url": "https://en.wikipedia.org/wiki/Fireworks",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Flame test",
+      "url": "https://en.wikipedia.org/wiki/Flame_test",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Las sales de estroncio dan rojo, las de bario verde, las de cobre azul y las de sodio amarillo.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Fireworks"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Cada elemento emite luz de colores característicos cuando sus electrones excitados vuelven a niveles de menor energía.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Flame_test"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El azul es el color más difícil porque los compuestos de cobre se descomponen a temperaturas altas.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Fireworks"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "fue_hook",
+      "narration": "¿De dónde salen los colores de los fuegos artificiales?",
+      "on_screen_text": "¿De dónde salen los colores?",
+      "highlight_words": [
+        "colores?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fue_shell",
+      "narration": "Cada cohete lleva pólvora y unas bolitas llamadas estrellas, hechas con distintos metales.",
+      "on_screen_text": "Pólvora + estrellas",
+      "highlight_words": [
+        "estrellas"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fue_shell",
+      "narration": "La pólvora lo lanza al cielo, y una segunda carga lo hace estallar y enciende las estrellas.",
+      "on_screen_text": "Sube y estalla",
+      "highlight_words": [
+        "estalla"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fue_colors",
+      "narration": "El color depende del metal: el estroncio da rojo, el bario da verde, el cobre da azul y el sodio, amarillo.",
+      "on_screen_text": "Cada metal, un color",
+      "highlight_words": [
+        "color"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fue_atoms",
+      "narration": "¿Y por qué pasa esto? El calor le da energía a los electrones del metal, y los hace saltar a un nivel más alto.",
+      "on_screen_text": "El calor los sube",
+      "highlight_words": [
+        "sube"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "fue_atoms",
+      "narration": "Al volver a bajar, sueltan esa energía como luz, y cada metal suelta su propio color.",
+      "on_screen_text": "Cada metal, su luz",
+      "highlight_words": [
+        "luz"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fue_colors",
+      "narration": "El azul es el más difícil: si el fuego está demasiado caliente, el compuesto de cobre se rompe y el azul se pierde.",
+      "on_screen_text": "El azul es el más difícil",
+      "highlight_words": [
+        "azul"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "fue_outro",
+      "narration": "Este Año Nuevo, cuando veas un fuego verde, acuérdate del bario. ¡Feliz Año Nuevo!",
+      "on_screen_text": "¡Feliz Año Nuevo!",
+      "highlight_words": [
+        "Nuevo!"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

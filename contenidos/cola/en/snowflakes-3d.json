@@ -1,0 +1,161 @@
+{
+  "topic": "The hexagonal shape of snowflakes",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Why do snowflakes have six points? ❄️",
+  "hook": "Why do almost all snowflakes have six points?",
+  "presenter": "perro",
+  "description": "When water freezes, its molecules line up in a hexagonal lattice, which is why snowflakes have six arms. The tips grow faster because they catch more vapor, and the final shape depends on temperature and humidity. Original 3D animation.",
+  "hashtags": [
+    "snow",
+    "snowflake",
+    "physics",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Snowflake",
+      "url": "https://en.wikipedia.org/wiki/Snowflake",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Ice Ih",
+      "url": "https://en.wikipedia.org/wiki/Ice_Ih",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Ordinary ice (ice Ih) has a hexagonal crystal structure.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Ice_Ih"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Snowflake shape depends on the temperature and humidity in which they grow.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Snowflake"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "A typical snowflake contains on the order of 10^19 water molecules.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Snowflake"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "copo_hook",
+      "narration": "Why do almost all snowflakes have six points?",
+      "on_screen_text": "Why six points?",
+      "highlight_words": [
+        "six"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "copo_water",
+      "narration": "It all starts with water. When it freezes, its molecules line up in a lattice shaped like a hexagon.",
+      "on_screen_text": "Hexagonal ice",
+      "highlight_words": [
+        "Hexagonal"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "copo_water",
+      "narration": "That six-sided pattern repeats millions of times, and the flake grows with the same shape.",
+      "on_screen_text": "Six sides",
+      "highlight_words": [
+        "Six"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "copo_grow",
+      "narration": "Inside a cloud, water vapor sticks mostly to the tips, which grow faster than the rest. That's how the arms are born.",
+      "on_screen_text": "The tips grow",
+      "highlight_words": [
+        "tips"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "copo_grow",
+      "narration": "The exact shape depends on temperature and humidity: plates, needles, columns or branching stars.",
+      "on_screen_text": "Cold + humidity = shape",
+      "highlight_words": [
+        "shape"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "copo_unique",
+      "narration": "And since each flake takes a different path through the cloud, it's almost impossible to find two exactly alike.",
+      "on_screen_text": "None alike",
+      "highlight_words": [
+        "alike"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "copo_hook",
+      "narration": "A single snowflake can hold quintillions of water molecules, all arranged in that same pattern.",
+      "on_screen_text": "Quintillions of molecules",
+      "highlight_words": [
+        "Quintillions"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "copo_outro",
+      "narration": "Send this to someone who loves snow, and next time look at a snowflake up close.",
+      "on_screen_text": "Look up close",
+      "highlight_words": [
+        "close"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

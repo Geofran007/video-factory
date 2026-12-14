@@ -1,0 +1,182 @@
+{
+  "topic": "Reindeer adaptations to winter",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Reindeer change the color of their eyes 🦌",
+  "hook": "Reindeer have a superpower almost nobody knows about: their eyes change color.",
+  "presenter": "perro",
+  "description": "The reflective layer at the back of a reindeer's eye turns from gold in summer to blue in winter, helping it gather more light in the Arctic darkness. They also see ultraviolet light, and their hooves change with the seasons. Original 3D animation.",
+  "hashtags": [
+    "reindeer",
+    "animals",
+    "christmas",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Reindeer",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Tapetum lucidum",
+      "url": "https://en.wikipedia.org/wiki/Tapetum_lucidum",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "The reindeer's tapetum lucidum changes from gold in summer to blue in winter.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Reindeer"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Reindeer can see ultraviolet light.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Reindeer"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "In winter the footpads shrink, exposing the hoof rim.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Reindeer"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Some reindeer populations migrate thousands of kilometers a year.",
+      "scene_id": "s8",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Reindeer"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "reno_hook",
+      "narration": "Reindeer have a superpower almost nobody knows about: their eyes change color.",
+      "on_screen_text": "Eyes that change",
+      "highlight_words": [
+        "change"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "reno_eyes",
+      "narration": "In summer, the back of their eyes is gold. In winter, it turns blue.",
+      "on_screen_text": "Gold → blue",
+      "highlight_words": [
+        "blue"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "reno_eyes",
+      "narration": "That layer reflects light, like in a cat's eyes. In the dark Arctic winter, the blue helps them gather more light.",
+      "on_screen_text": "More light in winter",
+      "highlight_words": [
+        "winter"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "reno_uv",
+      "narration": "And they can also see ultraviolet light, which we can't see.",
+      "on_screen_text": "They see ultraviolet",
+      "highlight_words": [
+        "ultraviolet"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "reno_uv",
+      "narration": "With that vision, the lichen they eat and the urine of other animals stand out dark against the snow.",
+      "on_screen_text": "Lichen stands out",
+      "highlight_words": [
+        "Lichen"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "reno_hooves",
+      "narration": "Their hooves change too: in summer they have soft pads, and in winter the pads shrink and leave a hard rim.",
+      "on_screen_text": "Seasonal hooves",
+      "highlight_words": [
+        "hooves"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "reno_hooves",
+      "narration": "That rim bites into the ice and helps them dig through the snow looking for food.",
+      "on_screen_text": "Ice boots",
+      "highlight_words": [
+        "Ice"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "reno_hook",
+      "narration": "And although none of them can fly, some reindeer travel thousands of kilometers a year on their migrations.",
+      "on_screen_text": "Great travelers",
+      "highlight_words": [
+        "travelers"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s9",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "reno_outro",
+      "narration": "Send this to someone who still believes reindeer can fly.",
+      "on_screen_text": "What if they fly?",
+      "highlight_words": [
+        "fly?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

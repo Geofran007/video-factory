@@ -1,0 +1,174 @@
+{
+  "topic": "Cómo resisten el frío los pingüinos emperador",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Cómo hacen los pingüinos para no congelarse? 🐧",
+  "hook": "¿Cómo hace un pingüino para no congelarse a cuarenta grados bajo cero?",
+  "presenter": "perro",
+  "description": "El pingüino emperador aguanta el invierno antártico con tres trucos: plumas muy apretadas sobre una capa de grasa, grupos apretados donde se turnan el centro, y un intercambio de calor en las patas. Animación 3D propia.",
+  "hashtags": [
+    "pinguinos",
+    "animales",
+    "antartida",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Emperor penguin",
+      "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Countercurrent exchange",
+      "url": "https://en.wikipedia.org/wiki/Countercurrent_exchange",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Los pingüinos emperador soportan temperaturas de hasta −40 °C en el invierno antártico.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Emperor_penguin"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Dentro de los grupos apretados la temperatura puede superar ampliamente los 20 °C, y las aves se van turnando.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Emperor_penguin"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Las aves usan intercambio de calor a contracorriente en las patas para reducir la pérdida de calor.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Countercurrent_exchange"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "ping_hook",
+      "narration": "¿Cómo hace un pingüino para no congelarse a cuarenta grados bajo cero?",
+      "on_screen_text": "¿Por qué no se congelan?",
+      "highlight_words": [
+        "congelan?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ping_hook",
+      "narration": "El pingüino emperador pasa el invierno en la Antártida, con temperaturas de hasta cuarenta bajo cero y vientos helados.",
+      "on_screen_text": "Hasta −40 °C",
+      "highlight_words": [
+        "−40"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ping_feathers",
+      "narration": "Primer truco: un abrigo doble. Tiene plumas cortas muy apretadas, encima de una capa de grasa.",
+      "on_screen_text": "Plumas + grasa",
+      "highlight_words": [
+        "grasa"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ping_feathers",
+      "narration": "Las plumas atrapan aire tibio junto a la piel, y la grasa guarda el calor como una manta.",
+      "on_screen_text": "Un abrigo doble",
+      "highlight_words": [
+        "doble"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ping_huddle",
+      "narration": "Segundo truco: se juntan miles en un grupo muy apretado, para protegerse del viento.",
+      "on_screen_text": "El abrazo gigante",
+      "highlight_words": [
+        "gigante"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "ping_huddle",
+      "narration": "Dentro del grupo puede hacer más de veinte grados. Y se turnan: los de afuera entran y los de adentro salen.",
+      "on_screen_text": "Dentro: más de 20 °C",
+      "highlight_words": [
+        "20"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ping_feet",
+      "narration": "Tercer truco, en las patas: la sangre caliente que baja le pasa su calor a la sangre fría que sube.",
+      "on_screen_text": "Intercambio de calor",
+      "highlight_words": [
+        "calor"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ping_feet",
+      "narration": "Así sus pies se mantienen fríos, pero sin congelarse, y casi no pierden calor sobre el hielo.",
+      "on_screen_text": "Pies fríos, no congelados",
+      "highlight_words": [
+        "congelados"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s9",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "ping_outro",
+      "narration": "Mándaselo a alguien que siempre tiene frío.",
+      "on_screen_text": "Para los friolentos",
+      "highlight_words": [
+        "friolentos"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

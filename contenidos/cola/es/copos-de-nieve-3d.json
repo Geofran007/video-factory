@@ -1,0 +1,161 @@
+{
+  "topic": "La forma hexagonal de los copos de nieve",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Por qué los copos de nieve tienen seis puntas? ❄️",
+  "hook": "¿Por qué casi todos los copos de nieve tienen seis puntas?",
+  "presenter": "perro",
+  "description": "Al congelarse, las moléculas de agua se ordenan en una red hexagonal: por eso los copos tienen seis brazos. Las puntas crecen más rápido porque reciben más vapor, y la forma final depende de la temperatura y la humedad. Animación 3D propia.",
+  "hashtags": [
+    "nieve",
+    "copodenieve",
+    "fisica",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Snowflake",
+      "url": "https://en.wikipedia.org/wiki/Snowflake",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Ice Ih",
+      "url": "https://en.wikipedia.org/wiki/Ice_Ih",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "El hielo común (hielo Ih) tiene una estructura cristalina hexagonal.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Ice_Ih"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "La forma de los copos depende de la temperatura y la humedad en que crecen.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Snowflake"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Un copo de nieve típico contiene del orden de 10^19 moléculas de agua.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Snowflake"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "copo_hook",
+      "narration": "¿Por qué casi todos los copos de nieve tienen seis puntas?",
+      "on_screen_text": "¿Por qué seis puntas?",
+      "highlight_words": [
+        "seis"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "copo_water",
+      "narration": "Todo empieza en el agua. Al congelarse, sus moléculas se ordenan en una red con forma de hexágono.",
+      "on_screen_text": "Hielo hexagonal",
+      "highlight_words": [
+        "hexagonal"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "copo_water",
+      "narration": "Ese orden de seis lados se repite millones de veces, y el copo crece con la misma forma.",
+      "on_screen_text": "Seis lados",
+      "highlight_words": [
+        "Seis"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "copo_grow",
+      "narration": "Dentro de una nube, el vapor de agua se pega sobre todo a las puntas, que crecen más rápido que el resto. Así nacen los brazos.",
+      "on_screen_text": "Crecen las puntas",
+      "highlight_words": [
+        "puntas"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "copo_grow",
+      "narration": "La forma exacta depende de la temperatura y la humedad: placas, agujas, columnas o estrellas con ramas.",
+      "on_screen_text": "Frío + humedad = forma",
+      "highlight_words": [
+        "forma"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "copo_unique",
+      "narration": "Y como cada copo recorre un camino distinto dentro de la nube, es casi imposible encontrar dos exactamente iguales.",
+      "on_screen_text": "Ninguno igual",
+      "highlight_words": [
+        "igual"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "copo_hook",
+      "narration": "Un solo copo puede tener trillones de moléculas de agua, todas ordenadas en ese mismo patrón.",
+      "on_screen_text": "Trillones de moléculas",
+      "highlight_words": [
+        "Trillones"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "copo_outro",
+      "narration": "Mándaselo a alguien que ama la nieve, y la próxima vez mira un copo de cerca.",
+      "on_screen_text": "Míralo de cerca",
+      "highlight_words": [
+        "cerca"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

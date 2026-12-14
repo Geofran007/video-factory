@@ -117,7 +117,12 @@ Model3D = Literal["ball", "room", "pool", "pyramid", "earth",
                   # Videos largos de diciembre (diciembre-3d.js)
                   "cub_hook", "cub_gravity", "cub_seas", "cub_air", "cub_edge", "cub_round", "cub_day",
                   "cub_outro", "nav_hook", "nav_speed", "nav_gifts", "nav_outro", "nav_kids", "nav_zones",
-                  "nav_radar", "mag_crane", "mag_frog", "mag_train", "mag_mri", "mag_blood"]
+                  "nav_radar", "mag_crane", "mag_frog", "mag_train", "mag_mri", "mag_blood",
+                  # Tanda de invierno (invierno-3d.js)
+                  "copo_hook", "copo_water", "copo_grow", "copo_unique", "copo_outro", "ping_hook", "ping_feathers",
+                  "ping_huddle", "ping_feet", "ping_outro", "fue_hook", "fue_shell", "fue_colors", "fue_atoms",
+                  "fue_outro", "bio_hook", "bio_firefly", "bio_reaction", "bio_deep", "bio_outro", "reno_hook",
+                  "reno_eyes", "reno_uv", "reno_hooves", "reno_outro"]
 # Caricatura: personajes originales del proyecto que actúan sobre un escenario (templates/runtime/cartoon.js).
 Setting = Literal["house", "street", "train", "great_hall", "sky", "corridor", "forest", "chessboard", "castle_night",
                   "mirror_room"]

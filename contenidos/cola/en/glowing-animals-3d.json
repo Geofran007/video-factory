@@ -1,0 +1,166 @@
+{
+  "topic": "Bioluminescence",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Animals that glow in the dark ✨",
+  "hook": "Did you know there are beaches where the waves glow in the dark?",
+  "presenter": "perro",
+  "description": "Glowing waves, fireflies and fish with their own lanterns: it's bioluminescence, a chemical reaction between luciferin and oxygen, helped by the enzyme luciferase, that makes light with almost no heat. In the sea it's so common that, in one study, three in four animals observed could make light. Original 3D animation.",
+  "hashtags": [
+    "bioluminescence",
+    "animals",
+    "ocean",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Bioluminescence",
+      "url": "https://en.wikipedia.org/wiki/Bioluminescence",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Firefly",
+      "url": "https://en.wikipedia.org/wiki/Firefly",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "srep45750",
+      "url": "https://www.nature.com/articles/srep45750",
+      "publisher": "www.nature.com"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Bioluminescence comes from the oxidation of a luciferin catalyzed by a luciferase.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Bioluminescence"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Fireflies use species-specific flash patterns in courtship.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Firefly"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "In Monterey Bay waters, about 76% of the animals observed were bioluminescent.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://www.nature.com/articles/srep45750"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "bio_hook",
+      "narration": "Did you know there are beaches where the waves glow in the dark?",
+      "on_screen_text": "Glowing waves",
+      "highlight_words": [
+        "Glowing"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bio_hook",
+      "narration": "It's not magic: they're tiny plankton that make light when the water moves.",
+      "on_screen_text": "Glowing plankton",
+      "highlight_words": [
+        "plankton"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bio_reaction",
+      "narration": "It's a chemical reaction: a substance called luciferin combines with oxygen, helped by an enzyme called luciferase.",
+      "on_screen_text": "Luciferin + oxygen",
+      "highlight_words": [
+        "oxygen"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bio_reaction",
+      "narration": "The result is cold light: almost all the energy becomes light and almost none becomes heat.",
+      "on_screen_text": "Cold light",
+      "highlight_words": [
+        "Cold"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bio_firefly",
+      "narration": "Fireflies use that chemistry to find a mate, and each species has its own flashing rhythm.",
+      "on_screen_text": "Light signals",
+      "highlight_words": [
+        "Light"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "bio_deep",
+      "narration": "In the sea it's even more common: in one study, three in four animals observed could make light.",
+      "on_screen_text": "3 in 4",
+      "highlight_words": [
+        "3"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bio_deep",
+      "narration": "The anglerfish, for example, uses a light hanging over its head as bait to lure its prey.",
+      "on_screen_text": "Glowing bait",
+      "highlight_words": [
+        "Glowing"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "bio_outro",
+      "narration": "Send this to someone who loves the sea, and tell me if you've ever seen a wave glow.",
+      "on_screen_text": "Have you seen it?",
+      "highlight_words": [
+        "seen"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

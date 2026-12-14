@@ -1,0 +1,166 @@
+{
+  "topic": "La bioluminiscencia",
+  "language": "es",
+  "category": "ciencia",
+  "title": "Animales que brillan en la oscuridad ✨",
+  "hook": "¿Sabías que hay playas donde las olas brillan en la oscuridad?",
+  "presenter": "perro",
+  "description": "Olas que brillan, luciérnagas y peces con su propia linterna: es la bioluminiscencia, una reacción química entre la luciferina y el oxígeno, con ayuda de la enzima luciferasa, que produce luz casi sin calor. En el mar es tan común que, en un estudio, tres de cada cuatro animales observados podían producir luz. Animación 3D propia.",
+  "hashtags": [
+    "bioluminiscencia",
+    "animales",
+    "oceano",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Bioluminescence",
+      "url": "https://en.wikipedia.org/wiki/Bioluminescence",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Firefly",
+      "url": "https://en.wikipedia.org/wiki/Firefly",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "srep45750",
+      "url": "https://www.nature.com/articles/srep45750",
+      "publisher": "www.nature.com"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "La bioluminiscencia se produce por la oxidación de una luciferina catalizada por una luciferasa.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Bioluminescence"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Las luciérnagas usan patrones de destellos propios de cada especie para el cortejo.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Firefly"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "En aguas de la bahía de Monterey, cerca del 76 % de los animales observados eran bioluminiscentes.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://www.nature.com/articles/srep45750"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "bio_hook",
+      "narration": "¿Sabías que hay playas donde las olas brillan en la oscuridad?",
+      "on_screen_text": "Olas que brillan",
+      "highlight_words": [
+        "brillan"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bio_hook",
+      "narration": "No es magia: son seres diminutos del plancton que producen luz cuando el agua se mueve.",
+      "on_screen_text": "Plancton que brilla",
+      "highlight_words": [
+        "Plancton"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bio_reaction",
+      "narration": "Es una reacción química: una sustancia llamada luciferina se une al oxígeno con ayuda de una enzima, la luciferasa.",
+      "on_screen_text": "Luciferina + oxígeno",
+      "highlight_words": [
+        "oxígeno"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bio_reaction",
+      "narration": "El resultado es luz fría: casi toda la energía se convierte en luz y casi nada en calor.",
+      "on_screen_text": "Luz fría",
+      "highlight_words": [
+        "fría"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bio_firefly",
+      "narration": "Las luciérnagas usan esa química para encontrar pareja, y cada especie tiene su propio ritmo de destellos.",
+      "on_screen_text": "Señales de luz",
+      "highlight_words": [
+        "luz"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "bio_deep",
+      "narration": "En el mar es todavía más común: en un estudio, tres de cada cuatro animales observados podían producir luz.",
+      "on_screen_text": "3 de cada 4",
+      "highlight_words": [
+        "3"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bio_deep",
+      "narration": "El rape abisal, por ejemplo, usa una luz que cuelga sobre su cabeza como carnada para atraer a sus presas.",
+      "on_screen_text": "Una carnada de luz",
+      "highlight_words": [
+        "luz"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "bio_outro",
+      "narration": "Mándaselo a alguien que ama el mar, y cuéntame si alguna vez viste una ola brillar.",
+      "on_screen_text": "¿Lo has visto?",
+      "highlight_words": [
+        "visto?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

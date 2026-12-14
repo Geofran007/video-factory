@@ -1,0 +1,161 @@
+{
+  "topic": "The chemistry of firework colors",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Where do firework colors come from? 🎆",
+  "hook": "Where do the colors in fireworks come from?",
+  "presenter": "perro",
+  "description": "Each color comes from a metal: strontium for red, barium for green, copper for blue and sodium for yellow. Heat lifts the metal's electrons to a higher level, and when they drop back they give off light of their own color. Original 3D animation.",
+  "hashtags": [
+    "fireworks",
+    "newyear",
+    "chemistry",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Fireworks",
+      "url": "https://en.wikipedia.org/wiki/Fireworks",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Flame test",
+      "url": "https://en.wikipedia.org/wiki/Flame_test",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Strontium salts give red, barium green, copper blue and sodium yellow.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Fireworks"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Each element emits characteristic colors when its excited electrons return to lower energy levels.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Flame_test"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Blue is the hardest color because copper compounds break down at high temperatures.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Fireworks"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "fue_hook",
+      "narration": "Where do the colors in fireworks come from?",
+      "on_screen_text": "Where do the colors come from?",
+      "highlight_words": [
+        "colors"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fue_shell",
+      "narration": "Each shell carries gunpowder and little pellets called stars, made with different metals.",
+      "on_screen_text": "Gunpowder + stars",
+      "highlight_words": [
+        "stars"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fue_shell",
+      "narration": "The gunpowder launches it into the sky, and a second charge bursts it open and lights the stars.",
+      "on_screen_text": "Up and boom",
+      "highlight_words": [
+        "boom"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fue_colors",
+      "narration": "The color depends on the metal: strontium makes red, barium makes green, copper makes blue and sodium, yellow.",
+      "on_screen_text": "One metal, one color",
+      "highlight_words": [
+        "color"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fue_atoms",
+      "narration": "And why does that happen? Heat gives energy to the metal's electrons and makes them jump to a higher level.",
+      "on_screen_text": "Heat lifts them",
+      "highlight_words": [
+        "lifts"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "fue_atoms",
+      "narration": "When they drop back down, they release that energy as light, and each metal gives off its own color.",
+      "on_screen_text": "Each metal, its light",
+      "highlight_words": [
+        "light"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fue_colors",
+      "narration": "Blue is the hardest: if the flame gets too hot, the copper compound breaks down and the blue is lost.",
+      "on_screen_text": "Blue is the hardest",
+      "highlight_words": [
+        "Blue"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "fue_outro",
+      "narration": "This New Year, when you see a green burst, remember barium. Happy New Year!",
+      "on_screen_text": "Happy New Year!",
+      "highlight_words": [
+        "Year!"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

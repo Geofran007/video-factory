@@ -1,0 +1,182 @@
+{
+  "topic": "Las adaptaciones de los renos al invierno",
+  "language": "es",
+  "category": "ciencia",
+  "title": "Los renos cambian el color de sus ojos 🦌",
+  "hook": "Los renos tienen un superpoder que casi nadie conoce: les cambia el color de los ojos.",
+  "presenter": "perro",
+  "description": "El fondo reflectante de los ojos de los renos pasa de dorado en verano a azul en invierno, lo que les ayuda a captar más luz en la oscuridad del Ártico. Además ven luz ultravioleta y sus pezuñas cambian con las estaciones. Animación 3D propia.",
+  "hashtags": [
+    "renos",
+    "animales",
+    "navidad",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Reindeer",
+      "url": "https://en.wikipedia.org/wiki/Reindeer",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Tapetum lucidum",
+      "url": "https://en.wikipedia.org/wiki/Tapetum_lucidum",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "El tapetum lucidum de los renos cambia de dorado en verano a azul en invierno.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Reindeer"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Los renos pueden ver luz ultravioleta.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Reindeer"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "En invierno las almohadillas de las pezuñas se encogen y dejan expuesto el borde del casco.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Reindeer"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Algunas poblaciones de renos migran miles de kilómetros al año.",
+      "scene_id": "s8",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Reindeer"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "reno_hook",
+      "narration": "Los renos tienen un superpoder que casi nadie conoce: les cambia el color de los ojos.",
+      "on_screen_text": "Ojos que cambian",
+      "highlight_words": [
+        "cambian"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "reno_eyes",
+      "narration": "En verano, el fondo de sus ojos es dorado. En invierno, se vuelve azul.",
+      "on_screen_text": "Dorado → azul",
+      "highlight_words": [
+        "azul"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "reno_eyes",
+      "narration": "Ese fondo refleja la luz, como en los ojos de un gato. En el oscuro invierno del Ártico, el azul les ayuda a captar más luz.",
+      "on_screen_text": "Más luz en invierno",
+      "highlight_words": [
+        "invierno"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "reno_uv",
+      "narration": "Y además ven luz ultravioleta, que nosotros no podemos ver.",
+      "on_screen_text": "Ven ultravioleta",
+      "highlight_words": [
+        "ultravioleta"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "reno_uv",
+      "narration": "Con esa vista, el liquen que comen y la orina de otros animales resaltan oscuros sobre la nieve.",
+      "on_screen_text": "El liquen resalta",
+      "highlight_words": [
+        "liquen"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "reno_hooves",
+      "narration": "Sus pezuñas también cambian: en verano tienen almohadillas blandas, y en invierno se encogen y dejan un borde duro.",
+      "on_screen_text": "Pezuñas de temporada",
+      "highlight_words": [
+        "Pezuñas"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "reno_hooves",
+      "narration": "Ese borde se clava en el hielo, y les sirve para excavar en la nieve buscando comida.",
+      "on_screen_text": "Botas de hielo",
+      "highlight_words": [
+        "hielo"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "reno_hook",
+      "narration": "Y aunque ninguno puede volar, algunos renos recorren miles de kilómetros al año en sus migraciones.",
+      "on_screen_text": "Grandes viajeros",
+      "highlight_words": [
+        "viajeros"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s9",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "reno_outro",
+      "narration": "Mándaselo a alguien que todavía cree que los renos vuelan.",
+      "on_screen_text": "¿Y si vuelan?",
+      "highlight_words": [
+        "vuelan?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

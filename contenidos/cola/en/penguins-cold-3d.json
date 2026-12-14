@@ -1,0 +1,174 @@
+{
+  "topic": "How emperor penguins survive the cold",
+  "language": "en",
+  "category": "ciencia",
+  "title": "How do penguins keep from freezing? 🐧",
+  "hook": "How does a penguin keep from freezing at forty below zero?",
+  "presenter": "perro",
+  "description": "The emperor penguin survives the Antarctic winter with three tricks: tightly packed feathers over a layer of fat, tight huddles where they take turns in the middle, and heat exchange in their legs. Original 3D animation.",
+  "hashtags": [
+    "penguins",
+    "animals",
+    "antarctica",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Emperor penguin",
+      "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Countercurrent exchange",
+      "url": "https://en.wikipedia.org/wiki/Countercurrent_exchange",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Emperor penguins endure temperatures as low as −40 °C in the Antarctic winter.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Emperor_penguin"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Temperatures inside huddles can rise well above 20 °C, and the birds rotate positions.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Emperor_penguin"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Birds use countercurrent heat exchange in their legs to reduce heat loss.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Countercurrent_exchange"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "ping_hook",
+      "narration": "How does a penguin keep from freezing at forty below zero?",
+      "on_screen_text": "Why don't they freeze?",
+      "highlight_words": [
+        "freeze?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ping_hook",
+      "narration": "Emperor penguins spend the winter in Antarctica, in temperatures as low as minus forty and freezing winds.",
+      "on_screen_text": "Down to −40 °C",
+      "highlight_words": [
+        "−40"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ping_feathers",
+      "narration": "First trick: a double coat. It has short, tightly packed feathers on top of a layer of fat.",
+      "on_screen_text": "Feathers + fat",
+      "highlight_words": [
+        "fat"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ping_feathers",
+      "narration": "The feathers trap warm air next to the skin, and the fat holds in heat like a blanket.",
+      "on_screen_text": "A double coat",
+      "highlight_words": [
+        "double"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ping_huddle",
+      "narration": "Second trick: thousands of them pack into a tight huddle to shelter from the wind.",
+      "on_screen_text": "The giant huddle",
+      "highlight_words": [
+        "giant"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "ping_huddle",
+      "narration": "Inside the huddle it can get above twenty degrees. And they take turns: the ones outside move in, and the ones inside move out.",
+      "on_screen_text": "Inside: over 20 °C",
+      "highlight_words": [
+        "20"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ping_feet",
+      "narration": "Third trick, in the legs: warm blood flowing down passes its heat to the cold blood flowing up.",
+      "on_screen_text": "Heat exchange",
+      "highlight_words": [
+        "Heat"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ping_feet",
+      "narration": "So their feet stay cold, but not frozen, and lose very little heat to the ice.",
+      "on_screen_text": "Cold feet, not frozen",
+      "highlight_words": [
+        "frozen"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s9",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "ping_outro",
+      "narration": "Send this to someone who's always cold.",
+      "on_screen_text": "For the always-cold",
+      "highlight_words": [
+        "always-cold"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

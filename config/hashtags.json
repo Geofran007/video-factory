@@ -12,11 +12,11 @@
       "es": ["#espacio", "#astronomia"], "en": ["#space", "#astronomy"]
     },
     "tierra": {
-      "prefijos": ["and", "sub", "gal", "tsu", "mit", "hur", "ray", "sal", "cue", "cub", "hie", "arco", "dia", "arb"],
+      "prefijos": ["and", "sub", "gal", "tsu", "mit", "hur", "ray", "sal", "cue", "cub", "hie", "arco", "dia", "arb", "copo"],
       "es": ["#planetatierra", "#naturaleza"], "en": ["#earthscience", "#nature"]
     },
     "animales": {
-      "prefijos": ["gato", "abe", "pul", "pez", "col", "ceb", "din"],
+      "prefijos": ["gato", "abe", "pul", "pez", "col", "ceb", "din", "ping", "bio", "reno"],
       "es": ["#animales", "#naturaleza"], "en": ["#animals", "#wildlife"]
     },
     "cuerpo": {
@@ -24,7 +24,7 @@
       "es": ["#cuerpohumano", "#biologia"], "en": ["#humanbody", "#biology"]
     },
     "fisica": {
-      "prefijos": ["ima", "mag", "avi", "mic", "net", "nav", "pan", "ball", "room", "pool"],
+      "prefijos": ["ima", "mag", "avi", "mic", "net", "nav", "pan", "ball", "room", "pool", "fue"],
       "es": ["#fisica", "#tecnologia"], "en": ["#physics", "#technology"]
     }
   },
