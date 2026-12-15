@@ -895,5 +895,21 @@
       "hora_recomendada_utc": "2026-12-16T16:00:00+00:00",
       "programado_utc": "2026-12-16T16:00:00Z"
     }
+  },
+  "2026-12-16-tarde": {
+    "es": {
+      "guion": "ojos-de-los-renos-3d",
+      "firma": "reno_hook>reno_eyes>reno_eyes>reno_uv>reno_uv>reno_hooves>reno_hooves>reno_hook>reno_outro",
+      "video_id": "_rN4rpZF4Pk",
+      "hora_recomendada_utc": "2026-12-16T22:00:00+00:00",
+      "programado_utc": "2026-12-16T22:00:00Z"
+    },
+    "en": {
+      "guion": "reindeer-eyes-3d",
+      "firma": "reno_hook>reno_eyes>reno_eyes>reno_uv>reno_uv>reno_hooves>reno_hooves>reno_hook>reno_outro",
+      "video_id": "PcFpb1E48j4",
+      "hora_recomendada_utc": "2026-12-16T22:00:00+00:00",
+      "programado_utc": "2026-12-16T22:00:00Z"
+    }
   }
 }
