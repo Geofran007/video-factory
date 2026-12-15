@@ -879,5 +879,21 @@
       "hora_recomendada_utc": "2026-12-15T23:00:00+00:00",
       "programado_utc": "2026-12-15T23:00:00Z"
     }
+  },
+  "2026-12-16-manana": {
+    "es": {
+      "guion": "pinguinos-frio-3d",
+      "firma": "ping_hook>ping_hook>ping_feathers>ping_feathers>ping_huddle>ping_huddle>ping_feet>ping_feet>ping_outro",
+      "video_id": "oGN9h15-DVo",
+      "hora_recomendada_utc": "2026-12-16T16:00:00+00:00",
+      "programado_utc": "2026-12-16T16:00:00Z"
+    },
+    "en": {
+      "guion": "penguins-cold-3d",
+      "firma": "ping_hook>ping_hook>ping_feathers>ping_feathers>ping_huddle>ping_huddle>ping_feet>ping_feet>ping_outro",
+      "video_id": "fGUr-lsjhIk",
+      "hora_recomendada_utc": "2026-12-16T16:00:00+00:00",
+      "programado_utc": "2026-12-16T16:00:00Z"
+    }
   }
 }
