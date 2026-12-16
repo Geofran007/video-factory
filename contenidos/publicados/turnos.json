@@ -927,5 +927,37 @@
       "hora_recomendada_utc": "2026-12-17T16:00:00+00:00",
       "programado_utc": "2026-12-17T16:00:00Z"
     }
+  },
+  "2026-12-17-tarde": {
+    "es": {
+      "guion": "norad-papa-noel-3d",
+      "firma": "nav_radar>nav_radar>nav_radar>nav_kids>nav_zones>nav_zones>nav_kids>nav_hook>nav_outro",
+      "video_id": "Ov9Clv_ZdbU",
+      "hora_recomendada_utc": "2026-12-17T22:00:00+00:00",
+      "programado_utc": "2026-12-17T22:00:00Z"
+    },
+    "en": {
+      "guion": "norad-santa-3d",
+      "firma": "nav_radar>nav_radar>nav_radar>nav_kids>nav_zones>nav_zones>nav_kids>nav_hook>nav_outro",
+      "video_id": "fUyvLo5zbBw",
+      "hora_recomendada_utc": "2026-12-17T22:00:00+00:00",
+      "programado_utc": "2026-12-17T22:00:00Z"
+    }
+  },
+  "2026-12-17-largo": {
+    "es": {
+      "guion": "podria-papa-noel-repartir-todos-los-regalos",
+      "firma": "nav_hook>nav_speed>nav_gifts>nav_kids>nav_kids>nav_zones>nav_zones>nav_zones>nav_zones>mit_spin>nav_speed>nav_speed>nav_speed>coh_orbit>coh_orbit>met_burn>met_burn>met_burn>nav_gifts>nav_gifts>nav_gifts>nav_hook>nav_hook>nav_radar>nav_radar>nav_kids>nav_kids>nav_kids>nav_hook>nav_hook>nav_outro",
+      "video_id": "oBzRxrKJ1_k",
+      "hora_recomendada_utc": "2026-12-17T23:00:00+00:00",
+      "programado_utc": "2026-12-17T23:00:00Z"
+    },
+    "en": {
+      "guion": "could-santa-deliver-every-present",
+      "firma": "nav_hook>nav_speed>nav_gifts>nav_kids>nav_kids>nav_zones>nav_zones>nav_zones>nav_zones>mit_spin>nav_speed>nav_speed>nav_speed>coh_orbit>coh_orbit>met_burn>met_burn>met_burn>nav_gifts>nav_gifts>nav_gifts>nav_hook>nav_hook>nav_radar>nav_radar>nav_kids>nav_kids>nav_kids>nav_hook>nav_hook>nav_outro",
+      "video_id": "kpCcqpgkR1w",
+      "hora_recomendada_utc": "2026-12-17T23:00:00+00:00",
+      "programado_utc": "2026-12-17T23:00:00Z"
+    }
   }
 }
