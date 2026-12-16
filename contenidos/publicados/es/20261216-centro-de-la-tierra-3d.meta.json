@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "1551960020320417",
+  "facebook_programado_unix": "1797523200",
+  "instagram_media_id": "",
+  "instagram_error": "Instagram no procesó el video (IN_PROGRESS): In Progress: Media is still being processed. · Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿Qué hay en el centro de la Tierra? 🌍🔥",
+  "job_id": "20261216-060017-2452e0",
+  "sent_at": "2026-12-16T06:54:13+00:00"
+}

@@ -911,5 +911,21 @@
       "hora_recomendada_utc": "2026-12-16T22:00:00+00:00",
       "programado_utc": "2026-12-16T22:00:00Z"
     }
+  },
+  "2026-12-17-manana": {
+    "es": {
+      "guion": "centro-de-la-tierra-3d",
+      "firma": "ima_core>mit_hook>sub_plates>sub_melt>ima_core>ima_north>sol_surface>ima_core>and_outro",
+      "video_id": "CKI-lqC9Glg",
+      "hora_recomendada_utc": "2026-12-17T16:00:00+00:00",
+      "programado_utc": "2026-12-17T16:00:00Z"
+    },
+    "en": {
+      "guion": "center-of-the-earth-3d",
+      "firma": "ima_core>mit_hook>sub_plates>sub_melt>ima_core>ima_north>sol_surface>ima_core>and_outro",
+      "video_id": "62x-BhZq9bU",
+      "hora_recomendada_utc": "2026-12-17T16:00:00+00:00",
+      "programado_utc": "2026-12-17T16:00:00Z"
+    }
   }
 }
