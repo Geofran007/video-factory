@@ -1,4 +1,4 @@
-# Muestras de prueba de la voz (voz_zueria) con distintos niveles de expresividad.
+# Muestras de prueba de una voz propia (voz_zueria o mi_voz) con distintos niveles de expresividad.
 # Solo manual: no publica nada. El artefacto dura 1 día.
 name: Muestras de voz
 
@@ -8,6 +8,11 @@ on:
       niveles:
         description: "Pares expresividad:cfg separados por espacios"
         default: "0.3:0.5 0.5:0.5 0.8:0.35"
+      voz:
+        description: "Grabación de referencia"
+        type: choice
+        options: [voz_zueria, mi_voz]
+        default: voz_zueria
 
 permissions:
   contents: read
@@ -36,13 +41,18 @@ jobs:
             .venv-chatterbox/bin/python -m pip install chatterbox-tts==0.1.7
           fi
           .venv-chatterbox/bin/python scripts/setup_chatterbox.py
-      - name: Descifrar la voz (voz_zueria)
+      - name: Descifrar la voz
         env:
           VOICE_PASSPHRASE: ${{ secrets.VOICE_PASSPHRASE }}
+          VOZ: ${{ inputs.voz }}
         run: |
-          mkdir -p models/voz-zueria
+          mkdir -p muestras
+          case "$VOZ" in
+            mi_voz) src=voces/referencia.wav.gpg ;;
+            *)      src=voces/voz-zueria.wav.gpg ;;
+          esac
           gpg --batch --quiet --pinentry-mode loopback --passphrase-fd 0 \
-            --output models/voz-zueria/referencia.wav --decrypt voces/voz-zueria.wav.gpg <<< "$VOICE_PASSPHRASE"
+            --output referencia-muestra.wav --decrypt "$src" <<< "$VOICE_PASSPHRASE"
       - name: Generar muestras
         env:
           NIVELES: ${{ inputs.niveles }}
@@ -60,7 +70,7 @@ jobs:
           ]
           job = {"model_dir": "models/chatterbox-es-latam", "language": "es",
                  "exaggeration": float(e), "cfg_weight": float(c), "temperature": 0.8, "seed": 1234,
-                 "audio_prompt": "models/voz-zueria/referencia.wav",
+                 "audio_prompt": "referencia-muestra.wav",
                  "items": [{"text": t, "out": f"muestras/e{tag}_{k}.wav"} for k, t in zip("ab", frases)]}
           json.dump(job, open(f"muestras/job{tag}.json", "w", encoding="utf-8"), ensure_ascii=False)
           EOF
@@ -74,4 +84,4 @@ jobs:
           retention-days: 1
       - name: Borrar la voz descifrada
         if: always()
-        run: rm -f models/voz-zueria/referencia.wav
+        run: rm -f referencia-muestra.wav
