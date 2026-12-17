@@ -975,5 +975,21 @@
       "hora_recomendada_utc": "2026-12-18T16:00:00+00:00",
       "programado_utc": "2026-12-18T16:00:00Z"
     }
+  },
+  "2026-12-18-tarde": {
+    "es": {
+      "guion": "papa-noel-3d",
+      "firma": "nav_hook>nav_kids>nav_zones>nav_zones>nav_speed>met_burn>met_burn>nav_hook>nav_outro",
+      "video_id": "jqTWEmNfp0I",
+      "hora_recomendada_utc": "2026-12-18T22:00:00+00:00",
+      "programado_utc": "2026-12-18T22:00:00Z"
+    },
+    "en": {
+      "guion": "santa-3d",
+      "firma": "nav_hook>nav_kids>nav_zones>nav_zones>nav_speed>met_burn>met_burn>nav_hook>nav_outro",
+      "video_id": "bk7av5H3Mww",
+      "hora_recomendada_utc": "2026-12-18T22:00:00+00:00",
+      "programado_utc": "2026-12-18T22:00:00Z"
+    }
   }
 }
