@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "facebook_video_id": "1194693063503127",
+  "facebook_programado_unix": "1797609600",
+  "instagram_media_id": "",
+  "instagram_error": "Instagram no procesó el video (IN_PROGRESS): In Progress: Media is still being processed. · Subir Reel a Instagram falló (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "channel": "es",
+  "title": "¿Por qué los copos de nieve tienen seis puntas? ❄️",
+  "job_id": "20261217-055853-f4506f",
+  "sent_at": "2026-12-17T06:44:09+00:00"
+}

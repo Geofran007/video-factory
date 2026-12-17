@@ -959,5 +959,21 @@
       "hora_recomendada_utc": "2026-12-17T23:00:00+00:00",
       "programado_utc": "2026-12-17T23:00:00Z"
     }
+  },
+  "2026-12-18-manana": {
+    "es": {
+      "guion": "copos-de-nieve-3d",
+      "firma": "copo_hook>copo_water>copo_water>copo_grow>copo_grow>copo_unique>copo_hook>copo_outro",
+      "video_id": "wx4iXU0EM9o",
+      "hora_recomendada_utc": "2026-12-18T16:00:00+00:00",
+      "programado_utc": "2026-12-18T16:00:00Z"
+    },
+    "en": {
+      "guion": "snowflakes-3d",
+      "firma": "copo_hook>copo_water>copo_water>copo_grow>copo_grow>copo_unique>copo_hook>copo_outro",
+      "video_id": "ne3X3DJbaBA",
+      "hora_recomendada_utc": "2026-12-18T16:00:00+00:00",
+      "programado_utc": "2026-12-18T16:00:00Z"
+    }
   }
 }
