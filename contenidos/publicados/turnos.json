@@ -991,5 +991,21 @@
       "hora_recomendada_utc": "2026-12-18T22:00:00+00:00",
       "programado_utc": "2026-12-18T22:00:00Z"
     }
+  },
+  "2026-12-19-manana": {
+    "es": {
+      "guion": "fuegos-artificiales-3d",
+      "firma": "fue_hook>fue_shell>fue_shell>fue_colors>fue_atoms>fue_atoms>fue_colors>fue_outro",
+      "video_id": "Zba0zFJW_YU",
+      "hora_recomendada_utc": "2026-12-19T16:00:00+00:00",
+      "programado_utc": "2026-12-19T16:00:00Z"
+    },
+    "en": {
+      "guion": "fireworks-3d",
+      "firma": "fue_hook>fue_shell>fue_shell>fue_colors>fue_atoms>fue_atoms>fue_colors>fue_outro",
+      "video_id": "An2yF-7z4Cg",
+      "hora_recomendada_utc": "2026-12-19T16:00:00+00:00",
+      "programado_utc": "2026-12-19T16:00:00Z"
+    }
   }
 }
