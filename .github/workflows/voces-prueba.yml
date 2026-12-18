@@ -1,0 +1,102 @@
+# Catálogo de voces de prueba (sin clonar): Piper, Kokoro y la voz latina de Chatterbox.
+# Solo manual: no publica nada. El artefacto dura 1 día.
+name: Probar voces
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  voces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Instalar Piper y Kokoro
+        run: pip install piper-tts==1.8.0 kokoro-onnx soundfile
+      - name: Piper (voces en español)
+        run: |
+          mkdir -p voces-prueba models/piper-prueba
+          python -m piper.download_voices --download-dir models/piper-prueba \
+            es_MX-claude-high es_MX-ald-medium es_AR-daniela-high es_ES-davefx-medium \
+            es_ES-sharvard-medium es_ES-carlfm-x_low es_ES-mls_10246-low es_ES-mls_9972-low
+          python - <<'EOF'
+          import wave
+          from pathlib import Path
+          from piper import PiperVoice, SynthesisConfig
+          from frases import FRASES
+          for onnx in sorted(Path("models/piper-prueba").glob("*.onnx")):
+              voice = PiperVoice.load(str(onnx))
+              speakers = range(voice.config.num_speakers) if voice.config.num_speakers > 1 else [None]
+              for spk in speakers:
+                  name = f"piper-{onnx.stem}" + (f"-voz{spk}" if spk is not None else "")
+                  for k, text in zip("ab", FRASES):
+                      with wave.open(f"voces-prueba/{name}_{k}.wav", "wb") as w:
+                          voice.synthesize_wav(text, w, syn_config=SynthesisConfig(speaker_id=spk))
+                  print("ok", name)
+          EOF
+        working-directory: .
+        env:
+          PYTHONPATH: .github/voces
+      - name: Kokoro (voces en español)
+        run: |
+          mkdir -p models/kokoro
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -sSL -o models/kokoro/kokoro-v1.0.onnx "$base/kokoro-v1.0.onnx"
+          curl -sSL -o models/kokoro/voices-v1.0.bin "$base/voices-v1.0.bin"
+          python - <<'EOF'
+          import soundfile as sf
+          from kokoro_onnx import Kokoro
+          from frases import FRASES
+          k = Kokoro("models/kokoro/kokoro-v1.0.onnx", "models/kokoro/voices-v1.0.bin")
+          for v in ("ef_dora", "em_alex", "em_santa"):
+              for key, text in zip("ab", FRASES):
+                  audio, sr = k.create(text, voice=v, speed=1.0, lang="es")
+                  sf.write(f"voces-prueba/kokoro-{v}_{key}.wav", audio, sr)
+              print("ok", v)
+          EOF
+        env:
+          PYTHONPATH: .github/voces
+      - name: Caché de Chatterbox (entorno y modelo ~3 GB)
+        uses: actions/cache@v4
+        with:
+          path: |
+            .venv-chatterbox
+            models/chatterbox-es-latam
+          key: chatterbox-0.1.7-torch2.6.0-${{ runner.os }}-${{ hashFiles('scripts/setup_chatterbox.py') }}
+      - name: Chatterbox (voz latina incluida, sin clonar)
+        run: |
+          if [ ! -x .venv-chatterbox/bin/python ]; then
+            python -m venv .venv-chatterbox
+            .venv-chatterbox/bin/python -m pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            .venv-chatterbox/bin/python -m pip install chatterbox-tts==0.1.7
+          fi
+          .venv-chatterbox/bin/python scripts/setup_chatterbox.py
+          python - <<'EOF'
+          import json
+          from frases import FRASES
+          job = {"model_dir": "models/chatterbox-es-latam", "language": "es", "exaggeration": 0.55,
+                 "cfg_weight": 0.5, "temperature": 0.8, "seed": 1234,
+                 "items": [{"text": t, "out": f"voces-prueba/chatterbox-latam_{k}.wav"} for k, t in zip("ab", FRASES)]}
+          json.dump(job, open("job-latam.json", "w", encoding="utf-8"), ensure_ascii=False)
+          EOF
+          .venv-chatterbox/bin/python scripts/chatterbox_batch.py job-latam.json | tail -1
+        env:
+          PYTHONPATH: .github/voces
+      - name: Licencias de las voces Piper
+        run: |
+          for f in models/piper-prueba/*.onnx.json; do
+            python -c "import json,sys;d=json.load(open(sys.argv[1]));print(sys.argv[1].split('/')[-1], d.get('dataset'), d.get('license', ''))" "$f"
+          done | tee voces-prueba/licencias-piper.txt
+          ls -la voces-prueba
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voces-prueba
+          path: voces-prueba/
+          retention-days: 1
