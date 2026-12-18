@@ -1007,5 +1007,37 @@
       "hora_recomendada_utc": "2026-12-19T16:00:00+00:00",
       "programado_utc": "2026-12-19T16:00:00Z"
     }
+  },
+  "2026-12-19-tarde": {
+    "es": {
+      "guion": "animales-que-brillan-3d",
+      "firma": "bio_hook>bio_hook>bio_reaction>bio_reaction>bio_firefly>bio_deep>bio_deep>bio_outro",
+      "video_id": "JNcbhh2xY_Y",
+      "hora_recomendada_utc": "2026-12-19T22:00:00+00:00",
+      "programado_utc": "2026-12-19T22:00:00Z"
+    },
+    "en": {
+      "guion": "glowing-animals-3d",
+      "firma": "bio_hook>bio_hook>bio_reaction>bio_reaction>bio_firefly>bio_deep>bio_deep>bio_outro",
+      "video_id": "Px6CUdkey5Y",
+      "hora_recomendada_utc": "2026-12-19T22:00:00+00:00",
+      "programado_utc": "2026-12-19T22:00:00Z"
+    }
+  },
+  "2026-12-19-largo": {
+    "es": {
+      "guion": "por-que-hay-navidad-con-calor-y-con-frio",
+      "firma": "est_december>est_hook>est_orbit>est_distance>est_distance>est_distance>est_tilt>est_tilt>est_orbit>est_orbit>est_december>est_rays>est_december>est_june>est_june>est_december>est_december>est_equator>est_equator>est_equator>est_equator>mit_day>and_cotopaxi>est_distance>est_rays>est_rays>est_hook>est_hook>est_hook>est_outro",
+      "video_id": "5FJc87xvxns",
+      "hora_recomendada_utc": "2026-12-19T23:00:00+00:00",
+      "programado_utc": "2026-12-19T23:00:00Z"
+    },
+    "en": {
+      "guion": "why-christmas-is-hot-in-some-places",
+      "firma": "est_december>est_hook>est_orbit>est_distance>est_distance>est_distance>est_tilt>est_tilt>est_orbit>est_orbit>est_december>est_rays>est_december>est_june>est_june>est_december>est_december>est_equator>est_equator>est_equator>est_equator>mit_day>and_cotopaxi>est_distance>est_rays>est_rays>est_hook>est_hook>est_hook>est_outro",
+      "video_id": "NQrgaVPg6b0",
+      "hora_recomendada_utc": "2026-12-19T23:00:00+00:00",
+      "programado_utc": "2026-12-19T23:00:00Z"
+    }
   }
 }
