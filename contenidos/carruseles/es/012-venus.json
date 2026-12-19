@@ -1,0 +1,82 @@
+{
+  "language": "es",
+  "colors": [
+    "#5e2a0f",
+    "#d6740b"
+  ],
+  "caption": "🪐 Un planeta donde un giro dura más que un año. Desliza.\n\nFuente: https://en.wikipedia.org/wiki/Venus",
+  "hashtags": [
+    "#venus",
+    "#espacio",
+    "#astronomia",
+    "#ciencia",
+    "#sabiasque"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Venus"
+  ],
+  "slides": [
+    {
+      "layout": "cover",
+      "model3d": "ven_hook",
+      "at": 0.5,
+      "tag": "CIENCIA EN 30 SEG",
+      "fact": "Venus hace todo al revés",
+      "highlight": [
+        "revés"
+      ],
+      "detail": "Tres datos de nuestro vecino.",
+      "swipe": "Desliza →"
+    },
+    {
+      "layout": "fact",
+      "model3d": "ven_orbit",
+      "at": 0.7,
+      "tag": "DATO 1/3",
+      "big": "243 días",
+      "fact": "tarda en girar una vez. Pero da la vuelta al Sol en solo 225: un giro dura más que su año.",
+      "highlight": [
+        "225:",
+        "año."
+      ],
+      "swipe": "Desliza →"
+    },
+    {
+      "layout": "fact",
+      "model3d": "ven_reverse",
+      "at": 0.5,
+      "tag": "DATO 2/3",
+      "big": "Al revés",
+      "fact": "Gira en sentido contrario a la Tierra. Desde allí, el Sol saldría por el oeste.",
+      "highlight": [
+        "contrario",
+        "oeste."
+      ],
+      "swipe": "Desliza →"
+    },
+    {
+      "layout": "fact",
+      "model3d": "ven_hot",
+      "at": 0.8,
+      "tag": "DATO 3/3",
+      "big": "464 °C",
+      "fact": "en su superficie. Es el planeta más caliente del sistema solar, más que Mercurio.",
+      "highlight": [
+        "caliente",
+        "Mercurio."
+      ],
+      "swipe": "Desliza →"
+    },
+    {
+      "layout": "cta",
+      "model3d": "ven_hook",
+      "at": 0.8,
+      "tag": "FUENTES ABAJO ↓",
+      "fact": "¿Lo sabías? 🤯",
+      "highlight": [
+        "sabías?"
+      ],
+      "detail": "Guárdalo y compártelo con alguien que ama el espacio 🚀"
+    }
+  ]
+}

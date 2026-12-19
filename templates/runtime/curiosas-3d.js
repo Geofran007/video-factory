@@ -257,9 +257,9 @@
     const { scene, camera } = st; const bub = bubbles(scene); let up;
     const J = jelly();
     if (variant === 'size') {
-      const f = finger(1.5, 0.6); f.g.position.set(-0.75, -1.0, 0); scene.add(f.g); f.wrinkle(0); ball(scene, 0.36, std(0xf8d8cc, { roughness: 0.2 }), [-0.75, 0.5, 0.42], [1, 1.35, 0.6]); J.g.scale.setScalar(0.42); J.g.position.set(0.75, 0.75, 0); scene.add(J.g);
-      rod(scene, [0.48, 0.1, 0.2], [1.02, 0.1, 0.2], 0.018, basic(0xffc94a)); [0.48, 1.02].forEach((x) => rod(scene, [x, 0.02, 0.2], [x, 0.18, 0.2], 0.018, basic(0xffc94a)));
-      st.label({ text: 'unos 4,5 mm', p: [0.75, 0.1, 0.2], t0: 0.5, color: COL.gold, size: 46, dy: -150 }); up = () => {};
+      const f = finger(1.5, 0.6); f.g.position.set(-0.75, -1.0, 0); scene.add(f.g); f.wrinkle(0); ball(scene, 0.36, std(0xf8d8cc, { roughness: 0.2 }), [-0.75, 0.5, 0.42], [1, 1.35, 0.6]); J.g.scale.setScalar(0.42); J.g.position.set(0.75, 0.5, 0); scene.add(J.g);
+      rod(scene, [0.48, -0.15, 0.2], [1.02, -0.15, 0.2], 0.018, basic(0xffc94a)); [0.48, 1.02].forEach((x) => rod(scene, [x, -0.23, 0.2], [x, -0.07, 0.2], 0.018, basic(0xffc94a)));
+      st.label({ text: 'unos 4,5 mm', p: [0.75, -0.15, 0.2], t0: 0.5, color: COL.gold, size: 46, dy: -150 }); up = () => {};
     } else if (variant === 'cycle') {
       J.g.scale.setScalar(0.6); J.g.position.set(0, 0.62, 0); scene.add(J.g); const P = new T.Group(); P.position.set(0, -0.95, 0); P.scale.setScalar(0.75); scene.add(P); [-0.35, 0, 0.35].forEach((x, i) => { const p = polyp(0.6 + (i === 1 ? 0.2 : 0)); p.position.x = x; P.add(p); });
       // Dos flechas: crecer (derecha) y volver atrás (izquierda), que se encienden por turnos.

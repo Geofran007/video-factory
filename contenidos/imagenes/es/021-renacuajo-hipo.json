@@ -1,0 +1,32 @@
+{
+  "language": "es",
+  "colors": [
+    "#0a4a3a",
+    "#16a078"
+  ],
+  "caption": "🐸 Es solo una hipótesis: todavía nadie sabe con seguridad para qué sirve el hipo.\n\nFuente: https://en.wikipedia.org/wiki/Hiccup",
+  "hashtags": [
+    "#hipo",
+    "#biologia",
+    "#evolucion",
+    "#ciencia",
+    "#sabiasque"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hiccup"
+  ],
+  "slides": [
+    {
+      "layout": "bubble",
+      "model3d": "hip_tadpole",
+      "at": 0.5,
+      "tag": "¿SABÍAS QUE…?",
+      "big": "¿Un recuerdo?",
+      "fact": "Una hipótesis dice que heredamos el hipo de animales que respiraban como los renacuajos.",
+      "highlight": [
+        "hipo",
+        "renacuajos."
+      ]
+    }
+  ]
+}

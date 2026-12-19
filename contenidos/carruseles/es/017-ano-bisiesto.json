@@ -1,0 +1,83 @@
+{
+  "language": "es",
+  "colors": [
+    "#1a1a5e",
+    "#5a3ad6"
+  ],
+  "caption": "📅 ¿Por qué un año tiene 366 días de vez en cuando? Desliza.\n\nFuentes: https://en.wikipedia.org/wiki/Leap_year · https://en.wikipedia.org/wiki/Gregorian_calendar",
+  "hashtags": [
+    "#bisiesto",
+    "#calendario",
+    "#tierra",
+    "#ciencia",
+    "#sabiasque"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Leap_year",
+    "https://en.wikipedia.org/wiki/Gregorian_calendar"
+  ],
+  "slides": [
+    {
+      "layout": "cover",
+      "model3d": "bis_hook",
+      "at": 0.5,
+      "tag": "CIENCIA EN 30 SEG",
+      "fact": "¿De dónde sale el 29 de febrero?",
+      "highlight": [
+        "29"
+      ],
+      "detail": "Tres datos del calendario.",
+      "swipe": "Desliza →"
+    },
+    {
+      "layout": "fact",
+      "model3d": "bis_orbit",
+      "at": 0.9,
+      "tag": "DATO 1/3",
+      "big": "Casi 6 horas",
+      "fact": "de más tarda la Tierra en dar la vuelta al Sol, además de los 365 días.",
+      "highlight": [
+        "Tierra",
+        "365"
+      ],
+      "swipe": "Desliza →"
+    },
+    {
+      "layout": "fact",
+      "model3d": "bis_rule",
+      "at": 0.9,
+      "tag": "DATO 2/3",
+      "big": "2100 no será",
+      "fact": "bisiesto. Los años que terminan en 00 solo lo son si se dividen entre 400, como el 2000.",
+      "highlight": [
+        "400,",
+        "2000."
+      ],
+      "swipe": "Desliza →"
+    },
+    {
+      "layout": "fact",
+      "model3d": "bis_skip",
+      "at": 0.9,
+      "tag": "DATO 3/3",
+      "big": "10 días menos",
+      "fact": "En 1582, después del 4 de octubre vino el 15. Así se corrigió el calendario.",
+      "highlight": [
+        "4",
+        "15."
+      ],
+      "swipe": "Desliza →"
+    },
+    {
+      "layout": "cta",
+      "model3d": "bis_hook",
+      "at": 0.7,
+      "tag": "FUENTES ABAJO ↓",
+      "fact": "¿Lo sabías? 🤯",
+      "highlight": [
+        "sabías?"
+      ],
+      "detail": "Etiqueta a alguien que cumple años el 29 de febrero 🎂"
+    }
+  ]
+}

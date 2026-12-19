@@ -144,7 +144,7 @@
   }
   function flamingoScene(canvas, v) {
     const st = stage(canvas, { bg: 0x7ac0d4, fog: [0x8accd8, 8, 26], stars: false, hemi: 1.0, moon: 1.0 }); const { scene } = st; const w = ground(scene, 0x2a8aa4, -0.95); w.material.roughness = 0.2; let up;
-    const F = flamingo(); F.g.scale.setScalar(0.86); F.g.position.y = -0.14; let extra = () => {}; scene.add(F.g);
+    const F = flamingo(); F.g.scale.setScalar(0.76); F.g.position.y = -0.24; let extra = () => {}; scene.add(F.g);
     if (v === 'hook' || v === 'outro') { [[-1.35, -1.8, 0.8], [1.5, -2.4, 0.85], [-0.4, -3.6, 0.9]].forEach(([x, z, s], i) => { const f = flamingo(); f.g.position.set(x, -0.95 + 0.95 * s, z); f.g.scale.setScalar(s); f.g.rotation.y = i * 2.4; f.tuck(i % 2); scene.add(f.g); }); if (v === 'outro') fade(st); }
     if (v === 'chick') {
       F.g.position.x = -0.45; const c = new T.Group(); c.position.set(0.95, -0.95, 0.3); scene.add(c); const gm = std(0x9a9294); ball(c, 0.22, gm, [0, 0.42, 0], [1.2, 0.95, 0.95]); tube(c, [[0.16, 0.48, 0], [0.26, 0.62, 0], [0.22, 0.78, 0]], 0.05, gm); ball(c, 0.1, gm, [0.23, 0.82, 0]); const bk = mesh(c, new T.ConeGeometry(0.035, 0.14, 12), std(0x3a3638), [0.36, 0.8, 0]); bk.rotation.z = -PI / 2; [-1, 1].forEach((s) => { ball(c, 0.016, basic(0x111111), [0.28, 0.85, s * 0.085]); rod(c, [0, 0.28, s * 0.07], [0, 0.02, s * 0.07], 0.018, std(0x6a6062)); });

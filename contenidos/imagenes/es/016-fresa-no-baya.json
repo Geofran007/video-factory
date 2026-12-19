@@ -1,0 +1,33 @@
+{
+  "language": "es",
+  "colors": [
+    "#5e0f1a",
+    "#e0303a"
+  ],
+  "caption": "🍓 En la fresa, cada puntito amarillo es un fruto con su semilla dentro.\n\nFuentes: https://en.wikipedia.org/wiki/Strawberry · https://en.wikipedia.org/wiki/Berry_(botany)",
+  "hashtags": [
+    "#fresa",
+    "#frutas",
+    "#botanica",
+    "#ciencia",
+    "#sabiasque"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Strawberry",
+    "https://en.wikipedia.org/wiki/Berry_(botany)"
+  ],
+  "slides": [
+    {
+      "layout": "bubble",
+      "model3d": "fre_hook",
+      "at": 0.5,
+      "tag": "¿SABÍAS QUE…?",
+      "big": "No es una baya",
+      "fact": "Para la ciencia, la fresa no es una baya. La banana, en cambio, sí lo es.",
+      "highlight": [
+        "fresa",
+        "banana,"
+      ]
+    }
+  ]
+}

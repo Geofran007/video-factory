@@ -1,0 +1,82 @@
+{
+  "language": "es",
+  "colors": [
+    "#0f4a2a",
+    "#1a9e5a"
+  ],
+  "caption": "🐻 Mide medio milímetro y sobrevivió al espacio. Desliza.\n\nFuente: https://en.wikipedia.org/wiki/Tardigrade",
+  "hashtags": [
+    "#tardigrado",
+    "#animales",
+    "#microscopio",
+    "#ciencia",
+    "#sabiasque"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tardigrade"
+  ],
+  "slides": [
+    {
+      "layout": "cover",
+      "model3d": "tar_hook",
+      "at": 0.5,
+      "tag": "CIENCIA EN 30 SEG",
+      "fact": "El animal más resistente cabe en un punto",
+      "highlight": [
+        "resistente"
+      ],
+      "detail": "Tres datos del oso de agua.",
+      "swipe": "Desliza →"
+    },
+    {
+      "layout": "fact",
+      "model3d": "tar_size",
+      "at": 0.5,
+      "tag": "DATO 1/3",
+      "big": "0,5 mm",
+      "fact": "mide más o menos un tardígrado. Tiene ocho patas y vive en el musgo, hasta en los techos.",
+      "highlight": [
+        "ocho",
+        "musgo,"
+      ],
+      "swipe": "Desliza →"
+    },
+    {
+      "layout": "fact",
+      "model3d": "tar_tun",
+      "at": 0.95,
+      "tag": "DATO 2/3",
+      "big": "En pausa",
+      "fact": "Cuando se seca, encoge las patas, se hace una bolita y detiene su metabolismo.",
+      "highlight": [
+        "seca,",
+        "metabolismo."
+      ],
+      "swipe": "Desliza →"
+    },
+    {
+      "layout": "fact",
+      "model3d": "tar_space",
+      "at": 0.4,
+      "tag": "DATO 3/3",
+      "big": "10 días",
+      "fact": "pasaron varios en el espacio en 2007. El vacío casi no les afectó; los rayos ultravioleta, sí.",
+      "highlight": [
+        "espacio",
+        "vacío"
+      ],
+      "swipe": "Desliza →"
+    },
+    {
+      "layout": "cta",
+      "model3d": "tar_hook",
+      "at": 0.8,
+      "tag": "FUENTES ABAJO ↓",
+      "fact": "¿Lo sabías? 🤯",
+      "highlight": [
+        "sabías?"
+      ],
+      "detail": "¿Qué nombre le pondrías? Dilo en los comentarios 👇"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "language": "es",
+  "colors": [
+    "#0f4a5e",
+    "#16a3c8"
+  ],
+  "caption": "🖐️ No es que la piel se hinche como una esponja: lo ordena tu sistema nervioso.\n\nFuente: https://en.wikipedia.org/wiki/Wrinkle",
+  "hashtags": [
+    "#cuerpohumano",
+    "#biologia",
+    "#agua",
+    "#ciencia",
+    "#sabiasque"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wrinkle"
+  ],
+  "slides": [
+    {
+      "layout": "bubble",
+      "model3d": "ded_hook",
+      "at": 0.9,
+      "tag": "¿SABÍAS QUE…?",
+      "big": "20 % menos",
+      "fact": "de fuerza necesitas para sujetar objetos mojados con los dedos arrugados, según un estudio de 2021.",
+      "highlight": [
+        "mojados",
+        "arrugados,"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "language": "es",
+  "colors": [
+    "#1a4a0f",
+    "#4a9e2a"
+  ],
+  "caption": "🌳 Los parientes más antiguos de los tiburones son de hace unos 439 millones de años.\n\nFuentes: https://en.wikipedia.org/wiki/Wattieza · https://en.wikipedia.org/wiki/Shark",
+  "hashtags": [
+    "#arboles",
+    "#tiburon",
+    "#prehistoria",
+    "#ciencia",
+    "#sabiasque"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wattieza",
+    "https://en.wikipedia.org/wiki/Shark"
+  ],
+  "slides": [
+    {
+      "layout": "bubble",
+      "model3d": "tib_tree",
+      "at": 0.5,
+      "tag": "¿SABÍAS QUE…?",
+      "big": "385 millones",
+      "fact": "de años tiene el primer árbol que conocemos. Los parientes de los tiburones ya nadaban antes.",
+      "highlight": [
+        "árbol",
+        "tiburones"
+      ]
+    }
+  ]
+}

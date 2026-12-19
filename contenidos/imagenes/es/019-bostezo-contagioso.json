@@ -1,0 +1,32 @@
+{
+  "language": "es",
+  "colors": [
+    "#2a1a5e",
+    "#7a4ad6"
+  ],
+  "caption": "🥱 ¿Bostezaste al leer esto? Dilo en los comentarios.\n\nFuente: https://en.wikipedia.org/wiki/Yawn",
+  "hashtags": [
+    "#bostezo",
+    "#perros",
+    "#cerebro",
+    "#ciencia",
+    "#sabiasque"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yawn"
+  ],
+  "slides": [
+    {
+      "layout": "bubble",
+      "model3d": "bos_spread",
+      "at": 0.25,
+      "tag": "¿SABÍAS QUE…?",
+      "big": "¡Se contagia!",
+      "fact": "Ver bostezar puede hacerte bostezar. También se ha visto en perros y chimpancés.",
+      "highlight": [
+        "bostezar.",
+        "perros"
+      ]
+    }
+  ]
+}

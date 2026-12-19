@@ -1,0 +1,32 @@
+{
+  "language": "es",
+  "colors": [
+    "#0f3a5e",
+    "#1690c8"
+  ],
+  "caption": "😮 Charles Osborne tuvo hipo de 1922 a 1990: se calculan unos 430 millones de hipos.\n\nFuente: https://en.wikipedia.org/wiki/Hiccup",
+  "hashtags": [
+    "#hipo",
+    "#cuerpohumano",
+    "#curiosidades",
+    "#ciencia",
+    "#sabiasque"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hiccup"
+  ],
+  "slides": [
+    {
+      "layout": "bubble",
+      "model3d": "hip_hook",
+      "at": 0.28,
+      "tag": "¿SABÍAS QUE…?",
+      "big": "68 años",
+      "fact": "con hipo tuvo Charles Osborne. Es el ataque de hipo más largo que se conoce.",
+      "highlight": [
+        "hipo",
+        "largo"
+      ]
+    }
+  ]
+}

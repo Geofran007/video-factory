@@ -1,0 +1,32 @@
+{
+  "language": "es",
+  "colors": [
+    "#06202e",
+    "#1a5a78"
+  ],
+  "caption": "🦈 La edad se calculó en 392 años, con un margen de 120 arriba o abajo.\n\nFuente: https://en.wikipedia.org/wiki/Greenland_shark",
+  "hashtags": [
+    "#tiburon",
+    "#oceano",
+    "#animales",
+    "#ciencia",
+    "#sabiasque"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Greenland_shark"
+  ],
+  "slides": [
+    {
+      "layout": "bubble",
+      "model3d": "tib_greenland",
+      "at": 0.5,
+      "tag": "¿SABÍAS QUE…?",
+      "big": "392 años",
+      "fact": "le calcularon a una hembra de tiburón de Groenlandia, el vertebrado que más vive.",
+      "highlight": [
+        "Groenlandia,",
+        "vive."
+      ]
+    }
+  ]
+}
