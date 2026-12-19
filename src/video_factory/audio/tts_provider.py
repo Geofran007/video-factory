@@ -81,6 +81,23 @@ class PiperTTS:
         return self.synthesize_many([SynthesisItem(text, out_path)], voice=voice, speed=speed)[0]
 
 
+def voice_filters(voice: dict[str, Any], tempo: float, sample_rate: int) -> str | None:
+    """Filtros de FFmpeg posteriores a la síntesis; None si la voz no necesita ninguno.
+
+    `pitch_semitones` mueve tono y timbre juntos (asetrate), que evita el sonido metálico, y se compensa
+    en atempo para que la duración dependa solo de `tempo`. `filter` añade ecualización o compresión.
+    """
+    pitch = 2 ** (float(voice.get("pitch_semitones", 0.0)) / 12)
+    chain = []
+    if abs(pitch - 1.0) > 1e-3:
+        chain += [f"asetrate={round(sample_rate * pitch)}", "aresample=48000"]
+    if abs(tempo / pitch - 1.0) > 1e-3:
+        chain.append(f"atempo={tempo / pitch:.4f}")
+    if voice.get("filter"):
+        chain.append(voice["filter"])
+    return ",".join(chain) or None
+
+
 class ChatterboxTTS:
     """Chatterbox Multilingual (MIT) en su propio entorno (.venv-chatterbox). Muy lento sin GPU."""
 
@@ -141,12 +158,14 @@ class ChatterboxTTS:
         results = []
         for r in raw:
             out, dur = Path(r["out"]), float(r["duration"])
-            if abs(tempo - 1.0) > 1e-3:
+            rate = int(r["sample_rate"])
+            filters = voice_filters(v, tempo, rate)
+            if filters:
                 fast = out.with_name(out.stem + ".tempo.wav")
-                run_ffmpeg(["-i", str(out), "-af", f"atempo={tempo:.4f}", "-c:a", "pcm_s16le", str(fast)])
+                run_ffmpeg(["-i", str(out), "-af", filters, "-ar", str(rate), "-c:a", "pcm_s16le", str(fast)])
                 fast.replace(out)
                 dur = duration_of(out)
-            results.append(SynthesisResult(out, dur, int(r["sample_rate"]), None))
+            results.append(SynthesisResult(out, dur, rate, None))
         return results
 
 

@@ -25,3 +25,12 @@ def test_tempo_per_language(tmp_path, monkeypatch, language, expected):
     monkeypatch.setattr(tts_provider, "duration_of", lambda p: 1.7)
     tts.synthesize_many([SynthesisItem("hi", out)], voice="v", language=language)
     assert filters == ([expected] if expected else [])
+
+
+def test_pitch_keeps_duration_and_adds_filter():
+    chain = tts_provider.voice_filters({"pitch_semitones": -3, "filter": "highpass=f=70"}, 1.15, 24000)
+    assert chain == "asetrate=20182,aresample=48000,atempo=1.3676,highpass=f=70"
+
+
+def test_voice_without_changes_has_no_filters():
+    assert tts_provider.voice_filters({}, 1.0, 24000) is None

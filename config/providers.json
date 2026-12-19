@@ -66,6 +66,8 @@
         "label": "Voz zueria (propia) · Chatterbox (muy lenta sin GPU)",
         "license": "Voz propia del autor",
         "attribution": null,
+        "pitch_semitones": -3,
+        "filter": "highpass=f=70,equalizer=f=320:t=q:w=1.2:g=-3,equalizer=f=3500:t=q:w=1:g=4,treble=g=2:f=8000,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,alimiter=limit=0.85:level=0:latency=1",
         "exaggeration": 0.5,
         "tempo": 1.15,
         "tempo_en": 1.0,
