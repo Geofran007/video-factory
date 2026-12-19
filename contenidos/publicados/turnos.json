@@ -1107,5 +1107,23 @@
       "hora_recomendada_utc": "2026-12-20T22:00:00+00:00",
       "programado_utc": "2026-12-20T22:00:00Z"
     }
+  },
+  "2026-12-19-carrusel": {
+    "es": {
+      "guion": "011-perros",
+      "facebook_post_id": "1434853879715110_122119085103557238",
+      "instagram_id": "",
+      "instagram_error": "Publicar carrusel en Instagram falló (403): Application request limit reached",
+      "hora_recomendada_utc": "2026-12-19T17:00:00+00:00"
+    }
+  },
+  "2026-12-20-carrusel": {
+    "es": {
+      "guion": "012-venus",
+      "facebook_post_id": "1434853879715110_122119086105557238",
+      "instagram_id": "",
+      "instagram_error": "Publicar carrusel en Instagram falló (403): Application request limit reached",
+      "hora_recomendada_utc": "2026-12-20T17:00:00+00:00"
+    }
   }
 }
