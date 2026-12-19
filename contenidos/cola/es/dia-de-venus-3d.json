@@ -1,0 +1,152 @@
+{
+  "topic": "En Venus un giro dura más que un año",
+  "language": "es",
+  "category": "ciencia",
+  "title": "El planeta donde un giro dura más que un año 🪐",
+  "hook": "Hay un planeta donde un solo giro dura más que todo el año.",
+  "presenter": "perro",
+  "description": "Venus tarda 243 días terrestres en dar un giro completo, pero solo 225 en dar la vuelta al Sol. Además gira al revés y es el planeta más caliente, con unos 464 °C. Como gira al revés, de un mediodía al siguiente pasan unos 117 días. Animación 3D propia.",
+  "hashtags": [
+    "venus",
+    "espacio",
+    "planetas",
+    "astronomia",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Venus",
+      "url": "https://en.wikipedia.org/wiki/Venus",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Venus rota en 243 días terrestres y orbita el Sol en 224,7.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Venus"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Venus tiene rotación retrógrada, opuesta a la de la Tierra.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Venus"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El día solar de Venus dura 116,75 días terrestres.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Venus"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "La superficie de Venus está a unos 464 °C; es el planeta más caliente del sistema solar.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Venus"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "ven_hook",
+      "narration": "Hay un planeta donde un solo giro dura más que todo el año.",
+      "on_screen_text": "Un giro más largo que un año",
+      "highlight_words": [
+        "año"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ven_hook",
+      "narration": "Es Venus, nuestro vecino. Es casi del tamaño de la Tierra, pero gira lentísimo.",
+      "on_screen_text": "Venus gira lentísimo",
+      "highlight_words": [
+        "lentísimo"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ven_orbit",
+      "narration": "Da la vuelta al Sol en doscientos veinticinco días. Pero para girar una vez sobre sí mismo necesita doscientos cuarenta y tres.",
+      "on_screen_text": "Año: 225 · Giro: 243",
+      "highlight_words": [
+        "243"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "ven_reverse",
+      "narration": "Y además gira al revés que la Tierra. Si pudieras ver el Sol desde allí, saldría por el oeste.",
+      "on_screen_text": "Gira al revés",
+      "highlight_words": [
+        "revés"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ven_reverse",
+      "narration": "Por ese giro al revés, de un mediodía al siguiente pasan unos ciento diecisiete días de los nuestros.",
+      "on_screen_text": "Cada mediodía: 117 días",
+      "highlight_words": [
+        "117"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ven_hot",
+      "narration": "Mejor no lo visites: su superficie está a unos cuatrocientos sesenta y cuatro grados. Es el planeta más caliente del sistema solar.",
+      "on_screen_text": "¡464 °C!",
+      "highlight_words": [
+        "¡464"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "ven_outro",
+      "narration": "Mándaselo a alguien que dice que el día se le hace eterno.",
+      "on_screen_text": "Un día eterno",
+      "highlight_words": [
+        "eterno"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

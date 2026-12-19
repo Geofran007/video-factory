@@ -122,7 +122,13 @@ Model3D = Literal["ball", "room", "pool", "pyramid", "earth",
                   "copo_hook", "copo_water", "copo_grow", "copo_unique", "copo_outro", "ping_hook", "ping_feathers",
                   "ping_huddle", "ping_feet", "ping_outro", "fue_hook", "fue_shell", "fue_colors", "fue_atoms",
                   "fue_outro", "bio_hook", "bio_firefly", "bio_reaction", "bio_deep", "bio_outro", "reno_hook",
-                  "reno_eyes", "reno_uv", "reno_hooves", "reno_outro"]
+                  "reno_eyes", "reno_uv", "reno_hooves", "reno_outro",
+                  # Tanda 13 (curiosas-3d.js): perros, dedos, Venus, medusa, tiburones y bisiestos
+                  "olf_hook", "olf_receptors", "olf_area", "olf_messages", "olf_outro", "ded_hook", "ded_vessel",
+                  "ded_nerve", "ded_grip", "ded_force", "ded_outro", "ven_hook", "ven_orbit", "ven_reverse",
+                  "ven_hot", "ven_outro", "med_hook", "med_size", "med_cycle", "med_polyp", "med_danger",
+                  "med_outro", "tib_hook", "tib_timeline", "tib_tree", "tib_greenland", "tib_outro", "bis_hook",
+                  "bis_orbit", "bis_sum", "bis_rule", "bis_skip", "bis_outro"]
 # Caricatura: personajes originales del proyecto que actúan sobre un escenario (templates/runtime/cartoon.js).
 Setting = Literal["house", "street", "train", "great_hall", "sky", "corridor", "forest", "chessboard", "castle_night",
                   "mirror_room"]

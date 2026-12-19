@@ -1,0 +1,136 @@
+{
+  "topic": "Por qué existen los años bisiestos",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Por qué existe el 29 de febrero? 📅🌍",
+  "hook": "¿Por qué cada cuatro años aparece un día de la nada, el veintinueve de febrero?",
+  "presenter": "perro",
+  "description": "La Tierra tarda unos 365,2422 días en dar la vuelta al Sol: casi 6 horas más que el calendario. Cada cuatro años las juntamos en el 29 de febrero, con una excepción en los siglos. Y en 1582 hubo que saltarse 10 días. El hueco del video está exagerado para que se vea. Animación 3D propia.",
+  "hashtags": [
+    "bisiesto",
+    "calendario",
+    "espacio",
+    "tierra",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Leap year",
+      "url": "https://en.wikipedia.org/wiki/Leap_year",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Gregorian calendar",
+      "url": "https://en.wikipedia.org/wiki/Gregorian_calendar",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "El año trópico dura unos 365,2422 días, casi seis horas más que 365.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Leap_year"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Los años divisibles entre 100 no son bisiestos, salvo los divisibles entre 400.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Leap_year"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "En 1582, al jueves 4 de octubre le siguió el viernes 15 de octubre.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Gregorian_calendar"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "bis_hook",
+      "narration": "¿Por qué cada cuatro años aparece un día de la nada, el veintinueve de febrero?",
+      "on_screen_text": "Un día de la nada",
+      "highlight_words": [
+        "nada"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bis_orbit",
+      "narration": "Porque la Tierra no tarda trescientos sesenta y cinco días justos en dar la vuelta al Sol. Tarda casi seis horas más.",
+      "on_screen_text": "365 días… y casi 6 horas",
+      "highlight_words": [
+        "6"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bis_sum",
+      "narration": "En cuatro años, esas horas suman casi un día entero. Entonces lo agregamos a febrero.",
+      "on_screen_text": "4 años = 1 día más",
+      "highlight_words": [
+        "1"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "bis_rule",
+      "narration": "Pero es un poquito menos de seis horas. Por eso los años que terminan en dos ceros no son bisiestos, salvo que se dividan entre cuatrocientos: el dos mil sí, el dos mil cien no.",
+      "on_screen_text": "2000 sí, 2100 no",
+      "highlight_words": [
+        "2100"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bis_skip",
+      "narration": "Antes no existía esa regla y el calendario se desfasó. Para corregirlo, en mil quinientos ochenta y dos, después del cuatro de octubre vino el quince.",
+      "on_screen_text": "Se saltaron 10 días",
+      "highlight_words": [
+        "10"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "bis_outro",
+      "narration": "¿Conoces a alguien que cumpla años el veintinueve de febrero? Mándaselo.",
+      "on_screen_text": "¿Cumple el 29?",
+      "highlight_words": [
+        "29?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

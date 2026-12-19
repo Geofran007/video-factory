@@ -1,0 +1,162 @@
+{
+  "topic": "The shark lineage is older than trees",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Sharks before trees? 🦈🌳",
+  "hook": "The shark family is older than trees. Yes, than trees.",
+  "presenter": "perro",
+  "description": "The oldest relatives of sharks appeared about 439 million years ago; the first known trees, about 385 million. Modern sharks came later, around 200 million years ago. Original 3D animation.",
+  "hashtags": [
+    "shark",
+    "ocean",
+    "animals",
+    "prehistoric",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Shark",
+      "url": "https://en.wikipedia.org/wiki/Shark",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Wattieza",
+      "url": "https://en.wikipedia.org/wiki/Wattieza",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Greenland shark",
+      "url": "https://en.wikipedia.org/wiki/Greenland_shark",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "The oldest total-group chondrichthyans appeared around 439 million years ago.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Shark"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Wattieza, about 385 million years old and 8 m or taller, is the earliest known tree.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Wattieza"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The earliest confirmed modern sharks are from around 200 million years ago.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Shark"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The Greenland shark is the longest-living vertebrate; the oldest was estimated at 392 ± 120 years.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Greenland_shark"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "tib_hook",
+      "narration": "The shark family is older than trees. Yes, than trees.",
+      "on_screen_text": "Older than trees",
+      "highlight_words": [
+        "trees"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tib_timeline",
+      "narration": "The oldest relatives of sharks were swimming about four hundred thirty-nine million years ago.",
+      "on_screen_text": "439 million years ago",
+      "highlight_words": [
+        "439"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tib_tree",
+      "narration": "The first tree we know of, Wattieza, dates back about three hundred eighty-five million. It stood eight meters tall and looked like a palm.",
+      "on_screen_text": "The first known tree",
+      "highlight_words": [
+        "first"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tib_timeline",
+      "narration": "Careful, though: modern sharks came later, around two hundred million years ago, when dinosaurs already existed.",
+      "on_screen_text": "Modern ones: 200 million",
+      "highlight_words": [
+        "200"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "tib_greenland",
+      "narration": "And they still break records. The Greenland shark is the longest-living vertebrate: one female was estimated to be about three hundred ninety-two years old.",
+      "on_screen_text": "Almost 400 years!",
+      "highlight_words": [
+        "400"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tib_hook",
+      "narration": "That means it could have been born before trains, planes and even telephones existed.",
+      "on_screen_text": "Before trains",
+      "highlight_words": [
+        "trains"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "tib_outro",
+      "narration": "Send this to someone who loves sharks… or trees.",
+      "on_screen_text": "Sharks or trees?",
+      "highlight_words": [
+        "Sharks"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

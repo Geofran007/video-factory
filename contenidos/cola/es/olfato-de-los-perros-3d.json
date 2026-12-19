@@ -1,0 +1,170 @@
+{
+  "topic": "El olfato de los perros",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Por qué los perros huelen todo? 🐶👃",
+  "hook": "¿Por qué tu perro se detiene a oler cada poste, cada árbol y cada esquina?",
+  "presenter": "perro",
+  "description": "Los perros tienen unas 40 veces más receptores de olor que nosotros, y algunos tienen una zona de olfato de 170 cm² frente a nuestros 10 cm². Por eso un paseo, para ellos, es como leer mensajes. Animación 3D propia.",
+  "hashtags": [
+    "perros",
+    "mascotas",
+    "olfato",
+    "animales",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Dog anatomy",
+      "url": "https://en.wikipedia.org/wiki/Dog_anatomy",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sense of smell",
+      "url": "https://en.wikipedia.org/wiki/Sense_of_smell",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Dog communication",
+      "url": "https://en.wikipedia.org/wiki/Dog_communication",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Los perros tienen unas 40 veces más receptores olfativos que los humanos.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dog_anatomy"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Los humanos tienen unos 10 cm² de epitelio olfativo y algunos perros, 170 cm².",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sense_of_smell"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "En el cerebro del perro domina la corteza olfativa; en el humano, la visual.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dog_anatomy"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Los perros marcan su territorio con olores.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dog_communication"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Se estima que el olfato de los perros es de 10.000 a 100.000 veces más agudo que el humano.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sense_of_smell"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "olf_hook",
+      "narration": "¿Por qué tu perro se detiene a oler cada poste, cada árbol y cada esquina?",
+      "on_screen_text": "¿Por qué huele todo?",
+      "highlight_words": [
+        "huele"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "olf_receptors",
+      "narration": "Porque su nariz es otro mundo: tiene unas cuarenta veces más receptores de olor que la tuya.",
+      "on_screen_text": "40 veces más receptores",
+      "highlight_words": [
+        "40"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "olf_area",
+      "narration": "Tu zona de olfato mide unos diez centímetros cuadrados, como una estampilla grande. La de algunos perros llega a ciento setenta.",
+      "on_screen_text": "10 contra 170 cm²",
+      "highlight_words": [
+        "170"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "olf_receptors",
+      "narration": "Y en su cerebro manda el olfato, así como en el nuestro manda la vista.",
+      "on_screen_text": "Su cerebro piensa en olores",
+      "highlight_words": [
+        "olores"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "olf_messages",
+      "narration": "Por eso cada poste es como un tablero de mensajes. Con el olor, los perros marcan su territorio y se enteran de quién pasó por ahí.",
+      "on_screen_text": "Un tablero de mensajes",
+      "highlight_words": [
+        "mensajes"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "olf_hook",
+      "narration": "Se calcula que, en general, su olfato es entre diez mil y cien mil veces más agudo que el nuestro.",
+      "on_screen_text": "Hasta 100.000 veces más agudo",
+      "highlight_words": [
+        "100.000"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "olf_outro",
+      "narration": "Así que en el próximo paseo, déjalo oler. ¿Cómo se llama tu perro? Te leo en los comentarios.",
+      "on_screen_text": "¡Déjalo oler!",
+      "highlight_words": [
+        "oler!"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

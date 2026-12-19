@@ -1,0 +1,162 @@
+{
+  "topic": "El linaje de los tiburones es más antiguo que los árboles",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Tiburones antes que árboles? 🦈🌳",
+  "hook": "La familia de los tiburones es más antigua que los árboles. Sí, que los árboles.",
+  "presenter": "perro",
+  "description": "Los parientes más antiguos de los tiburones aparecieron hace unos 439 millones de años; los primeros árboles conocidos, hace unos 385. Los tiburones modernos llegaron después, hace unos 200 millones. Animación 3D propia.",
+  "hashtags": [
+    "tiburon",
+    "oceano",
+    "animales",
+    "prehistoria",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Shark",
+      "url": "https://en.wikipedia.org/wiki/Shark",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Wattieza",
+      "url": "https://en.wikipedia.org/wiki/Wattieza",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Greenland shark",
+      "url": "https://en.wikipedia.org/wiki/Greenland_shark",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Los condrictios más antiguos (acantodios) aparecieron hace unos 439 millones de años.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Shark"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Wattieza, de hace unos 385 millones de años y 8 m o más, es el árbol más antiguo conocido.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Wattieza"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Los primeros tiburones modernos confirmados son de hace unos 200 millones de años.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Shark"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El tiburón de Groenlandia es el vertebrado más longevo; el mayor se estimó en 392 ± 120 años.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Greenland_shark"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "tib_hook",
+      "narration": "La familia de los tiburones es más antigua que los árboles. Sí, que los árboles.",
+      "on_screen_text": "Más antiguos que los árboles",
+      "highlight_words": [
+        "árboles"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tib_timeline",
+      "narration": "Los parientes más antiguos de los tiburones nadaban hace unos cuatrocientos treinta y nueve millones de años.",
+      "on_screen_text": "Hace 439 millones de años",
+      "highlight_words": [
+        "439"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tib_tree",
+      "narration": "El primer árbol que conocemos, Wattieza, es de hace unos trescientos ochenta y cinco millones. Medía ocho metros y parecía una palmera.",
+      "on_screen_text": "El primer árbol conocido",
+      "highlight_words": [
+        "primer"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tib_timeline",
+      "narration": "Ojo: los tiburones modernos llegaron después, hace unos doscientos millones de años, cuando ya había dinosaurios.",
+      "on_screen_text": "Los modernos: 200 millones",
+      "highlight_words": [
+        "200"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "tib_greenland",
+      "narration": "Y todavía baten récords. El tiburón de Groenlandia es el vertebrado que más vive: a una hembra le calcularon unos trescientos noventa y dos años.",
+      "on_screen_text": "¡Casi 400 años!",
+      "highlight_words": [
+        "400"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tib_hook",
+      "narration": "Es decir, pudo nacer antes de que existieran los trenes, los aviones y hasta los teléfonos.",
+      "on_screen_text": "Antes de los trenes",
+      "highlight_words": [
+        "trenes"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "tib_outro",
+      "narration": "Mándaselo a alguien que ama a los tiburones… o a los árboles.",
+      "on_screen_text": "¿Tiburones o árboles?",
+      "highlight_words": [
+        "árboles?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

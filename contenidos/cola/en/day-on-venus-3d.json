@@ -1,0 +1,152 @@
+{
+  "topic": "On Venus one spin lasts longer than a year",
+  "language": "en",
+  "category": "ciencia",
+  "title": "The planet that spins slower than its year 🪐",
+  "hook": "There's a planet where a single spin lasts longer than its whole year.",
+  "presenter": "perro",
+  "description": "Venus takes 243 Earth days to spin once, but only 225 to go around the Sun. It also spins backwards and is the hottest planet, at about 464 °C. Because it spins backwards, noon to noon takes about 117 days. Original 3D animation.",
+  "hashtags": [
+    "venus",
+    "space",
+    "planets",
+    "astronomy",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Venus",
+      "url": "https://en.wikipedia.org/wiki/Venus",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Venus rotates in 243 Earth days and orbits the Sun in 224.7.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Venus"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Venus has retrograde rotation, opposite to Earth's.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Venus"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "A solar day on Venus lasts 116.75 Earth days.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Venus"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Venus's surface is about 464 °C, making it the hottest planet in the solar system.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Venus"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "ven_hook",
+      "narration": "There's a planet where a single spin lasts longer than its whole year.",
+      "on_screen_text": "One spin longer than a year",
+      "highlight_words": [
+        "year"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ven_hook",
+      "narration": "It's Venus, our neighbor. It's almost the size of Earth, but it spins incredibly slowly.",
+      "on_screen_text": "Venus spins so slowly",
+      "highlight_words": [
+        "slowly"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ven_orbit",
+      "narration": "It goes around the Sun in two hundred twenty-five days. But to spin once on itself, it needs two hundred forty-three.",
+      "on_screen_text": "Year: 225 · Spin: 243",
+      "highlight_words": [
+        "243"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "ven_reverse",
+      "narration": "And it spins the opposite way to Earth. If you could see the Sun from there, it would rise in the west.",
+      "on_screen_text": "It spins backwards",
+      "highlight_words": [
+        "backwards"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ven_reverse",
+      "narration": "Because of that backwards spin, going from one noon to the next takes about one hundred seventeen of our days.",
+      "on_screen_text": "Noon to noon: 117 days",
+      "highlight_words": [
+        "117"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ven_hot",
+      "narration": "Better not visit: its surface is around four hundred sixty-four degrees Celsius. It's the hottest planet in the solar system.",
+      "on_screen_text": "464 °C!",
+      "highlight_words": [
+        "464"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "ven_outro",
+      "narration": "Send this to someone who says their day never ends.",
+      "on_screen_text": "A never-ending day",
+      "highlight_words": [
+        "never-ending"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

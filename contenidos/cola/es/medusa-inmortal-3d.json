@@ -1,0 +1,152 @@
+{
+  "topic": "La medusa inmortal, Turritopsis dohrnii",
+  "language": "es",
+  "category": "ciencia",
+  "title": "El animal que puede volver a empezar su vida 🪼",
+  "hook": "Existe un animal que, cuando envejece, puede volver a empezar su vida.",
+  "presenter": "perro",
+  "description": "Turritopsis dohrnii mide unos 4,5 mm. Si se lastima, enferma o envejece, puede volver a ser pólipo y empezar de nuevo. En teoría puede repetirlo sin límite, aunque en la naturaleza la mayoría muere antes. Animación 3D propia.",
+  "hashtags": [
+    "medusa",
+    "mar",
+    "animales",
+    "oceano",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Turritopsis dohrnii",
+      "url": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "La medusa Turritopsis dohrnii mide como máximo unos 4,5 mm de diámetro.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Ante estrés, daño, enfermedad o vejez puede volver a la fase de pólipo y formar una colonia.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Lo logra por transdiferenciación de sus células.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "En teoría el proceso es indefinido, pero en la naturaleza la mayoría muere por depredación o enfermedad.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Turritopsis_dohrnii"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "med_hook",
+      "narration": "Existe un animal que, cuando envejece, puede volver a empezar su vida.",
+      "on_screen_text": "Puede volver a empezar",
+      "highlight_words": [
+        "empezar"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "med_size",
+      "narration": "Es una medusa diminuta: su cuerpo mide unos cuatro milímetros y medio, menos que la uña de tu meñique.",
+      "on_screen_text": "Más pequeña que tu uña",
+      "highlight_words": [
+        "uña"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "med_cycle",
+      "narration": "Las medusas nacen de pólipos, unas ramitas vivas pegadas al fondo del mar. Lo normal es crecer, reproducirse y morir.",
+      "on_screen_text": "Del pólipo a la medusa",
+      "highlight_words": [
+        "medusa"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "med_polyp",
+      "narration": "Pero si esta se lastima, se enferma o envejece, hace algo increíble: se transforma otra vez en pólipo y forma una colonia nueva.",
+      "on_screen_text": "¡Vuelve a ser pólipo!",
+      "highlight_words": [
+        "pólipo!"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "med_cycle",
+      "narration": "Es como si una mariposa volviera a ser oruga. Sus células cambian de oficio y se convierten en otras.",
+      "on_screen_text": "Como mariposa a oruga",
+      "highlight_words": [
+        "oruga"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "med_danger",
+      "narration": "En teoría podría repetirlo para siempre. Pero ojo: no es invencible, y en el mar la mayoría termina enferma o devorada.",
+      "on_screen_text": "Inmortal, no invencible",
+      "highlight_words": [
+        "invencible"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "med_outro",
+      "narration": "Si pudieras volver a empezar, ¿a qué edad regresarías? Cuéntame en los comentarios.",
+      "on_screen_text": "¿A qué edad volverías?",
+      "highlight_words": [
+        "edad"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

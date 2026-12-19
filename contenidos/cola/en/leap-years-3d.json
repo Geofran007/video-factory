@@ -1,0 +1,136 @@
+{
+  "topic": "Why leap years exist",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Why does February 29 exist? 📅🌍",
+  "hook": "Why does a day appear out of nowhere every four years, on February twenty-ninth?",
+  "presenter": "perro",
+  "description": "Earth takes about 365.2422 days to go around the Sun: almost 6 hours more than the calendar. Every four years we add them up as February 29, with an exception for centuries. And in 1582, 10 days had to be skipped. The gap in the video is exaggerated so you can see it. Original 3D animation.",
+  "hashtags": [
+    "leapyear",
+    "calendar",
+    "space",
+    "earth",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Leap year",
+      "url": "https://en.wikipedia.org/wiki/Leap_year",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Gregorian calendar",
+      "url": "https://en.wikipedia.org/wiki/Gregorian_calendar",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "A mean tropical year lasts about 365.2422 days, almost six hours more than 365.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Leap_year"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Years divisible by 100 are not leap years unless divisible by 400.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Leap_year"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "In 1582, Thursday 4 October was followed by Friday 15 October.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Gregorian_calendar"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "bis_hook",
+      "narration": "Why does a day appear out of nowhere every four years, on February twenty-ninth?",
+      "on_screen_text": "A day out of nowhere",
+      "highlight_words": [
+        "nowhere"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bis_orbit",
+      "narration": "Because Earth doesn't take exactly three hundred sixty-five days to go around the Sun. It takes almost six hours more.",
+      "on_screen_text": "365 days… and almost 6 hours",
+      "highlight_words": [
+        "6"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bis_sum",
+      "narration": "In four years, those hours add up to almost a full day. So we add it to February.",
+      "on_screen_text": "4 years = 1 extra day",
+      "highlight_words": [
+        "1"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "bis_rule",
+      "narration": "But it's slightly less than six hours. So years ending in two zeros aren't leap years, unless they can be divided by four hundred: two thousand was, twenty-one hundred won't be.",
+      "on_screen_text": "2000 yes, 2100 no",
+      "highlight_words": [
+        "2100"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bis_skip",
+      "narration": "Before that rule, the calendar drifted. To fix it, in fifteen eighty-two, October fourth was followed by October fifteenth.",
+      "on_screen_text": "They skipped 10 days",
+      "highlight_words": [
+        "10"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "bis_outro",
+      "narration": "Do you know someone born on February twenty-ninth? Send them this.",
+      "on_screen_text": "Born on the 29th?",
+      "highlight_words": [
+        "29th?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

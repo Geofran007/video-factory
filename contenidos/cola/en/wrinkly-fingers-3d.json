@@ -1,0 +1,144 @@
+{
+  "topic": "Why fingers wrinkle in water",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Why do your fingers wrinkle in water? 🖐️💧",
+  "hook": "Why do your fingers wrinkle when you spend a long time in the water?",
+  "presenter": "perro",
+  "description": "Your skin isn't just soaking up water like a sponge: your nervous system is doing it. Blood vessels shrink and the skin sinks in. A 2021 study found the wrinkles cut the force needed to grip wet objects by 20%. Original 3D animation.",
+  "hashtags": [
+    "humanbody",
+    "fingers",
+    "water",
+    "biology",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Wrinkle – Water-immersion wrinkling",
+      "url": "https://en.wikipedia.org/wiki/Wrinkle",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "In 1935, Lewis and Pickering saw that skin did not wrinkle in areas served by a damaged median nerve.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Wrinkle"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Water-immersion wrinkling is related to vasoconstriction.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Wrinkle"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "A 2021 study found wrinkles decreased the force required to grip wet objects by 20%.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Wrinkle"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "ded_hook",
+      "narration": "Why do your fingers wrinkle when you spend a long time in the water?",
+      "on_screen_text": "Why do they wrinkle?",
+      "highlight_words": [
+        "wrinkle?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ded_hook",
+      "narration": "For years people thought the skin soaked up water and swelled, like a sponge.",
+      "on_screen_text": "It's not a sponge",
+      "highlight_words": [
+        "not"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "ded_nerve",
+      "narration": "But in nineteen thirty-five, two researchers noticed something odd: fingers with a damaged nerve didn't wrinkle.",
+      "on_screen_text": "No nerve, no wrinkles",
+      "highlight_words": [
+        "nerve,"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ded_vessel",
+      "narration": "So it's your nervous system giving the order. Blood vessels in the fingertip shrink, and the skin above sinks into folds.",
+      "on_screen_text": "Your nerves do it",
+      "highlight_words": [
+        "nerves"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ded_grip",
+      "narration": "What is it for? One idea is that the grooves drain water away, just like the tread of a tire in the rain.",
+      "on_screen_text": "Like a tire",
+      "highlight_words": [
+        "tire"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ded_force",
+      "narration": "A study from twenty twenty-one supports it: wrinkled fingers needed twenty percent less force to hold wet objects.",
+      "on_screen_text": "20% less force",
+      "highlight_words": [
+        "20%"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "ded_outro",
+      "narration": "Send this to someone who never wants to get out of the pool.",
+      "on_screen_text": "Who never gets out?",
+      "highlight_words": [
+        "never"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

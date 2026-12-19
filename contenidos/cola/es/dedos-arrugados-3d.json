@@ -1,0 +1,144 @@
+{
+  "topic": "Por qué se arrugan los dedos en el agua",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Por qué se te arrugan los dedos en el agua? 🖐️💧",
+  "hook": "¿Por qué se te arrugan los dedos cuando pasas mucho tiempo en el agua?",
+  "presenter": "perro",
+  "description": "No es que la piel se hinche como una esponja: es tu sistema nervioso. Los vasos de sangre se encogen y la piel se hunde. Un estudio de 2021 encontró que esas arrugas reducen un 20 % la fuerza necesaria para sujetar objetos mojados. Animación 3D propia.",
+  "hashtags": [
+    "cuerpohumano",
+    "dedos",
+    "agua",
+    "biologia",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Wrinkle – Water-immersion wrinkling",
+      "url": "https://en.wikipedia.org/wiki/Wrinkle",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "En 1935, Lewis y Pickering observaron que la piel no se arrugaba en las zonas de un nervio mediano dañado.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Wrinkle"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El arrugamiento por inmersión está relacionado con la vasoconstricción.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Wrinkle"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Un estudio de 2021 halló que las arrugas redujeron un 20 % la fuerza para sujetar objetos mojados.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Wrinkle"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "ded_hook",
+      "narration": "¿Por qué se te arrugan los dedos cuando pasas mucho tiempo en el agua?",
+      "on_screen_text": "¿Por qué se arrugan?",
+      "highlight_words": [
+        "arrugan?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ded_hook",
+      "narration": "Durante años se creyó que la piel absorbía agua y se hinchaba, como una esponja.",
+      "on_screen_text": "No es una esponja",
+      "highlight_words": [
+        "No"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "ded_nerve",
+      "narration": "Pero en mil novecientos treinta y cinco, dos investigadores notaron algo raro: los dedos con un nervio dañado no se arrugaban.",
+      "on_screen_text": "Sin nervio, sin arrugas",
+      "highlight_words": [
+        "nervio,"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ded_vessel",
+      "narration": "O sea que lo ordena tu sistema nervioso. Los vasos de sangre de la yema se encogen, y la piel de encima se hunde en pliegues.",
+      "on_screen_text": "Lo ordenan tus nervios",
+      "highlight_words": [
+        "nervios"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ded_grip",
+      "narration": "¿Y para qué sirve? Una idea es que esos surcos sacan el agua, igual que el dibujo de una llanta en la lluvia.",
+      "on_screen_text": "Como una llanta",
+      "highlight_words": [
+        "llanta"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "ded_force",
+      "narration": "Un estudio de dos mil veintiuno lo apoya: con los dedos arrugados hizo falta un veinte por ciento menos de fuerza para sujetar objetos mojados.",
+      "on_screen_text": "20 % menos de fuerza",
+      "highlight_words": [
+        "20"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "ded_outro",
+      "narration": "Mándaselo a alguien que nunca quiere salir de la piscina.",
+      "on_screen_text": "¿Quién no sale del agua?",
+      "highlight_words": [
+        "agua?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

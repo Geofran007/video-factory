@@ -1,0 +1,170 @@
+{
+  "topic": "The dog's sense of smell",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Why do dogs sniff everything? 🐶👃",
+  "hook": "Why does your dog stop to sniff every post, every tree and every corner?",
+  "presenter": "perro",
+  "description": "Dogs have about 40 times more smell receptors than we do, and some have 170 cm² of smell-sensitive tissue compared with our 10 cm². That's why a walk, for them, is like reading messages. Original 3D animation.",
+  "hashtags": [
+    "dogs",
+    "pets",
+    "smell",
+    "animals",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Dog anatomy",
+      "url": "https://en.wikipedia.org/wiki/Dog_anatomy",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sense of smell",
+      "url": "https://en.wikipedia.org/wiki/Sense_of_smell",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Dog communication",
+      "url": "https://en.wikipedia.org/wiki/Dog_communication",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Dogs have roughly 40 times more smell-sensitive receptors than humans.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dog_anatomy"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Humans have about 10 cm² of olfactory epithelium; some dogs have 170 cm².",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sense_of_smell"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The dog brain is dominated by a large olfactory cortex, the human brain by a visual one.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dog_anatomy"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Dogs mark their territory with scent.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dog_communication"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Dogs' sense of smell is estimated to be 10,000 to 100,000 times more acute than a human's.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sense_of_smell"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "olf_hook",
+      "narration": "Why does your dog stop to sniff every post, every tree and every corner?",
+      "on_screen_text": "Why sniff everything?",
+      "highlight_words": [
+        "sniff"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "olf_receptors",
+      "narration": "Because its nose lives in another world: it has about forty times more smell receptors than yours.",
+      "on_screen_text": "40 times more receptors",
+      "highlight_words": [
+        "40"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "olf_area",
+      "narration": "Your smell area covers about ten square centimeters, like a large stamp. In some dogs it reaches one hundred seventy.",
+      "on_screen_text": "10 vs. 170 cm²",
+      "highlight_words": [
+        "170"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "olf_receptors",
+      "narration": "And smell rules the dog's brain, the way sight rules ours.",
+      "on_screen_text": "A brain built for smell",
+      "highlight_words": [
+        "smell"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "olf_messages",
+      "narration": "So every post is like a message board. With scent, dogs mark their territory and find out who came by.",
+      "on_screen_text": "A message board",
+      "highlight_words": [
+        "message"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "olf_hook",
+      "narration": "Overall, their sense of smell is estimated to be ten thousand to one hundred thousand times sharper than ours.",
+      "on_screen_text": "Up to 100,000 times sharper",
+      "highlight_words": [
+        "100,000"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "olf_outro",
+      "narration": "So on your next walk, let them sniff. What's your dog's name? Tell me in the comments.",
+      "on_screen_text": "Let them sniff!",
+      "highlight_words": [
+        "sniff!"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}
