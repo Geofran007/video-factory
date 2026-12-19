@@ -213,8 +213,9 @@ jobs:
         run: |
           git config user.name "video-factory[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A contenidos/cola contenidos/publicados
-          if [ -d contenidos/largos ]; then git add -A contenidos/largos; fi
+          # La carpeta entera: si una cola se vacía, su carpeta ya no existe y «git add» de esa ruta falla
+          # (sin registro, cada ejecución volvía a publicar lo mismo).
+          git add -A contenidos
           if git diff --cached --quiet; then echo "Sin cambios en la cola."; exit 0; fi
           git commit -m "chore(publicar): guiones subidos a YouTube $(date -u +%F)"
           for i in 1 2 3; do

@@ -1,4 +1,31 @@
 {
+  "2026-12-18-imagen": {
+    "es": {
+      "guion": "012-cebras-moscas",
+      "facebook_post_id": "122118875451557238",
+      "instagram_id": "",
+      "instagram_error": "Application request limit reached",
+      "hora_recomendada_utc": "2026-12-19T00:00:00+00:00"
+    }
+  },
+  "2026-12-19-imagen": {
+    "es": {
+      "guion": "012-cebras-moscas",
+      "facebook_post_id": "122119002447557238",
+      "instagram_id": "",
+      "instagram_error": "Application request limit reached",
+      "hora_recomendada_utc": "2026-12-20T00:00:00+00:00"
+    }
+  },
+  "2026-12-20-imagen": {
+    "es": {
+      "guion": "013-diamantes-edad",
+      "facebook_post_id": "122119002555557238",
+      "instagram_id": "",
+      "instagram_error": "Application request limit reached",
+      "hora_recomendada_utc": "2026-12-21T00:00:00+00:00"
+    }
+  },
   "2026-11-26-manana": {
     "es": {
       "guion": "canal-de-panama-3d",
