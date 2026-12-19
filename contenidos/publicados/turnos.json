@@ -1091,5 +1091,21 @@
       "hora_recomendada_utc": "2026-12-20T16:00:00+00:00",
       "programado_utc": "2026-12-20T16:00:00Z"
     }
+  },
+  "2026-12-20-tarde": {
+    "es": {
+      "guion": "dia-de-venus-3d",
+      "firma": "ven_hook>ven_hook>ven_orbit>ven_reverse>ven_reverse>ven_hot>ven_outro",
+      "video_id": "58BkY-dRyQY",
+      "hora_recomendada_utc": "2026-12-20T22:00:00+00:00",
+      "programado_utc": "2026-12-20T22:00:00Z"
+    },
+    "en": {
+      "guion": "day-on-venus-3d",
+      "firma": "ven_hook>ven_hook>ven_orbit>ven_reverse>ven_reverse>ven_hot>ven_outro",
+      "video_id": "UbnIJFW9gJQ",
+      "hora_recomendada_utc": "2026-12-20T22:00:00+00:00",
+      "programado_utc": "2026-12-20T22:00:00Z"
+    }
   }
 }
