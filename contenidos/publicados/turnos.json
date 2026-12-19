@@ -1048,5 +1048,21 @@
       "hora_recomendada_utc": "",
       "programado_utc": ""
     }
+  },
+  "2026-12-20-manana": {
+    "es": {
+      "guion": "tiburones-y-arboles-3d",
+      "firma": "tib_hook>tib_timeline>tib_tree>tib_timeline>tib_greenland>tib_hook>tib_outro",
+      "video_id": "geRTglB8QTk",
+      "hora_recomendada_utc": "2026-12-20T16:00:00+00:00",
+      "programado_utc": "2026-12-20T16:00:00Z"
+    },
+    "en": {
+      "guion": "sharks-and-trees-3d",
+      "firma": "tib_hook>tib_timeline>tib_tree>tib_timeline>tib_greenland>tib_hook>tib_outro",
+      "video_id": "qZI9Y3h0KlA",
+      "hora_recomendada_utc": "2026-12-20T16:00:00+00:00",
+      "programado_utc": "2026-12-20T16:00:00Z"
+    }
   }
 }
