@@ -1,0 +1,152 @@
+{
+  "topic": "Por qué se contagian los bostezos",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Por qué se contagian los bostezos? 🥱",
+  "hook": "¿A que no llegas al final de este video sin bostezar?",
+  "presenter": "perro",
+  "description": "Ver a alguien bostezar puede hacerte bostezar, y también les pasa a perros y chimpancés. Una idea es que bostezar ayuda a mantener fresco el cerebro; otra, que el contagio mantenía alerta al grupo. Todavía no hay una respuesta definitiva. Animación 3D propia.",
+  "hashtags": [
+    "bostezo",
+    "cuerpohumano",
+    "cerebro",
+    "perros",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Yawn",
+      "url": "https://en.wikipedia.org/wiki/Yawn",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "El bostezo contagioso se ha observado en chimpancés, perros y otras especies, y entre especies distintas.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Yawn"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "En 2007 se propuso que bostezar ayuda a mantener fresco el cerebro.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Yawn"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Personas con compresas frías en la frente mostraron menos bostezo contagioso.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Yawn"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Al menos un estudio sugiere que el bostezo contagioso mantenía alerta al grupo.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Yawn"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "bos_hook",
+      "narration": "¿A que no llegas al final de este video sin bostezar?",
+      "on_screen_text": "¿Aguantas sin bostezar?",
+      "highlight_words": [
+        "bostezar?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bos_spread",
+      "narration": "Los bostezos se contagian: ver a alguien bostezar, o solo pensar en eso, puede provocarte uno.",
+      "on_screen_text": "Se contagian",
+      "highlight_words": [
+        "contagian"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "bos_dogs",
+      "narration": "Y no solo entre personas. Se ha observado en chimpancés, en perros y hasta entre especies distintas.",
+      "on_screen_text": "¡Los perros también!",
+      "highlight_words": [
+        "perros"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bos_brain",
+      "narration": "¿Para qué sirve bostezar? Una idea es que ayuda a mantener fresco el cerebro.",
+      "on_screen_text": "¿Enfría el cerebro?",
+      "highlight_words": [
+        "cerebro?"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bos_brain",
+      "narration": "En un experimento, la gente con algo frío en la frente se contagiaba menos al ver bostezos.",
+      "on_screen_text": "Con frío, menos bostezos",
+      "highlight_words": [
+        "menos"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bos_spread",
+      "narration": "Otra idea es que contagiarlo mantenía alerta a todo el grupo. Los científicos todavía lo discuten.",
+      "on_screen_text": "¿Para estar alertas?",
+      "highlight_words": [
+        "alertas?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "bos_outro",
+      "narration": "¿Bostezaste? Dime la verdad en los comentarios.",
+      "on_screen_text": "¿Bostezaste?",
+      "highlight_words": [
+        "¿Bostezaste?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "topic": "La fresa no es una baya, pero la banana sí",
+  "language": "es",
+  "category": "ciencia",
+  "title": "La fresa te ha mentido toda la vida 🍓🍌",
+  "hook": "La fresa te ha mentido toda la vida. Para la ciencia, no es una baya.",
+  "presenter": "perro",
+  "description": "Para la botánica, la fresa no es una baya: la parte roja es la base de la flor que creció, y cada puntito es un fruto con su semilla dentro. En cambio, la banana, el tomate y la uva sí son bayas. Animación 3D propia.",
+  "hashtags": [
+    "fresa",
+    "banana",
+    "frutas",
+    "botanica",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Strawberry",
+      "url": "https://en.wikipedia.org/wiki/Strawberry",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Berry (botany)",
+      "url": "https://en.wikipedia.org/wiki/Berry_(botany)",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Banana",
+      "url": "https://en.wikipedia.org/wiki/Banana",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Botánicamente la fresa no es una baya, sino un fruto accesorio agregado.",
+      "scene_id": "s1",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Strawberry"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Cada aparente semilla de la fresa es un aquenio, un fruto con una semilla dentro.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Strawberry"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "La parte carnosa de la fresa deriva del receptáculo.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Strawberry"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Bananas, tomates y uvas son bayas en sentido botánico.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Berry_(botany)"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "fre_hook",
+      "narration": "La fresa te ha mentido toda la vida. Para la ciencia, no es una baya.",
+      "on_screen_text": "La fresa te mintió",
+      "highlight_words": [
+        "mintió"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "fre_seeds",
+      "narration": "¿Ves esos puntitos amarillos? No son semillas. Cada uno es un fruto completo, con su semilla adentro.",
+      "on_screen_text": "Cada puntito es un fruto",
+      "highlight_words": [
+        "fruto"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fre_flower",
+      "narration": "Entonces, ¿qué es la parte roja que te comes? Es la base de la flor, que creció y se puso jugosa.",
+      "on_screen_text": "Te comes la flor",
+      "highlight_words": [
+        "flor"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fre_berries",
+      "narration": "¿Y sabes quiénes sí son bayas? La banana, el tomate y la uva.",
+      "on_screen_text": "¡La banana sí es baya!",
+      "highlight_words": [
+        "banana"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fre_berries",
+      "narration": "Porque para los botánicos una baya es un fruto carnoso que nace del ovario de una sola flor. En la cocina, usamos otras reglas.",
+      "on_screen_text": "Ciencia contra cocina",
+      "highlight_words": [
+        "cocina"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "fre_outro",
+      "narration": "Mándaselo a alguien que se cree experto en frutas. ¿Lo sabías?",
+      "on_screen_text": "¿Lo sabías?",
+      "highlight_words": [
+        "sabías?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

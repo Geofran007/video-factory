@@ -1,0 +1,149 @@
+{
+  "topic": "Strawberries aren't berries, but bananas are",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Strawberries have been lying to you 🍓🍌",
+  "hook": "Strawberries have been lying to you your whole life. To science, they're not berries.",
+  "presenter": "perro",
+  "description": "In botany, a strawberry isn't a berry: the red part is the swollen base of the flower, and each little dot is a fruit with a seed inside. Bananas, tomatoes and grapes, on the other hand, are berries. Original 3D animation.",
+  "hashtags": [
+    "strawberry",
+    "banana",
+    "fruit",
+    "botany",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Strawberry",
+      "url": "https://en.wikipedia.org/wiki/Strawberry",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Berry (botany)",
+      "url": "https://en.wikipedia.org/wiki/Berry_(botany)",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Banana",
+      "url": "https://en.wikipedia.org/wiki/Banana",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Botanically, the strawberry is not a berry but an aggregate accessory fruit.",
+      "scene_id": "s1",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Strawberry"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Each apparent seed on a strawberry is an achene, a fruit with a seed inside.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Strawberry"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The fleshy part of the strawberry is derived from the receptacle.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Strawberry"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Bananas, tomatoes and grapes are berries in the botanical sense.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Berry_(botany)"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "fre_hook",
+      "narration": "Strawberries have been lying to you your whole life. To science, they're not berries.",
+      "on_screen_text": "Strawberries lied",
+      "highlight_words": [
+        "lied"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "fre_seeds",
+      "narration": "See those little yellow dots? They're not seeds. Each one is a whole fruit, with its seed inside.",
+      "on_screen_text": "Each dot is a fruit",
+      "highlight_words": [
+        "fruit"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fre_flower",
+      "narration": "So what's the red part you eat? It's the base of the flower, which swelled up and turned juicy.",
+      "on_screen_text": "You eat the flower",
+      "highlight_words": [
+        "flower"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fre_berries",
+      "narration": "And guess what really is a berry? Bananas, tomatoes and grapes.",
+      "on_screen_text": "Bananas are berries!",
+      "highlight_words": [
+        "Bananas"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fre_berries",
+      "narration": "Because to botanists, a berry is a fleshy fruit that grows from the ovary of a single flower. In the kitchen, we use other rules.",
+      "on_screen_text": "Science vs. kitchen",
+      "highlight_words": [
+        "kitchen"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "fre_outro",
+      "narration": "Send this to someone who thinks they know fruit. Did you know?",
+      "on_screen_text": "Did you know?",
+      "highlight_words": [
+        "know?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

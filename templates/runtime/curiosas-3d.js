@@ -361,6 +361,9 @@
     return (lt, dur) => { const k = smooth(clamp(lt / dur)); up(lt, dur); if (cam) camera.position.set(...cam); else camera.position.set(0, 0.2, lerp(6.6, 6, k)); camera.lookAt(0, 0, 0); st.draw(lt, dur); };
   }
 
+  // Piezas comunes para otras tandas (cotidianas-3d.js).
+  K.piezas = { fade, std, basic, mesh, ball, ground, rod, tube, dog, earthMat, page };
+
   // ------------------------------------------------------------------ registro
   const reg = (pre, names, fn) => names.forEach((v) => window.VF.three.register(`${pre}_${v}`, (c) => fn(c, v), { full: true }));
   reg('olf', ['hook', 'receptors', 'area', 'messages', 'outro'], smellScene);

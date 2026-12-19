@@ -1,0 +1,139 @@
+{
+  "topic": "Why flamingos are pink",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Flamingos aren't born pink 🦩",
+  "hook": "Flamingos aren't born pink. They turn pink because of what they eat.",
+  "presenter": "perro",
+  "description": "Flamingos hatch with grayish plumage. Their color comes from carotenoids in their food, such as algae and small crustaceans; without them, they turn pale. And scientists still debate why they stand on one leg. Original 3D animation.",
+  "hashtags": [
+    "flamingo",
+    "birds",
+    "animals",
+    "nature",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Flamingo",
+      "url": "https://en.wikipedia.org/wiki/Flamingo",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Young flamingos hatch with greyish-red plumage.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Flamingo"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The pink colour comes from carotenoids in their diet.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Flamingo"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Captive flamingos may turn pale if not fed enough carotene.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Flamingo"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Standing on one leg may conserve heat or reduce muscular effort.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Flamingo"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "fla_hook",
+      "narration": "Flamingos aren't born pink. They turn pink because of what they eat.",
+      "on_screen_text": "Not born pink",
+      "highlight_words": [
+        "pink"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fla_chick",
+      "narration": "When they hatch, their feathers are a grayish tone.",
+      "on_screen_text": "Born grayish",
+      "highlight_words": [
+        "grayish"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "fla_food",
+      "narration": "But their food, like algae and tiny crustaceans, is full of carotenoids: pigments similar to the ones that color carrots.",
+      "on_screen_text": "The secret: their food",
+      "highlight_words": [
+        "food"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fla_pale",
+      "narration": "Without those pigments, they turn pale. That's why many zoos make sure their food includes them.",
+      "on_screen_text": "Without them, they fade",
+      "highlight_words": [
+        "fade"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fla_leg",
+      "narration": "And why do they stand on one leg? It's still debated: maybe to lose less heat in the water, or because it's less tiring.",
+      "on_screen_text": "Why one leg?",
+      "highlight_words": [
+        "leg?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "fla_outro",
+      "narration": "If your color depended on your favorite food, what color would you be?",
+      "on_screen_text": "What color would you be?",
+      "highlight_words": [
+        "color"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

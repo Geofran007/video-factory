@@ -1,0 +1,139 @@
+{
+  "topic": "Las estrellas de neutrones",
+  "language": "es",
+  "category": "ciencia",
+  "title": "Una cajita que pesa 3.000 millones de toneladas 💥",
+  "hook": "Existe algo tan pesado que una cajita pesaría miles de millones de toneladas.",
+  "presenter": "perro",
+  "description": "Una estrella de neutrones tiene más masa que el Sol en una bola de unos 20 km. Una caja de fósforos llena de su materia pesaría unos 3.000 millones de toneladas, y la más rápida conocida gira 716 veces por segundo. Animación 3D propia.",
+  "hashtags": [
+    "estrella",
+    "espacio",
+    "astronomia",
+    "universo",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Neutron star",
+      "url": "https://en.wikipedia.org/wiki/Neutron_star",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Una estrella de neutrones es el núcleo colapsado de una estrella supergigante tras una supernova.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Neutron_star"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Tienen un radio de unos 10 km y unas 1,4 masas solares.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Neutron_star"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Una caja de fósforos de su materia pesaría unos 3.000 millones de toneladas, como un cubo de la Tierra de unos 800 m de lado.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Neutron_star"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "La más rápida conocida, PSR J1748−2446ad, gira 716 veces por segundo.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Neutron_star"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "neu_hook",
+      "narration": "Existe algo tan pesado que una cajita pesaría miles de millones de toneladas.",
+      "on_screen_text": "Lo más denso que verás",
+      "highlight_words": [
+        "denso"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "neu_collapse",
+      "narration": "Cuando una estrella gigante se queda sin combustible, su centro se derrumba y el resto explota. A veces queda una estrella de neutrones.",
+      "on_screen_text": "Nace de una explosión",
+      "highlight_words": [
+        "explosión"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "neu_city",
+      "narration": "Tiene más masa que todo el Sol, pero apretada en una bola de unos veinte kilómetros. Cabría sobre una ciudad.",
+      "on_screen_text": "Del tamaño de una ciudad",
+      "highlight_words": [
+        "ciudad"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "neu_box",
+      "narration": "Si llenaras una caja de fósforos con su materia, pesaría unos tres mil millones de toneladas. Como un cubo de roca de ochocientos metros de lado.",
+      "on_screen_text": "Una cajita = una montaña",
+      "highlight_words": [
+        "montaña"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "neu_spin",
+      "narration": "Y giran rapidísimo. La más veloz que conocemos da setecientas dieciséis vueltas cada segundo.",
+      "on_screen_text": "716 vueltas por segundo",
+      "highlight_words": [
+        "716"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "neu_outro",
+      "narration": "Mándaselo a alguien que ama el espacio. ¿Te lo imaginabas?",
+      "on_screen_text": "¿Te lo imaginabas?",
+      "highlight_words": [
+        "imaginabas?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

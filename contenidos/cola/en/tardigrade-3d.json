@@ -1,0 +1,139 @@
+{
+  "topic": "The tardigrade, one of the toughest animals",
+  "language": "en",
+  "category": "ciencia",
+  "title": "The animal that survived space 🐻🚀",
+  "hook": "This animal survived space without a suit. And it might live on your roof.",
+  "presenter": "perro",
+  "description": "The tardigrade, or water bear, is about half a millimeter long and even lives in the moss on roofs. When it dries out, it curls up and stops its metabolism. In 2007 some spent 10 days in space, and many withstood the vacuum. Original 3D animation.",
+  "hashtags": [
+    "tardigrade",
+    "waterbear",
+    "animals",
+    "space",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Tardigrade",
+      "url": "https://en.wikipedia.org/wiki/Tardigrade",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Tardigrades have eight legs and are usually about 0.5 mm long.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Tardigrade"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "When dried out they form a tun, in which no metabolic activity takes place.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Tardigrade"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "In that state they resist −272 °C to +149 °C for short periods.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Tardigrade"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "In 2007 (FOTON-M3) they were exposed for 10 days; vacuum alone had no significant effect, but with UV many died.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Tardigrade"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "tar_hook",
+      "narration": "This animal survived space without a suit. And it might live on your roof.",
+      "on_screen_text": "It survived space",
+      "highlight_words": [
+        "space"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tar_size",
+      "narration": "It's the tardigrade, or water bear. It has eight legs and is about half a millimeter long. It loves damp moss.",
+      "on_screen_text": "The water bear",
+      "highlight_words": [
+        "bear"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tar_tun",
+      "narration": "When it runs out of water, it pulls in its legs, curls into a ball and stops its metabolism. It's like pressing pause.",
+      "on_screen_text": "It presses pause",
+      "highlight_words": [
+        "pause"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tar_limits",
+      "narration": "In that state it can endure, for a short time, from minus two hundred seventy-two degrees Celsius to almost one hundred fifty.",
+      "on_screen_text": "From −272 to 149 °C",
+      "highlight_words": [
+        "−272"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "tar_space",
+      "narration": "In two thousand seven, scientists sent some into space for ten days. The vacuum barely affected them. The Sun's ultraviolet rays, though, killed many.",
+      "on_screen_text": "10 days in space",
+      "highlight_words": [
+        "10"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "tar_outro",
+      "narration": "What would you name this little bear? Tell me in the comments.",
+      "on_screen_text": "What's its name?",
+      "highlight_words": [
+        "name?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

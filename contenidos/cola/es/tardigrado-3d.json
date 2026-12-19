@@ -1,0 +1,139 @@
+{
+  "topic": "El tardígrado, el animal más resistente",
+  "language": "es",
+  "category": "ciencia",
+  "title": "El animal que sobrevivió al espacio 🐻🚀",
+  "hook": "Este animal sobrevivió al espacio sin traje. Y podría vivir en tu techo.",
+  "presenter": "perro",
+  "description": "El tardígrado, u oso de agua, mide cerca de medio milímetro y vive hasta en el musgo de los techos. Cuando se seca, encoge y detiene su metabolismo. En 2007 varios pasaron 10 días en el espacio, y muchos resistieron el vacío. Animación 3D propia.",
+  "hashtags": [
+    "tardigrado",
+    "animales",
+    "espacio",
+    "microscopio",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Tardigrade",
+      "url": "https://en.wikipedia.org/wiki/Tardigrade",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Los tardígrados tienen ocho patas y suelen medir unos 0,5 mm.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Tardigrade"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Al secarse forman un «barril» en el que no hay actividad metabólica.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Tardigrade"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "En ese estado resisten, por poco tiempo, de −272 °C a +149 °C.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Tardigrade"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "En 2007 (FOTON-M3) fueron expuestos 10 días; el vacío solo no tuvo efecto significativo, pero con UV murieron muchos.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Tardigrade"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "tar_hook",
+      "narration": "Este animal sobrevivió al espacio sin traje. Y podría vivir en tu techo.",
+      "on_screen_text": "Sobrevivió al espacio",
+      "highlight_words": [
+        "espacio"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tar_size",
+      "narration": "Es el tardígrado, u oso de agua. Tiene ocho patas y mide más o menos medio milímetro. Le encanta el musgo húmedo.",
+      "on_screen_text": "El oso de agua",
+      "highlight_words": [
+        "agua"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tar_tun",
+      "narration": "Cuando se queda sin agua, encoge las patas, se hace una bolita y detiene su metabolismo. Queda como en pausa.",
+      "on_screen_text": "Se pone en pausa",
+      "highlight_words": [
+        "pausa"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "tar_limits",
+      "narration": "Así puede aguantar, por poco tiempo, desde doscientos setenta y dos grados bajo cero hasta casi ciento cincuenta sobre cero.",
+      "on_screen_text": "De −272 a 149 °C",
+      "highlight_words": [
+        "−272"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "tar_space",
+      "narration": "En dos mil siete, unos científicos enviaron varios al espacio durante diez días. El vacío casi no les afectó. Los rayos ultravioleta del Sol, en cambio, mataron a muchos.",
+      "on_screen_text": "10 días en el espacio",
+      "highlight_words": [
+        "10"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "tar_outro",
+      "narration": "¿Qué nombre le pondrías a este osito? Te leo en los comentarios.",
+      "on_screen_text": "¿Qué nombre le pones?",
+      "highlight_words": [
+        "nombre"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

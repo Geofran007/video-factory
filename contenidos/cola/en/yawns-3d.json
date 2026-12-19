@@ -1,0 +1,152 @@
+{
+  "topic": "Why yawns are contagious",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Why are yawns contagious? 🥱",
+  "hook": "Bet you can't reach the end of this video without yawning.",
+  "presenter": "perro",
+  "description": "Seeing someone yawn can make you yawn, and it happens to dogs and chimpanzees too. One idea is that yawning helps keep the brain cool; another is that catching yawns kept the group alert. There's no final answer yet. Original 3D animation.",
+  "hashtags": [
+    "yawn",
+    "humanbody",
+    "brain",
+    "dogs",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Yawn",
+      "url": "https://en.wikipedia.org/wiki/Yawn",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Contagious yawning has been observed in chimpanzees, dogs and other species, and across species.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Yawn"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "In 2007 researchers proposed yawning may keep the brain cool.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Yawn"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Subjects with cold packs on their foreheads showed reduced contagious yawning.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Yawn"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "At least one study suggests contagious yawning kept a group alert.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Yawn"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "bos_hook",
+      "narration": "Bet you can't reach the end of this video without yawning.",
+      "on_screen_text": "Can you not yawn?",
+      "highlight_words": [
+        "yawn?"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bos_spread",
+      "narration": "Yawns are contagious: seeing someone yawn, or just thinking about it, can trigger one.",
+      "on_screen_text": "Yawns are contagious",
+      "highlight_words": [
+        "contagious"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "bos_dogs",
+      "narration": "And not just between people. It's been seen in chimpanzees, in dogs and even across species.",
+      "on_screen_text": "Dogs do it too!",
+      "highlight_words": [
+        "Dogs"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bos_brain",
+      "narration": "What is yawning for? One idea is that it helps keep the brain cool.",
+      "on_screen_text": "Does it cool the brain?",
+      "highlight_words": [
+        "cool"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bos_brain",
+      "narration": "In one experiment, people with something cold on their forehead caught fewer yawns.",
+      "on_screen_text": "Cold head, fewer yawns",
+      "highlight_words": [
+        "fewer"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "bos_spread",
+      "narration": "Another idea is that catching yawns kept the whole group alert. Scientists still debate it.",
+      "on_screen_text": "To stay alert?",
+      "highlight_words": [
+        "alert?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "bos_outro",
+      "narration": "Did you yawn? Tell me the truth in the comments.",
+      "on_screen_text": "Did you yawn?",
+      "highlight_words": [
+        "yawn?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

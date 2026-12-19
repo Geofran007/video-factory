@@ -1,0 +1,139 @@
+{
+  "topic": "Por qué los flamencos son rosados",
+  "language": "es",
+  "category": "ciencia",
+  "title": "Los flamencos no nacen rosados 🦩",
+  "hook": "Los flamencos no nacen rosados. Se vuelven rosados por lo que comen.",
+  "presenter": "perro",
+  "description": "Los flamencos nacen con un plumaje grisáceo. Su color viene de los carotenoides de lo que comen, como algas y pequeños crustáceos; si les faltan, se ponen pálidos. Y todavía se discute por qué se paran en una pata. Animación 3D propia.",
+  "hashtags": [
+    "flamenco",
+    "aves",
+    "animales",
+    "naturaleza",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Flamingo",
+      "url": "https://en.wikipedia.org/wiki/Flamingo",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Los flamencos jóvenes nacen con plumaje gris rojizo.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Flamingo"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El color rosado viene de los carotenoides de su dieta.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Flamingo"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "En cautiverio pueden ponerse pálidos si no reciben suficientes carotenos.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Flamingo"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Pararse en una pata podría conservar calor o reducir el esfuerzo muscular.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Flamingo"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "fla_hook",
+      "narration": "Los flamencos no nacen rosados. Se vuelven rosados por lo que comen.",
+      "on_screen_text": "No nacen rosados",
+      "highlight_words": [
+        "rosados"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fla_chick",
+      "narration": "Al salir del huevo, sus plumas son de un tono grisáceo.",
+      "on_screen_text": "Nacen grisáceos",
+      "highlight_words": [
+        "grisáceos"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "fla_food",
+      "narration": "Pero su comida, como algas y pequeños crustáceos, está llena de carotenoides: pigmentos parecidos a los que le dan el color a la zanahoria.",
+      "on_screen_text": "El secreto: su comida",
+      "highlight_words": [
+        "comida"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fla_pale",
+      "narration": "Si les faltan esos pigmentos, se ponen pálidos. Por eso, en muchos zoológicos cuidan que su comida los tenga.",
+      "on_screen_text": "Sin ellos, se destiñen",
+      "highlight_words": [
+        "destiñen"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "fla_leg",
+      "narration": "¿Y por qué se paran en una sola pata? Aún se discute: quizás para perder menos calor en el agua, o porque así se cansan menos.",
+      "on_screen_text": "¿Por qué una pata?",
+      "highlight_words": [
+        "pata?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "fla_outro",
+      "narration": "Si tu color dependiera de tu comida favorita, ¿de qué color serías?",
+      "on_screen_text": "¿De qué color serías?",
+      "highlight_words": [
+        "color"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

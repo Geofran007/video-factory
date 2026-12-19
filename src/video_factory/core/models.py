@@ -128,7 +128,13 @@ Model3D = Literal["ball", "room", "pool", "pyramid", "earth",
                   "ded_nerve", "ded_grip", "ded_force", "ded_outro", "ven_hook", "ven_orbit", "ven_reverse",
                   "ven_hot", "ven_outro", "med_hook", "med_size", "med_cycle", "med_polyp", "med_danger",
                   "med_outro", "tib_hook", "tib_timeline", "tib_tree", "tib_greenland", "tib_outro", "bis_hook",
-                  "bis_orbit", "bis_sum", "bis_rule", "bis_skip", "bis_outro"]
+                  "bis_orbit", "bis_sum", "bis_rule", "bis_skip", "bis_outro",
+                  # Tanda 14 (cotidianas-3d.js): bostezos, hipo, fresa, tardígrado, flamencos y estrellas de neutrones
+                  "bos_hook", "bos_spread", "bos_dogs", "bos_brain", "bos_outro", "hip_hook", "hip_diaphragm",
+                  "hip_tadpole", "hip_record", "hip_outro", "fre_hook", "fre_seeds", "fre_flower", "fre_berries",
+                  "fre_outro", "tar_hook", "tar_size", "tar_tun", "tar_limits", "tar_space", "tar_outro", "fla_hook",
+                  "fla_chick", "fla_food", "fla_pale", "fla_leg", "fla_outro", "neu_hook", "neu_collapse",
+                  "neu_city", "neu_box", "neu_spin", "neu_outro"]
 # Caricatura: personajes originales del proyecto que actúan sobre un escenario (templates/runtime/cartoon.js).
 Setting = Literal["house", "street", "train", "great_hall", "sky", "corridor", "forest", "chessboard", "castle_night",
                   "mirror_room"]

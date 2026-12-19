@@ -8,19 +8,19 @@
   "shorts": {"es": "#shorts", "en": "#shorts"},
   "areas": {
     "espacio": {
-      "prefijos": ["luna", "est", "ecl", "sol", "bh", "aur", "coh", "ast", "met", "sl", "lun", "cielo", "gps", "ven", "bis"],
+      "prefijos": ["luna", "est", "ecl", "sol", "bh", "aur", "coh", "ast", "met", "sl", "lun", "cielo", "gps", "ven", "bis", "neu"],
       "es": ["#espacio", "#astronomia"], "en": ["#space", "#astronomy"]
     },
     "tierra": {
-      "prefijos": ["and", "sub", "gal", "tsu", "mit", "hur", "ray", "sal", "cue", "cub", "hie", "arco", "dia", "arb", "copo"],
+      "prefijos": ["and", "sub", "gal", "tsu", "mit", "hur", "ray", "sal", "cue", "cub", "hie", "arco", "dia", "arb", "copo", "fre"],
       "es": ["#planetatierra", "#naturaleza"], "en": ["#earthscience", "#nature"]
     },
     "animales": {
-      "prefijos": ["gato", "abe", "pul", "pez", "col", "ceb", "din", "ping", "bio", "reno", "olf", "med", "tib"],
+      "prefijos": ["gato", "abe", "pul", "pez", "col", "ceb", "din", "ping", "bio", "reno", "olf", "med", "tib", "tar", "fla"],
       "es": ["#animales", "#naturaleza"], "en": ["#animals", "#wildlife"]
     },
     "cuerpo": {
-      "prefijos": ["cor", "ojo", "hue", "die", "ded"],
+      "prefijos": ["cor", "ojo", "hue", "die", "ded", "bos", "hip"],
       "es": ["#cuerpohumano", "#biologia"], "en": ["#humanbody", "#biology"]
     },
     "fisica": {

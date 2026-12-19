@@ -1,0 +1,139 @@
+{
+  "topic": "Why we get hiccups",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Why do we get hiccups? 😮",
+  "hook": "A man had hiccups for sixty-eight years. Why do we even get them?",
+  "presenter": "perro",
+  "description": "A hiccup is an involuntary contraction of the diaphragm: the throat closes in about 35 milliseconds, and out comes the hic. One hypothesis links it to the way tadpoles breathe. Charles Osborne had hiccups for 68 years. Original 3D animation.",
+  "hashtags": [
+    "hiccups",
+    "humanbody",
+    "biology",
+    "facts",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Hiccup",
+      "url": "https://en.wikipedia.org/wiki/Hiccup",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "A hiccup is an involuntary contraction of the diaphragm.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hiccup"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The glottis closes in about 35 milliseconds, producing the hic sound.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hiccup"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "It has been proposed that the hiccup is a remnant of amphibian respiration.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hiccup"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Charles Osborne had hiccups for 68 years, from 1922 to 1990, an estimated 430 million.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hiccup"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "hip_hook",
+      "narration": "A man had hiccups for sixty-eight years. Why do we even get them?",
+      "on_screen_text": "Hiccups for 68 years!",
+      "highlight_words": [
+        "68"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "hip_diaphragm",
+      "narration": "Below your lungs there's a muscle, the diaphragm, that helps you breathe. Sometimes it jerks without warning.",
+      "on_screen_text": "The diaphragm jerks",
+      "highlight_words": [
+        "diaphragm"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "hip_diaphragm",
+      "narration": "Air rushes in, and the throat snaps shut in about thirty-five milliseconds. That slam is the hic.",
+      "on_screen_text": "The slam goes hic!",
+      "highlight_words": [
+        "hic!"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "hip_tadpole",
+      "narration": "What is it for? Nobody knows for sure. One hypothesis is that we inherited it from animals that breathed like tadpoles.",
+      "on_screen_text": "Inherited from tadpoles?",
+      "highlight_words": [
+        "tadpoles?"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "hip_record",
+      "narration": "The record belongs to Charles Osborne: he hiccuped from nineteen twenty-two to nineteen ninety. That's an estimated four hundred thirty million times.",
+      "on_screen_text": "From 1922 to 1990",
+      "highlight_words": [
+        "1922"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "hip_outro",
+      "narration": "What's your trick to stop hiccups? Tell me in the comments.",
+      "on_screen_text": "What's your trick?",
+      "highlight_words": [
+        "trick?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

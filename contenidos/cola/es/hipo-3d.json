@@ -1,0 +1,139 @@
+{
+  "topic": "Por qué nos da hipo",
+  "language": "es",
+  "category": "ciencia",
+  "title": "¿Por qué nos da hipo? 😮",
+  "hook": "Un hombre tuvo hipo durante sesenta y ocho años. ¿Por qué nos da hipo?",
+  "presenter": "perro",
+  "description": "El hipo es una contracción involuntaria del diafragma: la garganta se cierra en unos 35 milisegundos y suena el «hip». Una hipótesis lo relaciona con la forma de respirar de los renacuajos. Charles Osborne tuvo hipo durante 68 años. Animación 3D propia.",
+  "hashtags": [
+    "hipo",
+    "cuerpohumano",
+    "biologia",
+    "curiosidades",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Hiccup",
+      "url": "https://en.wikipedia.org/wiki/Hiccup",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "El hipo es una contracción involuntaria del diafragma.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hiccup"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "La glotis se cierra en unos 35 milisegundos y produce el sonido.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hiccup"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Se ha propuesto que el hipo es un vestigio de la respiración de los anfibios.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hiccup"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Charles Osborne tuvo hipo 68 años, de 1922 a 1990, unos 430 millones de veces.",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Hiccup"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "hip_hook",
+      "narration": "Un hombre tuvo hipo durante sesenta y ocho años. ¿Por qué nos da hipo?",
+      "on_screen_text": "¡Hipo por 68 años!",
+      "highlight_words": [
+        "68"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "hip_diaphragm",
+      "narration": "Debajo de tus pulmones hay un músculo, el diafragma, que te ayuda a respirar. A veces se contrae de golpe, sin avisar.",
+      "on_screen_text": "El diafragma se contrae",
+      "highlight_words": [
+        "diafragma"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "hip_diaphragm",
+      "narration": "El aire entra de golpe y la garganta se cierra en unos treinta y cinco milisegundos. Ese portazo es el hip.",
+      "on_screen_text": "El portazo hace ¡hip!",
+      "highlight_words": [
+        "¡hip!"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "hip_tadpole",
+      "narration": "¿Y para qué sirve? Nadie lo sabe seguro. Una hipótesis es que lo heredamos de animales que respiraban como los renacuajos.",
+      "on_screen_text": "¿Herencia de renacuajos?",
+      "highlight_words": [
+        "renacuajos?"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "hip_record",
+      "narration": "El récord lo tiene Charles Osborne: hipó desde mil novecientos veintidós hasta mil novecientos noventa. Se calcula que unos cuatrocientos treinta millones de veces.",
+      "on_screen_text": "De 1922 a 1990",
+      "highlight_words": [
+        "1922"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "hip_outro",
+      "narration": "¿Cuál es tu truco para quitar el hipo? Cuéntame en los comentarios.",
+      "on_screen_text": "¿Cuál es tu truco?",
+      "highlight_words": [
+        "truco?"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}
