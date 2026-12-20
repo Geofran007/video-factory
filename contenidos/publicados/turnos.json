@@ -1166,5 +1166,14 @@
       "hora_recomendada_utc": "2026-12-21T22:00:00+00:00",
       "programado_utc": "2026-12-21T22:00:00Z"
     }
+  },
+  "2026-12-21-imagen": {
+    "es": {
+      "guion": "015-hipo-68-anos",
+      "facebook_post_id": "1434853879715110_122119460397557238",
+      "instagram_id": "",
+      "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
+      "hora_recomendada_utc": "2026-12-22T00:00:00+00:00"
+    }
   }
 }
