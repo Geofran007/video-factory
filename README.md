@@ -166,6 +166,11 @@ Decisiones clave:
 - **Subtítulos**: tiempos por frase exactos (medidos); dentro de la frase, por palabra, proporcionales al número de
   fonemas que reporta Piper (aproximación de ±0,1–0,2 s; ver pendientes).
 
+**Aspecto v2 (cine):** añade `"look": "v2"` al guion para usar luz de cine, reflejos, cámara con golpes y cortes en las
+escenas 3D (`templates/runtime/cine-3d.js`). Cada escena puede llevar además `"world"`: `galeria`, `altura`, `desierto`,
+`atardecer` o `noir`. Sin `look`, el video sale igual que siempre. Adaptado de
+[explainer-video](https://github.com/doorlessai/explainer-video) (MIT, licencia en `templates/vendor/`).
+
 Para crear un estilo nuevo: copia `templates/styles/<estilo>/`, cambia variables en `style.css` y el fondo en
 `background.js`, y añádelo a `index.html` y a `Category` en `core/models.py`. Para revisar el diseño sin renderizar
 el video completo: `python scripts/preview_frames.py output/<job>/timeline.json hoja.jpg 1.0 5.0 --style historia`.

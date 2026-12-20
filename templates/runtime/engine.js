@@ -503,6 +503,7 @@
   const [W, H] = LAND ? [1920, 1080] : [1080, 1920];
   const CHAPTER_S = 2.4;
   let TL = null;
+  let cutCtx = null, cutTimes = []; // transiciones del aspecto v2
   let scenes = [];
   let style = null;
   let bgCtx = null;
@@ -601,6 +602,9 @@
   VF.init = async function init(timeline) {
     TL = timeline;
     VF.lang = TL.language || 'es';
+    VF.look = TL.look || 'v1';
+    // v2: los colores se calculan en espacio lineal, como pide la luz de cine. Debe fijarse antes de crear escenas.
+    if (VF.look === 'v2' && window.THREE) window.THREE.ColorManagement.legacyMode = false;
     document.body.classList.toggle('land', LAND);
     $('bg').width = W; $('bg').height = H;
     document.body.dataset.style = TL.style;
@@ -626,9 +630,14 @@
         chapter.append(el('span', 'chapter-num', String(++chapterCount)), el('span', 'chapter-title', ts.scene.chapter));
         node.appendChild(chapter);
       }
+      VF.world = ts.scene.world || null;
       const update = (builders[ts.scene.type] || builders.statement)(inner, ts.scene);
       return { ts, node, inner, update, tag, chapter };
     });
+    if (VF.look === 'v2' && VF.cine) {
+      const cv = el('canvas'); cv.id = 'cuts'; cv.width = W; cv.height = H; host.after(cv);
+      cutCtx = cv.getContext('2d'); cutTimes = TL.scenes.slice(1).map((s) => s.start);
+    }
     buildSubtitles();
     if (document.fonts && document.fonts.ready) await document.fonts.ready;
     VF.seek(0);
@@ -745,6 +754,7 @@
         s.tag.style.opacity = (pt * (1 - prog(lt, dur - 0.4, 0.3))).toFixed(3);
       }
     }
+    if (cutCtx) VF.cine.cut(cutCtx, W, H, t, cutTimes);
     // Destello de impacto en el gancho.
     $('flash').style.opacity = (0.55 * (1 - prog(t, 0, 0.35))).toFixed(3);
     $('progress-fill').style.transform = `scaleX(${clamp(t / TL.duration).toFixed(4)})`;

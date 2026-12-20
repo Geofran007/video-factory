@@ -171,7 +171,7 @@
     if (LAND) { fov = 2 * Math.atan(Math.tan(fov * PI / 360) * 0.66) * 180 / PI; focus = 0.47; }
     const camera = new T.PerspectiveCamera(fov, GW / GH, 0.05, 300);
     camera.setViewOffset(GW, GH, 0, Math.round((0.5 - focus) * GH), GW, GH);
-    scene.add(new T.HemisphereLight(0xa8bfff, 0x1c1a22, hemi));
+    const hemiL = new T.HemisphereLight(0xa8bfff, 0x1c1a22, hemi); scene.add(hemiL);
     const moonL = new T.DirectionalLight(0xe4ecff, moon); moonL.position.set(-6, 12, 9); scene.add(moonL);
     if (FX) {
       moonL.castShadow = true; moonL.shadow.mapSize.set(2048, 2048); moonL.shadow.radius = 6; moonL.shadow.bias = -0.0008;
@@ -184,6 +184,9 @@
     const FONT = getComputedStyle(document.body).fontFamily || 'sans-serif';
     const v = new T.Vector3();
     const st = { renderer, scene, camera, ctx, labels: [], overlay: null };
+    // "look": "v2" en el guion (cine-3d.js): luz de cine, reflejos y cámara con golpes.
+    const CINE = window.VF.cine && window.VF.cine.on() ? window.VF.cine : null;
+    if (CINE) CINE.light(st, { bg, stars, hemi: hemiL, key: moonL, warm, hemiLevel: hemi, moonLevel: moon, name: window.VF.world });
 
     st.project = (p) => {
       v.set(p[0], p[1], p[2]).project(camera);
@@ -259,13 +262,16 @@
 
     st.draw = (lt, dur) => {
       if (FX) applyFx();
+      if (CINE) CINE.before(st, lt, dur);
       camera.updateMatrixWorld();
       camera.layers.set(0); camera.layers.enable(GLOW);
       renderer.render(scene, camera);
       const bgc = scene.background; scene.background = null;
+      const env = scene.environment; scene.environment = null; // el entorno pertenece al otro renderizador
+      if (CINE) glowR.outputEncoding = T.sRGBEncoding;
       camera.layers.set(GLOW);
       glowR.render(scene, camera);
-      scene.background = bgc;
+      scene.background = bgc; scene.environment = env;
       camera.layers.set(0); camera.layers.enable(GLOW);
 
       ctx.save();
