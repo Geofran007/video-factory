@@ -1125,5 +1125,14 @@
       "instagram_error": "Publicar carrusel en Instagram falló (403): Application request limit reached",
       "hora_recomendada_utc": "2026-12-20T17:00:00+00:00"
     }
+  },
+  "2026-12-21-carrusel": {
+    "es": {
+      "guion": "013-tardigrado",
+      "facebook_post_id": "1434853879715110_122119224171557238",
+      "instagram_id": "",
+      "instagram_error": "Publicar carrusel en Instagram falló (403): Application request limit reached",
+      "hora_recomendada_utc": "2026-12-21T17:00:00+00:00"
+    }
   }
 }
