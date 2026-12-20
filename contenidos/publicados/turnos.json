@@ -1126,13 +1126,20 @@
       "hora_recomendada_utc": "2026-12-20T17:00:00+00:00"
     }
   },
-  "2026-12-21-carrusel": {
+  "2026-12-21-manana": {
     "es": {
-      "guion": "013-tardigrado",
-      "facebook_post_id": "1434853879715110_122119224171557238",
-      "instagram_id": "",
-      "instagram_error": "Publicar carrusel en Instagram falló (403): Application request limit reached",
-      "hora_recomendada_utc": "2026-12-21T17:00:00+00:00"
+      "guion": "tardigrado-3d",
+      "firma": "tar_hook>tar_size>tar_tun>tar_limits>tar_space>tar_outro",
+      "video_id": "pSi2tLyAVQU",
+      "hora_recomendada_utc": "2026-12-21T16:00:00+00:00",
+      "programado_utc": "2026-12-21T16:00:00Z"
+    },
+    "en": {
+      "guion": "tardigrade-3d",
+      "firma": "tar_hook>tar_size>tar_tun>tar_limits>tar_space>tar_outro",
+      "video_id": "3u1cmcOMr08",
+      "hora_recomendada_utc": "2026-12-21T16:00:00+00:00",
+      "programado_utc": "2026-12-21T16:00:00Z"
     }
   }
 }
