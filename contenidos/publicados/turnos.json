@@ -1200,5 +1200,37 @@
       "hora_recomendada_utc": "2026-12-22T16:00:00+00:00",
       "programado_utc": "2026-12-22T16:00:00Z"
     }
+  },
+  "2026-12-22-tarde": {
+    "es": {
+      "guion": "dedos-arrugados-3d",
+      "firma": "ded_hook>ded_hook>ded_nerve>ded_vessel>ded_grip>ded_force>ded_outro",
+      "video_id": "LyI4eMuqtTo",
+      "hora_recomendada_utc": "2026-12-22T22:00:00+00:00",
+      "programado_utc": "2026-12-22T22:00:00Z"
+    },
+    "en": {
+      "guion": "wrinkly-fingers-3d",
+      "firma": "ded_hook>ded_hook>ded_nerve>ded_vessel>ded_grip>ded_force>ded_outro",
+      "video_id": "ftcMLiWn8yM",
+      "hora_recomendada_utc": "2026-12-22T22:00:00+00:00",
+      "programado_utc": "2026-12-22T22:00:00Z"
+    }
+  },
+  "2026-12-22-largo": {
+    "es": {
+      "guion": "y-si-el-sol-se-apagara",
+      "firma": "sol_hook>sol_light>sol_walk>sol_light>est_orbit>est_orbit>bh_sun>bh_sun>sl_fade>arb_photo>arb_photo>arb_leaf>hie_lake>hie_lake>hie_lake>sal_vents>sal_vents>sal_vents>sol_core>sol_fusion>sol_fusion>sol_mass>sol_light>sol_light>sol_age>sol_giant>sol_giant>sol_surface>est_rays>sol_walk>sl_stars>sol_hook>sol_outro",
+      "video_id": "8FraCCF97dc",
+      "hora_recomendada_utc": "2026-12-22T23:00:00+00:00",
+      "programado_utc": "2026-12-22T23:00:00Z"
+    },
+    "en": {
+      "guion": "what-if-the-sun-went-out",
+      "firma": "sol_hook>sol_light>sol_walk>sol_light>est_orbit>est_orbit>bh_sun>bh_sun>sl_fade>arb_photo>arb_photo>arb_leaf>hie_lake>hie_lake>hie_lake>sal_vents>sal_vents>sal_vents>sol_core>sol_fusion>sol_fusion>sol_mass>sol_light>sol_light>sol_age>sol_giant>sol_giant>sol_surface>est_rays>sol_walk>sl_stars>sol_hook>sol_outro",
+      "video_id": "sagiSuuh7LI",
+      "hora_recomendada_utc": "2026-12-22T23:00:00+00:00",
+      "programado_utc": "2026-12-22T23:00:00Z"
+    }
   }
 }
