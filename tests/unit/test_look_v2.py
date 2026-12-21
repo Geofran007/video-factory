@@ -39,6 +39,10 @@ def test_look_and_world_reach_the_timeline():
     assert tl.scenes[0].scene.world == "altura"
 
 
+def test_marked_look_v3_is_accepted():
+    assert _timeline(VideoContent.model_validate(_content(look="v3"))).look == "v3"
+
+
 def test_unknown_world_is_rejected():
     data = _content(look="v2")
     data["scenes"][0]["world"] = "marte"
@@ -53,3 +57,13 @@ def test_worlds_exist_in_the_template_and_licence_is_kept():
     assert "MIT License" in (ROOT / "templates/vendor/explainer-video.LICENSE").read_text(encoding="utf-8")
     html = (RUNTIME / "index.html").read_text(encoding="utf-8")
     assert html.index("cine-3d.js") < html.index("galapagos-3d.js") < html.index("engine.js")
+
+
+def test_cenote_scenes_are_registered_and_scripts_validate():
+    js = (RUNTIME / "cenotes-3d.js").read_text(encoding="utf-8")
+    for path in ("contenidos/prueba-cenotes-3d.json", "contenidos/prueba-cenotes-en-3d.json"):
+        content = VideoContent.model_validate_json((ROOT / path).read_text(encoding="utf-8"))
+        assert content.look == "v3"
+        for scene in content.scenes:
+            assert f"reg('{scene.model3d}'" in js
+    assert "cenotes-3d.js" in (RUNTIME / "index.html").read_text(encoding="utf-8")

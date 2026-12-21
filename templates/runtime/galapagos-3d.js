@@ -284,6 +284,7 @@
       ctx.globalAlpha = 0.95; ctx.drawImage(soft, 0, 0, W, H);
       ctx.globalAlpha = 0.45; ctx.drawImage(glowC, 0, 0, W, H);
       ctx.restore();
+      if (CINE) CINE.post(st, ctx, lt);
       drawLabels(lt, dur);
       if (st.overlay) { ctx.save(); st.overlay(ctx, lt, dur, FONT); ctx.restore(); }
     };

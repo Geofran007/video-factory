@@ -1,0 +1,203 @@
+{
+  "topic": "The cenotes of Yucatán",
+  "language": "en",
+  "category": "ciencia",
+  "title": "Mexico's secret water wells 🇲🇽💧",
+  "hook": "This peninsula has almost no rivers on the surface. But it hides about ten thousand water holes.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "The Yucatán Peninsula has almost no rivers on the surface, yet it holds an estimated ten thousand cenotes. Many form an arc about 180 km wide that traces the rim of the Chicxulub crater. Underground, systems like Sac Actun add up to more than 370 km of flooded caves. Original 3D animation.",
+  "hashtags": [
+    "cenotes",
+    "mexico",
+    "yucatan",
+    "chicxulub",
+    "science",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Cenote",
+      "url": "https://en.wikipedia.org/wiki/Cenote",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Chicxulub crater",
+      "url": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sistema Sac Actun",
+      "url": "https://en.wikipedia.org/wiki/Sistema_Sac_Actun",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sacred Cenote",
+      "url": "https://en.wikipedia.org/wiki/Sacred_Cenote",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Hildebrand et al. 1995, Size and structure of the Chicxulub crater revealed by horizontal gravity gradients and cenotes",
+      "url": "https://www.nature.com/articles/376415a0",
+      "publisher": "Nature"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "The Yucatán Peninsula is estimated to have about 10,000 cenotes and almost no surface rivers.",
+      "scene_id": "s1",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cenote"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Many cenotes form a semicircle about 180 km wide matching the rim of the Chicxulub crater, from the impact 66 million years ago.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Chicxulub_crater",
+        "https://www.nature.com/articles/376415a0"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Cenotes form when water dissolves limestone, caves open and their roof collapses.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cenote"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Sac Actun has more than 370 km of explored flooded passages (Guinness 2019: 371.958 km).",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sistema_Sac_Actun"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "In cenotes, fresh water lies on top of salt water; the boundary is called a halocline.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cenote"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The Maya left offerings in the Sacred Cenote at Chichén Itzá, associated with the rain god Chaac.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sacred_Cenote"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "cen_hook",
+      "narration": "This peninsula has almost no rivers on the surface. But it hides about ten thousand water holes.",
+      "on_screen_text": "Ten thousand hidden wells",
+      "highlight_words": [
+        "wells"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "cen_ring",
+      "narration": "Many of them form an arc about one hundred eighty kilometers wide. It traces the rim of the crater left by the asteroid that wiped out the dinosaurs.",
+      "on_screen_text": "The asteroid's ring",
+      "highlight_words": [
+        "asteroid's"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "cen_dive",
+      "narration": "Let's go down into one. They're called cenotes: natural wells of crystal clear water.",
+      "on_screen_text": "Into a cenote",
+      "highlight_words": [
+        "cenote"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "cen_form",
+      "narration": "The rock here is limestone. Rain seeps in, slowly dissolves it and opens caves. When the roof collapses, a cenote appears.",
+      "on_screen_text": "How it forms",
+      "highlight_words": [
+        "forms"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "cen_cave",
+      "narration": "Down below, many connect like hidden rivers. The Sac Actun system has more than three hundred seventy kilometers of flooded caves.",
+      "on_screen_text": "Rivers under the jungle",
+      "highlight_words": [
+        "Rivers"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "cen_halo",
+      "narration": "And something strange: fresh water floats on top of salty sea water. Between them you can see a kind of fog.",
+      "on_screen_text": "Water on water",
+      "highlight_words": [
+        "fog"
+      ],
+      "sfx": "bubbles",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "cen_maya",
+      "narration": "To the Maya, they were sacred. At the Sacred Cenote of Chichén Itzá, they left offerings to Chaac, the rain god.",
+      "on_screen_text": "Sacred to the Maya",
+      "highlight_words": [
+        "Maya"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "cen_outro",
+      "narration": "Have you ever swum in a cenote? Tell me which one.",
+      "on_screen_text": "Have you swum in one?",
+      "highlight_words": [
+        "swum"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

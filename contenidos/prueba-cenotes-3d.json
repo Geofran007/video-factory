@@ -1,0 +1,203 @@
+{
+  "topic": "Los cenotes de Yucatán",
+  "language": "es",
+  "category": "ciencia",
+  "title": "Los pozos secretos de México 🇲🇽💧",
+  "hook": "Esta península casi no tiene ríos en la superficie. Pero esconde unos diez mil pozos de agua.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "La península de Yucatán casi no tiene ríos en la superficie, pero se calcula que tiene unos diez mil cenotes. Muchos forman un arco de unos 180 km que marca el borde del cráter de Chicxulub. Bajo tierra, sistemas como Sac Actun suman más de 370 km de cuevas inundadas. Animación 3D propia.",
+  "hashtags": [
+    "cenotes",
+    "mexico",
+    "yucatan",
+    "chicxulub",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Cenote",
+      "url": "https://en.wikipedia.org/wiki/Cenote",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Chicxulub crater",
+      "url": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sistema Sac Actun",
+      "url": "https://en.wikipedia.org/wiki/Sistema_Sac_Actun",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Sacred Cenote",
+      "url": "https://en.wikipedia.org/wiki/Sacred_Cenote",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Hildebrand et al. 1995, Size and structure of the Chicxulub crater revealed by horizontal gravity gradients and cenotes",
+      "url": "https://www.nature.com/articles/376415a0",
+      "publisher": "Nature"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Se calcula que la península de Yucatán tiene unos 10.000 cenotes; casi no hay ríos en la superficie.",
+      "scene_id": "s1",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cenote"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Muchos cenotes forman un semicírculo de unos 180 km que coincide con el borde del cráter de Chicxulub, del impacto de hace 66 millones de años.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Chicxulub_crater",
+        "https://www.nature.com/articles/376415a0"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Los cenotes se forman cuando el agua disuelve la caliza, se abren cuevas y su techo se derrumba.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cenote"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Sac Actun tiene más de 370 km de pasajes inundados explorados (Guinness 2019: 371,958 km).",
+      "scene_id": "s5",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sistema_Sac_Actun"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "En los cenotes, el agua dulce queda sobre la salada; la interfaz se llama haloclina.",
+      "scene_id": "s6",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cenote"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "En el Cenote Sagrado de Chichén Itzá los mayas dejaban ofrendas; se asocia al dios de la lluvia Chaac.",
+      "scene_id": "s7",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sacred_Cenote"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "cen_hook",
+      "narration": "Esta península casi no tiene ríos en la superficie. Pero esconde unos diez mil pozos de agua.",
+      "on_screen_text": "Diez mil pozos escondidos",
+      "highlight_words": [
+        "pozos"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "cen_ring",
+      "narration": "Muchos forman un arco de unos ciento ochenta kilómetros. Marca el borde del cráter del asteroide que acabó con los dinosaurios.",
+      "on_screen_text": "El anillo del asteroide",
+      "highlight_words": [
+        "asteroide"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "cen_dive",
+      "narration": "Bajemos a uno. Se llaman cenotes: pozos naturales de agua cristalina.",
+      "on_screen_text": "Bajemos a un cenote",
+      "highlight_words": [
+        "cenote"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "cen_form",
+      "narration": "La roca de aquí es caliza. La lluvia se filtra, la va disolviendo y abre cuevas. Cuando el techo se cae, aparece un cenote.",
+      "on_screen_text": "Así se forma",
+      "highlight_words": [
+        "forma"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "cen_cave",
+      "narration": "Abajo, muchos se conectan como ríos escondidos. El sistema Sac Actun tiene más de trescientos setenta kilómetros de cuevas inundadas.",
+      "on_screen_text": "Ríos bajo la selva",
+      "highlight_words": [
+        "Ríos"
+      ],
+      "sfx": "riser",
+      "transition": "cut"
+    },
+    {
+      "id": "s6",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "cen_halo",
+      "narration": "Y algo raro: el agua dulce flota sobre el agua salada del mar. Entre las dos se ve una especie de niebla.",
+      "on_screen_text": "Agua sobre agua",
+      "highlight_words": [
+        "niebla"
+      ],
+      "sfx": "bubbles",
+      "transition": "cut"
+    },
+    {
+      "id": "s7",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "cen_maya",
+      "narration": "Para los mayas eran sagrados. En el Cenote Sagrado de Chichén Itzá dejaban ofrendas a Chaac, el dios de la lluvia.",
+      "on_screen_text": "Sagrados para los mayas",
+      "highlight_words": [
+        "mayas"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s8",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "cen_outro",
+      "narration": "¿Ya nadaste en un cenote? Cuéntame en cuál.",
+      "on_screen_text": "¿Ya nadaste en uno?",
+      "highlight_words": [
+        "nadaste"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

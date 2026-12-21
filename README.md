@@ -167,7 +167,8 @@ Decisiones clave:
   fonemas que reporta Piper (aproximación de ±0,1–0,2 s; ver pendientes).
 
 **Aspecto v2 (cine):** añade `"look": "v2"` al guion para usar luz de cine, reflejos, cámara con golpes y cortes en las
-escenas 3D (`templates/runtime/cine-3d.js`). Cada escena puede llevar además `"world"`: `galeria`, `altura`, `desierto`,
+escenas 3D (`templates/runtime/cine-3d.js`); `"v3"` es la versión marcada (color de cine, foco, rayos de luz y
+viñeta). Una escena con `"transition": "fade"` continúa la toma anterior, sin corte. Cada escena puede llevar además `"world"`: `galeria`, `altura`, `desierto`,
 `atardecer` o `noir`. Sin `look`, el video sale igual que siempre. Adaptado de
 [explainer-video](https://github.com/doorlessai/explainer-video) (MIT, licencia en `templates/vendor/`).
 

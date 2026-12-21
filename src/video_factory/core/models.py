@@ -134,7 +134,9 @@ Model3D = Literal["ball", "room", "pool", "pyramid", "earth",
                   "hip_tadpole", "hip_record", "hip_outro", "fre_hook", "fre_seeds", "fre_flower", "fre_berries",
                   "fre_outro", "tar_hook", "tar_size", "tar_tun", "tar_limits", "tar_space", "tar_outro", "fla_hook",
                   "fla_chick", "fla_food", "fla_pale", "fla_leg", "fla_outro", "neu_hook", "neu_collapse",
-                  "neu_city", "neu_box", "neu_spin", "neu_outro"]
+                  "neu_city", "neu_box", "neu_spin", "neu_outro",
+                  # Cenotes de Yucatán (cenotes-3d.js)
+                  "cen_hook", "cen_ring", "cen_dive", "cen_form", "cen_cave", "cen_halo", "cen_maya", "cen_outro"]
 # Caricatura: personajes originales del proyecto que actúan sobre un escenario (templates/runtime/cartoon.js).
 Setting = Literal["house", "street", "train", "great_hall", "sky", "corridor", "forest", "chessboard", "castle_night",
                   "mirror_room"]
@@ -144,7 +146,7 @@ Action = Literal["idle", "talk", "walk_in", "run", "sleepy", "shocked", "jump_jo
                  "hold_up", "read", "fly", "sneak", "cower", "fall", "float", "angry", "crumble"]
 FxType = Literal["pow", "bubble", "thought", "confetti", "sparkles", "hearts", "dust", "zzz", "flash", "spell"]
 Prop = Literal["wand", "book", "letter", "stone"]
-Look = Literal["v1", "v2"]  # v2: luz de cine, reflejos, cámara con golpes y cortes (templates/runtime/cine-3d.js)
+Look = Literal["v1", "v2", "v3"]  # v2: luz de cine, reflejos, cámara y cortes; v3: v2 marcada (templates/runtime/cine-3d.js)
 World = Literal["galeria", "altura", "desierto", "atardecer", "noir"]
 Transition = Literal["fade", "slide", "zoom", "wipe", "cut"]
 SfxName = Literal["none", "whoosh", "impact", "riser", "pop", "ding", "bubbles"]
@@ -206,7 +208,7 @@ class Scene(BaseModel):
                                     description="2-5 puntos para chart; para timeline, millones de años atrás")
     illustration: Illustration | None = Field(default=None, description="Ilustración animada para illustration")
     model3d: Model3D | None = Field(default=None, description="Escena 3D para scene3d")
-    world: World | None = Field(default=None, description="Solo con look v2: cielo, luz y suelo de la escena 3D")
+    world: World | None = Field(default=None, description="Solo con look v2 o v3: cielo, luz y suelo de la escena 3D")
     setting: Setting | None = Field(default=None, description="Escenario de la caricatura")
     cast: list[CastMember] = Field(default_factory=list, description="1-5 personajes de la caricatura")
     fx: list[Fx] = Field(default_factory=list, description="Efectos de cómic (máx. 6)")
@@ -281,7 +283,7 @@ class VideoContent(BaseModel):
     claims: list[Claim] = Field(default_factory=list)
     thumbnail: Thumbnail | None = None
     format: Literal["short", "long"] = Field(default="short", description="short: vertical; long: horizontal de varios minutos")
-    look: Look = Field(default="v1", description="Aspecto de las escenas 3D: v1 (clásico) o v2 (cine)")
+    look: Look = Field(default="v1", description="Aspecto de las escenas 3D: v1 (clásico), v2 (cine) o v3 (cine marcado)")
     language: Literal["es", "en"] = Field(default="es", description="Idioma de la narración y los textos")
     presenter: str | None = Field(default=None, pattern=r"^[a-z0-9_-]{1,40}$",
                                   description="Presentador fijo arriba: templates/presenters/<nombre>.png")

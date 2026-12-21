@@ -604,7 +604,7 @@
     VF.lang = TL.language || 'es';
     VF.look = TL.look || 'v1';
     // v2: los colores se calculan en espacio lineal, como pide la luz de cine. Debe fijarse antes de crear escenas.
-    if (VF.look === 'v2' && window.THREE) window.THREE.ColorManagement.legacyMode = false;
+    if ((VF.look === 'v2' || VF.look === 'v3') && window.THREE) window.THREE.ColorManagement.legacyMode = false;
     document.body.classList.toggle('land', LAND);
     $('bg').width = W; $('bg').height = H;
     document.body.dataset.style = TL.style;
@@ -634,9 +634,10 @@
       const update = (builders[ts.scene.type] || builders.statement)(inner, ts.scene);
       return { ts, node, inner, update, tag, chapter };
     });
-    if (VF.look === 'v2' && VF.cine) {
+    if ((VF.look === 'v2' || VF.look === 'v3') && VF.cine) {
       const cv = el('canvas'); cv.id = 'cuts'; cv.width = W; cv.height = H; host.after(cv);
-      cutCtx = cv.getContext('2d'); cutTimes = TL.scenes.slice(1).map((s) => s.start);
+      cutCtx = cv.getContext('2d'); // Solo en los cortes directos: con "fade" la toma sigue (p. ej. una bajada de cámara en varias escenas).
+      cutTimes = TL.scenes.slice(1).filter((s) => s.scene.transition === 'cut').map((s) => s.start);
     }
     buildSubtitles();
     if (document.fonts && document.fonts.ready) await document.fonts.ready;
