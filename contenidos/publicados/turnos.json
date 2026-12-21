@@ -1184,5 +1184,21 @@
       "instagram_error": "Publicar carrusel en Instagram falló (403): Application request limit reached",
       "hora_recomendada_utc": "2026-12-22T17:00:00+00:00"
     }
+  },
+  "2026-12-22-manana": {
+    "es": {
+      "guion": "olfato-de-los-perros-3d",
+      "firma": "olf_hook>olf_receptors>olf_area>olf_receptors>olf_messages>olf_hook>olf_outro",
+      "video_id": "TiUGcBjCSWk",
+      "hora_recomendada_utc": "2026-12-22T16:00:00+00:00",
+      "programado_utc": "2026-12-22T16:00:00Z"
+    },
+    "en": {
+      "guion": "dog-nose-3d",
+      "firma": "olf_hook>olf_receptors>olf_area>olf_receptors>olf_messages>olf_hook>olf_outro",
+      "video_id": "qHGn3gUkh4E",
+      "hora_recomendada_utc": "2026-12-22T16:00:00+00:00",
+      "programado_utc": "2026-12-22T16:00:00Z"
+    }
   }
 }
