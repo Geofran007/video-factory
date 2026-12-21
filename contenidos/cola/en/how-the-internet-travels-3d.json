@@ -5,6 +5,7 @@
   "title": "How does the internet travel? 🌐",
   "hook": "How does a video get from the other side of the world to your phone in a second?",
   "presenter": "perro",
+  "look": "v2",
   "scenes": [
     {
       "id": "s1",
