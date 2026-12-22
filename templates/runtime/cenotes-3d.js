@@ -17,7 +17,7 @@
     'el techo se cae': 'the roof collapses', 'Sac Actun': 'Sac Actun', 'más de 370 km': 'over 370 km',
     'agua dulce': 'fresh water', 'agua salada': 'salt water', 'haloclina': 'halocline', 'Cenote Sagrado': 'Sacred Cenote',
     'ofrendas a Chaac': 'offerings to Chaac', 'Golfo de México': 'Gulf of Mexico', 'Mar Caribe': 'Caribbean Sea', 'MÉXICO': 'MEXICO',
-    'el cráter de los dinosaurios': "the dinosaurs' crater",
+    'este cenote': 'this cenote',
   });
 
   // ================================================================== MAPA DE LA PENÍNSULA
@@ -83,7 +83,7 @@
     const crater = onGlow(mesh(scene, new T.TorusGeometry(CRATER.r, 0.016, 6, 160), basic(0xffb040, { transparent: true, opacity: 0 }), [CRATER.x, 0.012, CRATER.z]));
     crater.rotation.x = PI / 2;
     const mm = new T.Matrix4(), q = new T.Quaternion(), v = new T.Vector3(), s = new T.Vector3();
-    const show = ({ im, list, size }, f) => { list.forEach(([x, z, k], i) => { const a = Math.min(2, Math.max(0, f(k))); v.set(x, 0.01, z); s.setScalar(Math.max(1e-4, size * a)); mm.compose(v, q, s); im.setMatrixAt(i, mm); }); im.instanceMatrix.needsUpdate = true; };
+    const show = ({ im, list, size }, f) => { list.forEach(([x, z, k], i) => { const a = Math.min(2, Math.max(0, f(k, x, z))); v.set(x, 0.01, z); s.setScalar(Math.max(1e-4, size * a)); mm.compose(v, q, s); im.setMatrixAt(i, mm); }); im.instanceMatrix.needsUpdate = true; };
     return { m, cenotes: (f) => show(A, f), ring: (f) => show(B, f), crater };
   }
 
@@ -96,25 +96,25 @@
   ];
   const fly = (camera, a, b, u) => { const k = smooth(clamp(u)); camera.position.set(...a.p.map((v, i) => lerp(v, b.p[i], k))); camera.lookAt(...a.l.map((v, i) => lerp(v, b.l[i], k))); };
 
-  function mapScene(canvas, v) {
+  function mapScene(canvas) {
     const st = stage(canvas, { bg: 0x2c5f9a, fog: null, stars: false, hemi: 1.0, moon: 1.1 }); const { scene, camera } = st;
-    const M = mapWorld(scene); let up;
-    if (v === 'hook') {
-      // El dato va en el primer cuadro (es lo que se ve en el feed): cenotes y anillo ya encendidos, cámara quieta
-      // HOLD segundos y luego empieza la bajada. t0 negativo = la etiqueta ya está entera en el cuadro 0.
-      const HOLD = 1.8;
-      st.label({ text: 'península de Yucatán', p: [1.1, 0, -0.9], t0: -0.4, color: COL.white, size: 44, dy: 150 });
-      st.label({ text: 'el cráter de los dinosaurios', screen: [540, 1000], t0: -0.4, color: COL.orange, size: 50 });
-      up = (lt, d) => { M.cenotes(() => 1); M.ring(() => 1); M.crater.material.opacity = 0.85; fly(camera, KEYS[0], KEYS[1], Math.max(0, lt - HOLD) / Math.max(0.5, d - HOLD)); };
-    } else {
-      st.label({ text: 'casi sin ríos en la superficie', screen: [540, 1000], t0: 0.2, t1: (d) => d * 0.42, color: COL.blue, size: 40 });
-      st.label({ text: 'anillo de cenotes', p: at3(ringPoint(PI * 0.62)), t0: (d) => d * 0.35, color: COL.gold, size: 44, dy: 130 });
-      st.label({ text: 'cráter de Chicxulub', p: [CRATER.x, 0, CRATER.z - 0.45], t0: (d) => d * 0.55, color: COL.orange, size: 42, dy: 120 });
-      st.label({ text: '≈ 180 km', screen: [540, 1000], t0: (d) => d * 0.6, color: COL.white, size: 42 });
-      // El anillo ya viene encendido del gancho; aquí late una vez cuando se nombra su tamaño.
-      up = (lt, d) => { M.cenotes(() => 1); M.ring(() => 1 + 0.6 * Math.sin(PI * prog(lt, d * 0.55, d * 0.3))); M.crater.material.opacity = 0.85; fly(camera, KEYS[1], KEYS[2], lt / d); };
-    }
-    return (lt, d) => { up(lt, d); st.draw(lt, d); };
+    const M = mapWorld(scene);
+    st.label({ text: 'anillo de cenotes', p: at3(ringPoint(PI * 0.62)), t0: (d) => d * 0.35, color: COL.gold, size: 44, dy: 130 });
+    st.label({ text: 'cráter de Chicxulub', p: [CRATER.x, 0, CRATER.z - 0.45], t0: (d) => d * 0.55, color: COL.orange, size: 42, dy: 120 });
+    st.label({ text: '≈ 180 km', screen: [540, 1000], t0: (d) => d * 0.6, color: COL.white, size: 42 });
+    // Los cenotes ya vienen marcados del gancho; aquí el anillo late una vez cuando se nombra su tamaño.
+    return (lt, d) => {
+      M.cenotes(() => 1); M.ring(() => 1 + 0.6 * Math.sin(PI * prog(lt, d * 0.55, d * 0.3))); M.crater.material.opacity = 0.85; fly(camera, KEYS[1], KEYS[2], lt / d);
+      st.draw(lt, d);
+    };
+  }
+
+  // Nubes que la cámara atraviesa al subir o bajar (a = cuánto tapan, u = avance para que crezcan).
+  const cloudRng = rng(4); const PUFFS = Array.from({ length: 16 }, () => ({ x: cloudRng(), y: 0.15 + cloudRng() * 0.6, s: 0.25 + cloudRng() * 0.35 }));
+  function clouds(ctx, a, u) {
+    if (a <= 0) return;
+    ctx.fillStyle = `rgba(236,244,252,${(a * 0.92).toFixed(3)})`; ctx.fillRect(0, 0, W, H);
+    PUFFS.forEach((pf) => { const zoom = 1 + u * 4; const R = pf.s * W * zoom; const x = W / 2 + (pf.x - 0.5) * W * zoom, y = H * pf.y; const g = ctx.createRadialGradient(x, y, 0, x, y, R); g.addColorStop(0, `rgba(255,255,255,${a.toFixed(3)})`); g.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g; ctx.fillRect(x - R, y - R, 2 * R, 2 * R); });
   }
 
   // ================================================================== EL CENOTE (selva, boca, paredes, agua)
@@ -145,6 +145,43 @@
     return { g, R, D, water, shaft };
   }
 
+  // Gancho: empieza sobre UN cenote visto desde arriba, la cámara sube atravesando las nubes y, ya sobre el mapa,
+  // los cenotes se van marcando en círculos que crecen desde ese mismo cenote hasta cubrir la península.
+  // Termina en KEYS[1], donde empieza cen_ring; cen_dive vuelve a bajar a este mismo cenote (TARGET).
+  function hookScene(canvas) {
+    const st = stage(canvas, { bg: 0x5d97cf, fog: null, stars: false, hemi: 1.05, moon: 1.15 }); const { scene, camera } = st;
+    const M = mapWorld(scene); M.crater.material.opacity = 0;
+    const local = new T.Group(); scene.add(local); local.position.set(0, -60, 0);
+    const C = cenoteWorld(local);
+    const halo = onGlow(mesh(local, new T.TorusGeometry(C.R + 0.14, 0.03, 8, 64), basic(0xffd86a, { transparent: true }), [0, 0.06, 0])); halo.rotation.x = PI / 2;
+    const pin = onGlow(mesh(scene, new T.TorusGeometry(0.07, 0.01, 6, 48), basic(0xffd86a, { transparent: true }), [TARGET[0], 0.015, TARGET[1]])); pin.rotation.x = PI / 2;
+    const UP = 1.5, SW = 2.0; // segundos: empieza a subir / cambia de la selva al mapa (a mitad de las nubes)
+    const dist = (x, z) => Math.hypot(x - TARGET[0], z - TARGET[1]);
+    st.label({ text: 'este cenote', p: [0, -60, 0], t0: -0.4, t1: UP, color: COL.gold, size: 48, dy: 230 });
+    st.label({ text: 'este cenote', p: [TARGET[0], 0, TARGET[1]], t0: SW, t1: SW + 1.3, color: COL.gold, size: 44, dy: 140 });
+    st.label({ text: 'península de Yucatán', p: [1.1, 0, -0.9], t0: (d) => d * 0.6, color: COL.white, size: 44, dy: 150 });
+    st.label({ text: 'unos 10.000 cenotes', screen: [540, 1000], t0: (d) => d * 0.8, color: COL.blue, size: 48 });
+    st.overlay = (ctx, lt) => { const c = clamp((lt - (SW - 0.32)) / 0.64); clouds(ctx, Math.sin(PI * c), c); };
+    return (lt, d) => {
+      const inMap = lt >= SW; M.m.visible = inMap; scene.children.forEach((o) => { if (o !== local && !o.isLight) o.visible = inMap; }); local.visible = !inMap;
+      if (!inMap) {
+        const k = Math.pow(clamp((lt - UP) / (SW - UP)), 2);
+        camera.position.set(lerp(0.05, 0.4, k), lerp(-60 + 4.4, -60 + 16, k), lerp(0.7, 1.6, k)); camera.lookAt(0, -60 - 1.0 * (1 - k), 0);
+        halo.material.opacity = 0.75 + 0.25 * Math.sin(lt * 6);
+      } else {
+        const k = smooth(clamp((lt - SW) / (d - SW)));
+        const a = [TARGET[0], 3.4, TARGET[1] + 1.4], l = [TARGET[0], 0, TARGET[1]];
+        camera.position.set(...a.map((v, i) => lerp(v, KEYS[1].p[i], k))); camera.lookAt(...l.map((v, i) => lerp(v, KEYS[1].l[i], k)));
+        const R = 0.05 + 4.4 * smooth(clamp((lt - SW - 0.15) / Math.max(0.5, d * 0.85 - SW)));
+        const on = (kk, x, z) => (R - dist(x, z)) / 0.2;
+        M.cenotes(on); M.ring(on); pin.material.opacity = 0.7 + 0.3 * Math.sin(lt * 6);
+        M.crater.material.opacity = 0.85 * smooth(prog(lt, d * 0.82, 0.5));
+      }
+      C.shaft.material.opacity = 0.08 + 0.02 * Math.sin(lt * 1.3);
+      st.draw(lt, d);
+    };
+  }
+
   function diveScene(canvas) {
     const st = stage(canvas, { bg: 0x5d97cf, fog: null, stars: false, hemi: 1.05, moon: 1.15 }); const { scene, camera } = st;
     const M = mapWorld(scene); M.cenotes(() => 1); M.ring(() => 1); M.crater.material.opacity = 0.85;
@@ -152,13 +189,7 @@
     const C = cenoteWorld(local);
     const SWAP = 0.48; // a mitad de las nubes cambia del mapa a la selva
     st.label({ text: 'cenote', p: [0, -60 - C.D + 0.25, 0], t0: (d) => d * 0.8, color: COL.blue, size: 46, dy: 170 });
-    // Nubes: manchas blancas que crecen (la cámara las atraviesa).
-    const r = rng(4); const puffs = Array.from({ length: 16 }, () => ({ x: r(), y: 0.15 + r() * 0.6, s: 0.25 + r() * 0.35 }));
-    st.overlay = (ctx, lt, d) => {
-      const u = lt / d; const a = Math.sin(PI * clamp((u - 0.3) / 0.36)); if (a <= 0) return;
-      ctx.fillStyle = `rgba(236,244,252,${(a * 0.92).toFixed(3)})`; ctx.fillRect(0, 0, W, H);
-      puffs.forEach((pf) => { const zoom = 1 + (u - 0.3) * 4; const R = pf.s * W * zoom; const x = W / 2 + (pf.x - 0.5) * W * zoom, y = H * pf.y; const g = ctx.createRadialGradient(x, y, 0, x, y, R); g.addColorStop(0, `rgba(255,255,255,${a.toFixed(3)})`); g.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g; ctx.fillRect(x - R, y - R, 2 * R, 2 * R); });
-    };
+    st.overlay = (ctx, lt, d) => { const u = lt / d; clouds(ctx, Math.sin(PI * clamp((u - 0.3) / 0.36)), u - 0.3); };
     return (lt, d) => {
       const u = lt / d; const inMap = u < SWAP; M.m.visible = inMap; scene.children.forEach((o) => { if (o !== local && o.type !== 'HemisphereLight' && !o.isLight) o.visible = inMap; }); local.visible = !inMap;
       if (inMap) fly(camera, KEYS[2], KEYS[3], u / SWAP);
@@ -292,8 +323,8 @@
   }
 
   const reg = (name, fn) => window.VF.three.register(name, fn, { full: true });
-  reg('cen_hook', (c) => mapScene(c, 'hook'));
-  reg('cen_ring', (c) => mapScene(c, 'ring'));
+  reg('cen_hook', (c) => hookScene(c));
+  reg('cen_ring', (c) => mapScene(c));
   reg('cen_dive', (c) => diveScene(c));
   reg('cen_form', (c) => formScene(c));
   reg('cen_cave', (c) => caveScene(c));

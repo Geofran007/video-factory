@@ -3,7 +3,7 @@
   "language": "es",
   "category": "ciencia",
   "title": "Los pozos secretos de México 🇲🇽💧",
-  "hook": "Diez mil pozos de agua. Y muchos dibujan el cráter del asteroide que acabó con los dinosaurios.",
+  "hook": "Mira este cenote en Yucatán. Ahora voy a marcar los que tiene alrededor.",
   "presenter": "perro",
   "look": "v3",
   "description": "La península de Yucatán casi no tiene ríos en la superficie, pero se calcula que tiene unos diez mil cenotes. Muchos forman un arco de unos 180 km que marca el borde del cráter de Chicxulub. Bajo tierra, sistemas como Sac Actun suman más de 370 km de cuevas inundadas. Animación 3D propia.",
@@ -45,17 +45,15 @@
   ],
   "claims": [
     {
-      "statement": "Se calcula que la península de Yucatán tiene unos 10.000 cenotes; muchos forman un semicírculo que coincide con el borde del cráter de Chicxulub, del impacto de hace 66 millones de años.",
+      "statement": "La península de Yucatán está llena de cenotes, pozos naturales de agua.",
       "scene_id": "s1",
       "source_urls": [
-        "https://en.wikipedia.org/wiki/Cenote",
-        "https://en.wikipedia.org/wiki/Chicxulub_crater",
-        "https://www.nature.com/articles/376415a0"
+        "https://en.wikipedia.org/wiki/Cenote"
       ],
       "confidence": "alta"
     },
     {
-      "statement": "En la península casi no hay ríos en la superficie; el semicírculo de cenotes mide unos 180 km y sigue el borde del cráter de Chicxulub.",
+      "statement": "Se calcula que la península tiene unos 10.000 cenotes; muchos forman un semicírculo de unos 180 km que coincide con el borde del cráter de Chicxulub, del impacto de hace 66 millones de años.",
       "scene_id": "s2",
       "source_urls": [
         "https://en.wikipedia.org/wiki/Cenote",
@@ -103,10 +101,10 @@
       "role": "hook",
       "type": "scene3d",
       "model3d": "cen_hook",
-      "narration": "Diez mil pozos de agua. Y muchos dibujan el cráter del asteroide que acabó con los dinosaurios.",
-      "on_screen_text": "10 000 pozos",
+      "narration": "Mira este cenote en Yucatán. Ahora voy a marcar los que tiene alrededor.",
+      "on_screen_text": "Este cenote y sus vecinos",
       "highlight_words": [
-        "pozos"
+        "cenote"
       ],
       "sfx": "impact",
       "transition": "cut"
@@ -116,7 +114,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "cen_ring",
-      "narration": "Esta península casi no tiene ríos. Pero estos pozos forman un arco de unos ciento ochenta kilómetros, justo sobre el borde del cráter.",
+      "narration": "Son unos diez mil. Y muchos forman un arco de unos ciento ochenta kilómetros: el borde del cráter del asteroide que acabó con los dinosaurios.",
       "on_screen_text": "El anillo del asteroide",
       "highlight_words": [
         "asteroide"
@@ -129,7 +127,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "cen_dive",
-      "narration": "Bajemos a uno. Se llaman cenotes: pozos naturales de agua cristalina.",
+      "narration": "Volvamos a bajar. Los cenotes son pozos naturales de agua cristalina.",
       "on_screen_text": "Bajemos a un cenote",
       "highlight_words": [
         "cenote"

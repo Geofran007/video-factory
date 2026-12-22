@@ -3,7 +3,7 @@
   "language": "en",
   "category": "ciencia",
   "title": "Mexico's secret water wells 🇲🇽💧",
-  "hook": "Ten thousand water holes. And many of them trace the crater of the asteroid that wiped out the dinosaurs.",
+  "hook": "Look at this cenote in Yucatán. Now I'll mark the ones around it.",
   "presenter": "perro",
   "look": "v3",
   "description": "The Yucatán Peninsula has almost no rivers on the surface, yet it holds an estimated ten thousand cenotes. Many form an arc about 180 km wide that traces the rim of the Chicxulub crater. Underground, systems like Sac Actun add up to more than 370 km of flooded caves. Original 3D animation.",
@@ -45,17 +45,15 @@
   ],
   "claims": [
     {
-      "statement": "The Yucatán Peninsula is estimated to have about 10,000 cenotes; many form a semicircle matching the rim of the Chicxulub crater, from the impact 66 million years ago.",
+      "statement": "The Yucatán Peninsula is full of cenotes, natural water wells.",
       "scene_id": "s1",
       "source_urls": [
-        "https://en.wikipedia.org/wiki/Cenote",
-        "https://en.wikipedia.org/wiki/Chicxulub_crater",
-        "https://www.nature.com/articles/376415a0"
+        "https://en.wikipedia.org/wiki/Cenote"
       ],
       "confidence": "alta"
     },
     {
-      "statement": "The peninsula has almost no surface rivers; the semicircle of cenotes is about 180 km wide and follows the rim of the Chicxulub crater.",
+      "statement": "The peninsula is estimated to have about 10,000 cenotes; many form a semicircle about 180 km wide matching the rim of the Chicxulub crater, from the impact 66 million years ago.",
       "scene_id": "s2",
       "source_urls": [
         "https://en.wikipedia.org/wiki/Cenote",
@@ -103,10 +101,10 @@
       "role": "hook",
       "type": "scene3d",
       "model3d": "cen_hook",
-      "narration": "Ten thousand water holes. And many of them trace the crater of the asteroid that wiped out the dinosaurs.",
-      "on_screen_text": "10,000 wells",
+      "narration": "Look at this cenote in Yucatán. Now I'll mark the ones around it.",
+      "on_screen_text": "This cenote and its neighbors",
       "highlight_words": [
-        "wells"
+        "cenote"
       ],
       "sfx": "impact",
       "transition": "cut"
@@ -116,7 +114,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "cen_ring",
-      "narration": "This peninsula has almost no rivers. But these wells form an arc about one hundred eighty kilometers wide, right on the crater's rim.",
+      "narration": "There are about ten thousand. And many form an arc about one hundred eighty kilometers wide: the rim of the crater left by the asteroid that wiped out the dinosaurs.",
       "on_screen_text": "The asteroid's ring",
       "highlight_words": [
         "asteroid's"
@@ -129,7 +127,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "cen_dive",
-      "narration": "Let's go down into one. They're called cenotes: natural wells of crystal clear water.",
+      "narration": "Let's go back down. Cenotes are natural wells of crystal clear water.",
       "on_screen_text": "Into a cenote",
       "highlight_words": [
         "cenote"
