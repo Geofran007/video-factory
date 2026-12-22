@@ -1250,5 +1250,37 @@
       "instagram_error": "Publicar carrusel en Instagram falló (403): Application request limit reached",
       "hora_recomendada_utc": "2026-12-23T17:00:00+00:00"
     }
+  },
+  "2026-12-23-manana": {
+    "es": {
+      "guion": "flamencos-3d",
+      "firma": "fla_hook>fla_chick>fla_food>fla_pale>fla_leg>fla_outro",
+      "video_id": "ret8DIOxh8k",
+      "hora_recomendada_utc": "2026-12-23T16:00:00+00:00",
+      "programado_utc": "2026-12-23T16:00:00Z"
+    },
+    "en": {
+      "guion": "flamingos-3d",
+      "firma": "fla_hook>fla_chick>fla_food>fla_pale>fla_leg>fla_outro",
+      "video_id": "5HlnO1B84mE",
+      "hora_recomendada_utc": "2026-12-23T16:00:00+00:00",
+      "programado_utc": "2026-12-23T16:00:00Z"
+    }
+  },
+  "2026-12-23-tarde": {
+    "es": {
+      "guion": "hipo-3d",
+      "firma": "hip_hook>hip_diaphragm>hip_diaphragm>hip_tadpole>hip_record>hip_outro",
+      "video_id": "ySrYOFz5ycA",
+      "hora_recomendada_utc": "2026-12-23T22:00:00+00:00",
+      "programado_utc": "2026-12-23T22:00:00Z"
+    },
+    "en": {
+      "guion": "hiccups-3d",
+      "firma": "hip_hook>hip_diaphragm>hip_diaphragm>hip_tadpole>hip_record>hip_outro",
+      "video_id": "6pd5wFF_X0c",
+      "hora_recomendada_utc": "2026-12-23T22:00:00+00:00",
+      "programado_utc": "2026-12-23T22:00:00Z"
+    }
   }
 }
