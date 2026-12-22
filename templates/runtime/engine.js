@@ -349,8 +349,11 @@
         fitText(cap, LAND ? 62 : 54, 36);
         const upd = VF.three.build(full, s.model3d, s);
         const capAt = s.chapter ? CHAPTER_S : 0; // el cartel espera a que pase el título del capítulo
+        // v3: el gancho ya tiene su cartel entero en el primer cuadro (lo que se ve en el feed antes de reproducir).
+        const ready = VF.look === 'v3' && s.role === 'hook';
         return (lt, dur) => {
           upd(lt, dur);
+          if (ready) { cap.style.opacity = '1'; cap.style.transform = 'none'; animateWords(cspans, lt, -2, 0); return; }
           const p = ease.outCubic(prog(lt, capAt + 0.05, 0.35));
           cap.style.opacity = p.toFixed(3);
           cap.style.transform = `translateY(${((1 - p) * -30).toFixed(1)}px)`;
@@ -576,7 +579,7 @@
     for (let i = 0; i < starts.length; i++) if (t >= starts[i]) idx = i;
     const since = t - starts[idx];
     const speaking = words.some((w) => t >= w.start && t < w.end);
-    const enter = ease.outBack(prog(t, 0, 0.35));
+    const enter = VF.look === 'v3' ? 1 : ease.outBack(prog(t, 0, 0.35)); // v3: ya está en su sitio en el cuadro 0
     const hopP = prog(since, 0, 0.45);
     const hop = idx > 0 && hopP < 1 ? Math.sin(Math.PI * hopP) : 0;
     const breathe = Math.sin(t * 2 * Math.PI / 2.4);
@@ -756,8 +759,8 @@
       }
     }
     if (cutCtx) VF.cine.cut(cutCtx, W, H, t, cutTimes);
-    // Destello de impacto en el gancho.
-    $('flash').style.opacity = (0.55 * (1 - prog(t, 0, 0.35))).toFixed(3);
+    // Destello de impacto en el gancho (v3 no lo usa: el primer cuadro debe mostrar ya el dato, sin velo blanco).
+    $('flash').style.opacity = VF.look === 'v3' ? '0' : (0.55 * (1 - prog(t, 0, 0.35))).toFixed(3);
     $('progress-fill').style.transform = `scaleX(${clamp(t / TL.duration).toFixed(4)})`;
     updatePresenter(t);
     updateSubtitles(t);

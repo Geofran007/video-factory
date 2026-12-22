@@ -17,6 +17,7 @@
     'el techo se cae': 'the roof collapses', 'Sac Actun': 'Sac Actun', 'más de 370 km': 'over 370 km',
     'agua dulce': 'fresh water', 'agua salada': 'salt water', 'haloclina': 'halocline', 'Cenote Sagrado': 'Sacred Cenote',
     'ofrendas a Chaac': 'offerings to Chaac', 'Golfo de México': 'Gulf of Mexico', 'Mar Caribe': 'Caribbean Sea', 'MÉXICO': 'MEXICO',
+    'el cráter de los dinosaurios': "the dinosaurs' crater",
   });
 
   // ================================================================== MAPA DE LA PENÍNSULA
@@ -82,7 +83,7 @@
     const crater = onGlow(mesh(scene, new T.TorusGeometry(CRATER.r, 0.016, 6, 160), basic(0xffb040, { transparent: true, opacity: 0 }), [CRATER.x, 0.012, CRATER.z]));
     crater.rotation.x = PI / 2;
     const mm = new T.Matrix4(), q = new T.Quaternion(), v = new T.Vector3(), s = new T.Vector3();
-    const show = ({ im, list, size }, f) => { list.forEach(([x, z, k], i) => { const a = clamp(f(k)); v.set(x, 0.01, z); s.setScalar(Math.max(1e-4, size * a)); mm.compose(v, q, s); im.setMatrixAt(i, mm); }); im.instanceMatrix.needsUpdate = true; };
+    const show = ({ im, list, size }, f) => { list.forEach(([x, z, k], i) => { const a = Math.min(2, Math.max(0, f(k))); v.set(x, 0.01, z); s.setScalar(Math.max(1e-4, size * a)); mm.compose(v, q, s); im.setMatrixAt(i, mm); }); im.instanceMatrix.needsUpdate = true; };
     return { m, cenotes: (f) => show(A, f), ring: (f) => show(B, f), crater };
   }
 
@@ -99,14 +100,19 @@
     const st = stage(canvas, { bg: 0x2c5f9a, fog: null, stars: false, hemi: 1.0, moon: 1.1 }); const { scene, camera } = st;
     const M = mapWorld(scene); let up;
     if (v === 'hook') {
-      st.label({ text: 'península de Yucatán', p: [1.1, 0, -0.9], t0: 0.5, color: COL.white, size: 44, dy: 150 });
-      st.label({ text: 'casi sin ríos en la superficie', screen: [540, 1000], t0: (d) => d * 0.4, color: COL.blue, size: 40 });
-      up = (lt, d) => { M.cenotes((k) => (lt - d * 0.5 - k * d * 0.3) / 0.4); M.ring(() => 0); fly(camera, KEYS[0], KEYS[1], lt / d); };
+      // El dato va en el primer cuadro (es lo que se ve en el feed): cenotes y anillo ya encendidos, cámara quieta
+      // HOLD segundos y luego empieza la bajada. t0 negativo = la etiqueta ya está entera en el cuadro 0.
+      const HOLD = 1.8;
+      st.label({ text: 'península de Yucatán', p: [1.1, 0, -0.9], t0: -0.4, color: COL.white, size: 44, dy: 150 });
+      st.label({ text: 'el cráter de los dinosaurios', screen: [540, 1000], t0: -0.4, color: COL.orange, size: 50 });
+      up = (lt, d) => { M.cenotes(() => 1); M.ring(() => 1); M.crater.material.opacity = 0.85; fly(camera, KEYS[0], KEYS[1], Math.max(0, lt - HOLD) / Math.max(0.5, d - HOLD)); };
     } else {
-      st.label({ text: 'anillo de cenotes', p: at3(ringPoint(PI * 0.62)), t0: (d) => d * 0.3, color: COL.gold, size: 44, dy: 130 });
+      st.label({ text: 'casi sin ríos en la superficie', screen: [540, 1000], t0: 0.2, t1: (d) => d * 0.42, color: COL.blue, size: 40 });
+      st.label({ text: 'anillo de cenotes', p: at3(ringPoint(PI * 0.62)), t0: (d) => d * 0.35, color: COL.gold, size: 44, dy: 130 });
       st.label({ text: 'cráter de Chicxulub', p: [CRATER.x, 0, CRATER.z - 0.45], t0: (d) => d * 0.55, color: COL.orange, size: 42, dy: 120 });
-      st.label({ text: '≈ 180 km', screen: [540, 1000], t0: (d) => d * 0.75, color: COL.white, size: 42 });
-      up = (lt, d) => { M.cenotes(() => 1); M.ring((k) => (lt - d * 0.1 - k * d * 0.4) / 0.3); M.crater.material.opacity = 0.85 * smooth(prog(lt, d * 0.5, d * 0.3)); fly(camera, KEYS[1], KEYS[2], lt / d); };
+      st.label({ text: '≈ 180 km', screen: [540, 1000], t0: (d) => d * 0.6, color: COL.white, size: 42 });
+      // El anillo ya viene encendido del gancho; aquí late una vez cuando se nombra su tamaño.
+      up = (lt, d) => { M.cenotes(() => 1); M.ring(() => 1 + 0.6 * Math.sin(PI * prog(lt, d * 0.55, d * 0.3))); M.crater.material.opacity = 0.85; fly(camera, KEYS[1], KEYS[2], lt / d); };
     }
     return (lt, d) => { up(lt, d); st.draw(lt, d); };
   }
@@ -214,14 +220,16 @@
     const r = rng(9), stal = std(0xd8c7a0, { roughness: 0.8 });
     for (let i = 0; i < 70; i++) { const u = r() * 0.95, c = curve.getPointAt(u); const h = 0.15 + r() * 0.35; const m = mesh(scene, new T.ConeGeometry(0.05 + r() * 0.04, h, 8), stal, [c.x + (r() - 0.5) * 1.2, c.y + 0.95 - h / 2, c.z]); m.rotation.x = PI; m.userData.fx = true; }
     const motes = Array.from({ length: 60 }, () => { const s = glowSprite(0xbff6ff, 0.05, 0.5); scene.add(s); const u = r(); const c = curve.getPointAt(u); s.position.set(c.x + (r() - 0.5) * 1.4, c.y + (r() - 0.5) * 1.2, c.z); return { s, ph: r() * 6 }; });
-    const shafts = [0.25, 0.55, 0.8].map((u) => { const c = curve.getPointAt(u); return onGlow(mesh(scene, new T.CylinderGeometry(0.12, 0.45, 2.2, 20, 1, true), basic(0xd8fbff, { transparent: true, opacity: 0.18, depthWrite: false, blending: T.AdditiveBlending, side: T.DoubleSide }), [c.x, c.y, c.z])); });
+    // Rayos pegados a una pared (no en el centro, por donde pasa la cámara) y que se apagan si la cámara se acerca:
+    // atravesar un rayo aditivo deja el cuadro casi blanco.
+    const shafts = [0.25, 0.55, 0.8].map((u, i) => { const c = curve.getPointAt(u); return onGlow(mesh(scene, new T.CylinderGeometry(0.06, 0.24, 2.0, 20, 1, true), basic(0xd8fbff, { transparent: true, opacity: 0.16, depthWrite: false, blending: T.AdditiveBlending, side: T.DoubleSide }), [c.x + (i % 2 ? 0.62 : -0.62), c.y + 0.1, c.z])); });
     st.label({ text: 'Sac Actun', screen: [540, 520], t0: 0.4, color: COL.white, size: 46 });
     st.label({ text: 'más de 370 km', screen: [540, 1000], t0: (d) => d * 0.45, color: COL.gold, size: 48 });
     return (lt, d) => {
       const u = lerp(0.03, 0.62, lt / d); const p = curve.getPointAt(u), a = curve.getPointAt(Math.min(1, u + 0.04));
       camera.position.copy(p); camera.lookAt(a); lamp.position.copy(p);
       motes.forEach((o) => { o.s.position.y += Math.sin(lt * 0.8 + o.ph) * 0.0015; });
-      shafts.forEach((s, i) => { s.material.opacity = 0.14 + 0.05 * Math.sin(lt * 1.2 + i); });
+      shafts.forEach((s, i) => { s.material.opacity = (0.12 + 0.04 * Math.sin(lt * 1.2 + i)) * smooth(clamp((s.position.distanceTo(p) - 0.7) / 1.3)); });
       st.draw(lt, d);
     };
   }
