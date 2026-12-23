@@ -76,7 +76,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "med_size",
-      "narration": "Es una medusa diminuta: su cuerpo mide unos cuatro milímetros y medio, menos que la uña de tu meñique.",
+      "narration": "Es una medusa diminuta: mide unos cuatro milímetros y medio.",
       "on_screen_text": "Más pequeña que tu uña",
       "highlight_words": [
         "uña"
@@ -89,7 +89,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "med_cycle",
-      "narration": "Las medusas nacen de pólipos, unas ramitas vivas pegadas al fondo del mar. Lo normal es crecer, reproducirse y morir.",
+      "narration": "Las medusas nacen de pólipos pegados al fondo del mar. Lo normal es crecer, reproducirse y morir.",
       "on_screen_text": "Del pólipo a la medusa",
       "highlight_words": [
         "medusa"
@@ -102,7 +102,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "med_polyp",
-      "narration": "Pero si esta se lastima, se enferma o envejece, hace algo increíble: se transforma otra vez en pólipo y forma una colonia nueva.",
+      "narration": "Pero si esta se lastima o envejece, vuelve a ser pólipo y forma una colonia nueva.",
       "on_screen_text": "¡Vuelve a ser pólipo!",
       "highlight_words": [
         "pólipo!"
@@ -115,7 +115,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "med_cycle",
-      "narration": "Es como si una mariposa volviera a ser oruga. Sus células cambian de oficio y se convierten en otras.",
+      "narration": "Es como si una mariposa volviera a ser oruga.",
       "on_screen_text": "Como mariposa a oruga",
       "highlight_words": [
         "oruga"
@@ -128,7 +128,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "med_danger",
-      "narration": "En teoría podría repetirlo para siempre. Pero ojo: no es invencible, y en el mar la mayoría termina enferma o devorada.",
+      "narration": "En teoría podría repetirlo siempre, pero en el mar la mayoría termina enferma o devorada.",
       "on_screen_text": "Inmortal, no invencible",
       "highlight_words": [
         "invencible"
@@ -141,7 +141,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "med_outro",
-      "narration": "Si pudieras volver a empezar, ¿a qué edad regresarías? Cuéntame en los comentarios.",
+      "narration": "¿A qué edad volverías tú? Cuéntame.",
       "on_screen_text": "¿A qué edad volverías?",
       "highlight_words": [
         "edad"

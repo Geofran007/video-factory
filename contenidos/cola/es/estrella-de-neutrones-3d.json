@@ -76,7 +76,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "neu_collapse",
-      "narration": "Cuando una estrella gigante se queda sin combustible, su centro se derrumba y el resto explota. A veces queda una estrella de neutrones.",
+      "narration": "Cuando una estrella gigante se apaga, su centro se derrumba y el resto explota. A veces queda una estrella de neutrones.",
       "on_screen_text": "Nace de una explosión",
       "highlight_words": [
         "explosión"
@@ -89,7 +89,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "neu_city",
-      "narration": "Tiene más masa que todo el Sol, pero apretada en una bola de unos veinte kilómetros. Cabría sobre una ciudad.",
+      "narration": "Tiene más masa que el Sol, en una bola de unos veinte kilómetros.",
       "on_screen_text": "Del tamaño de una ciudad",
       "highlight_words": [
         "ciudad"
@@ -102,7 +102,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "neu_box",
-      "narration": "Si llenaras una caja de fósforos con su materia, pesaría unos tres mil millones de toneladas. Como un cubo de roca de ochocientos metros de lado.",
+      "narration": "Una caja de fósforos llena de su materia pesaría unos tres mil millones de toneladas.",
       "on_screen_text": "Una cajita = una montaña",
       "highlight_words": [
         "montaña"
@@ -115,7 +115,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "neu_spin",
-      "narration": "Y giran rapidísimo. La más veloz que conocemos da setecientas dieciséis vueltas cada segundo.",
+      "narration": "Y la más rápida que conocemos gira setecientas dieciséis veces por segundo.",
       "on_screen_text": "716 vueltas por segundo",
       "highlight_words": [
         "716"
@@ -128,7 +128,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "neu_outro",
-      "narration": "Mándaselo a alguien que ama el espacio. ¿Te lo imaginabas?",
+      "narration": "Mándaselo a alguien que ama el espacio.",
       "on_screen_text": "¿Te lo imaginabas?",
       "highlight_words": [
         "imaginabas?"

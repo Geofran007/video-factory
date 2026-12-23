@@ -6,7 +6,7 @@
     "fps": 30,
     "min_duration_s": 15,
     "max_duration_s": 180,
-    "default_duration_s": 40,
+    "default_duration_s": 30,
     "crf": 18,
     "preset": "medium",
     "jpeg_quality": 94,

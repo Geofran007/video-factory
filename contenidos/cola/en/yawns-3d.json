@@ -76,7 +76,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "bos_spread",
-      "narration": "Yawns are contagious: seeing someone yawn, or just thinking about it, can trigger one.",
+      "narration": "Yawns are contagious: just seeing someone yawn can trigger one.",
       "on_screen_text": "Yawns are contagious",
       "highlight_words": [
         "contagious"
@@ -89,7 +89,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "bos_dogs",
-      "narration": "And not just between people. It's been seen in chimpanzees, in dogs and even across species.",
+      "narration": "And not only in people: chimps and dogs catch them too.",
       "on_screen_text": "Dogs do it too!",
       "highlight_words": [
         "Dogs"
@@ -102,7 +102,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "bos_brain",
-      "narration": "What is yawning for? One idea is that it helps keep the brain cool.",
+      "narration": "What's it for? One idea is that it cools the brain.",
       "on_screen_text": "Does it cool the brain?",
       "highlight_words": [
         "cool"
@@ -115,7 +115,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "bos_brain",
-      "narration": "In one experiment, people with something cold on their forehead caught fewer yawns.",
+      "narration": "With something cold on their forehead, people caught fewer yawns.",
       "on_screen_text": "Cold head, fewer yawns",
       "highlight_words": [
         "fewer"
@@ -128,7 +128,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "bos_spread",
-      "narration": "Another idea is that catching yawns kept the whole group alert. Scientists still debate it.",
+      "narration": "Another idea: it kept the group alert. It's still debated.",
       "on_screen_text": "To stay alert?",
       "highlight_words": [
         "alert?"
@@ -141,7 +141,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "bos_outro",
-      "narration": "Did you yawn? Tell me the truth in the comments.",
+      "narration": "Did you yawn? Tell me the truth.",
       "on_screen_text": "Did you yawn?",
       "highlight_words": [
         "yawn?"

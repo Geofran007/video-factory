@@ -86,7 +86,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "fre_seeds",
-      "narration": "¿Ves esos puntitos amarillos? No son semillas. Cada uno es un fruto completo, con su semilla adentro.",
+      "narration": "¿Ves esos puntitos amarillos? No son semillas: cada uno es un fruto con su semilla adentro.",
       "on_screen_text": "Cada puntito es un fruto",
       "highlight_words": [
         "fruto"
@@ -99,7 +99,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "fre_flower",
-      "narration": "Entonces, ¿qué es la parte roja que te comes? Es la base de la flor, que creció y se puso jugosa.",
+      "narration": "La parte roja es la base de la flor, que creció y se puso jugosa.",
       "on_screen_text": "Te comes la flor",
       "highlight_words": [
         "flor"
@@ -112,7 +112,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "fre_berries",
-      "narration": "¿Y sabes quiénes sí son bayas? La banana, el tomate y la uva.",
+      "narration": "¿Y quiénes sí son bayas? La banana, el tomate y la uva.",
       "on_screen_text": "¡La banana sí es baya!",
       "highlight_words": [
         "banana"
@@ -125,7 +125,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "fre_berries",
-      "narration": "Porque para los botánicos una baya es un fruto carnoso que nace del ovario de una sola flor. En la cocina, usamos otras reglas.",
+      "narration": "Para los botánicos, una baya nace del ovario de una sola flor.",
       "on_screen_text": "Ciencia contra cocina",
       "highlight_words": [
         "cocina"
@@ -138,7 +138,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "fre_outro",
-      "narration": "Mándaselo a alguien que se cree experto en frutas. ¿Lo sabías?",
+      "narration": "¿Lo sabías? Mándaselo a un experto en frutas.",
       "on_screen_text": "¿Lo sabías?",
       "highlight_words": [
         "sabías?"

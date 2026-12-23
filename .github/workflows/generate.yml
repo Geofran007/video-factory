@@ -24,7 +24,7 @@ on:
         default: curiosidades
       duration:
         description: "Duración objetivo (15-180 s)"
-        default: "40"
+        default: "30"
       voice:
         description: "Voz (chatterbox_latam, mi_voz y voz_zueria tardan 30-90 min sin GPU)"
         type: choice

@@ -76,7 +76,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "med_size",
-      "narration": "It's a tiny jellyfish: its body is about four and a half millimeters wide, smaller than your pinky nail.",
+      "narration": "It's a tiny jellyfish, about four and a half millimeters wide.",
       "on_screen_text": "Smaller than your nail",
       "highlight_words": [
         "nail"
@@ -89,7 +89,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "med_cycle",
-      "narration": "Jellyfish grow from polyps, living little branches stuck to the sea floor. Normally they grow, reproduce and die.",
+      "narration": "Jellyfish grow from polyps stuck to the sea floor. Normally they grow, reproduce and die.",
       "on_screen_text": "From polyp to jellyfish",
       "highlight_words": [
         "jellyfish"
@@ -102,7 +102,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "med_polyp",
-      "narration": "But if this one gets hurt, sick or old, it does something incredible: it turns back into a polyp and forms a new colony.",
+      "narration": "But if this one gets hurt or old, it turns back into a polyp and forms a new colony.",
       "on_screen_text": "Back to a polyp!",
       "highlight_words": [
         "polyp!"
@@ -115,7 +115,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "med_cycle",
-      "narration": "It's like a butterfly turning back into a caterpillar. Its cells change jobs and become other kinds of cells.",
+      "narration": "It's like a butterfly turning back into a caterpillar.",
       "on_screen_text": "Butterfly to caterpillar",
       "highlight_words": [
         "caterpillar"
@@ -128,7 +128,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "med_danger",
-      "narration": "In theory it could repeat this forever. But it's not invincible: in the ocean, most end up sick or eaten.",
+      "narration": "In theory it could do this forever, but in the ocean most end up sick or eaten.",
       "on_screen_text": "Immortal, not invincible",
       "highlight_words": [
         "invincible"
@@ -141,7 +141,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "med_outro",
-      "narration": "If you could start over, what age would you go back to? Tell me in the comments.",
+      "narration": "What age would you go back to? Tell me.",
       "on_screen_text": "What age would you pick?",
       "highlight_words": [
         "age"

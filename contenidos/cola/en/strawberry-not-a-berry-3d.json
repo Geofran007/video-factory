@@ -86,7 +86,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "fre_seeds",
-      "narration": "See those little yellow dots? They're not seeds. Each one is a whole fruit, with its seed inside.",
+      "narration": "See those little yellow dots? They're not seeds: each one is a fruit with its seed inside.",
       "on_screen_text": "Each dot is a fruit",
       "highlight_words": [
         "fruit"
@@ -99,7 +99,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "fre_flower",
-      "narration": "So what's the red part you eat? It's the base of the flower, which swelled up and turned juicy.",
+      "narration": "The red part is the base of the flower, which swelled up and got juicy.",
       "on_screen_text": "You eat the flower",
       "highlight_words": [
         "flower"
@@ -112,7 +112,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "fre_berries",
-      "narration": "And guess what really is a berry? Bananas, tomatoes and grapes.",
+      "narration": "So what is a berry? Bananas, tomatoes and grapes.",
       "on_screen_text": "Bananas are berries!",
       "highlight_words": [
         "Bananas"
@@ -125,7 +125,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "fre_berries",
-      "narration": "Because to botanists, a berry is a fleshy fruit that grows from the ovary of a single flower. In the kitchen, we use other rules.",
+      "narration": "To botanists, a berry grows from the ovary of a single flower.",
       "on_screen_text": "Science vs. kitchen",
       "highlight_words": [
         "kitchen"
@@ -138,7 +138,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "fre_outro",
-      "narration": "Send this to someone who thinks they know fruit. Did you know?",
+      "narration": "Did you know? Send this to a fruit expert.",
       "on_screen_text": "Did you know?",
       "highlight_words": [
         "know?"

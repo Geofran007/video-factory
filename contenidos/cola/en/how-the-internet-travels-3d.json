@@ -3,7 +3,7 @@
   "language": "en",
   "category": "ciencia",
   "title": "How does the internet travel? 🌐",
-  "hook": "How does a video get from the other side of the world to your phone in a second?",
+  "hook": "How does a video cross the world to your phone in a second?",
   "presenter": "perro",
   "look": "v2",
   "scenes": [
@@ -12,7 +12,7 @@
       "role": "hook",
       "type": "scene3d",
       "model3d": "net_hook",
-      "narration": "How does a video get from the other side of the world to your phone in a second?",
+      "narration": "How does a video cross the world to your phone in a second?",
       "on_screen_text": "How does the internet travel?",
       "highlight_words": [
         "internet"
@@ -25,7 +25,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "net_packets",
-      "narration": "First, everything is split into little pieces called packets, and each one carries the address it's going to.",
+      "narration": "It's split into little packets, each carrying its address.",
       "on_screen_text": "Split into packets",
       "highlight_words": [
         "packets"
@@ -38,7 +38,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "net_routes",
-      "narration": "The packets travel through a network of computers, and each one can take a different route.",
+      "narration": "They travel through a network of computers, each by its own route.",
       "on_screen_text": "Each takes its own route",
       "highlight_words": [
         "route"
@@ -51,7 +51,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "net_rebuild",
-      "narration": "When they arrive, your phone puts them back together in the right order.",
+      "narration": "Your phone puts them back in order.",
       "on_screen_text": "Put back together",
       "highlight_words": [
         "together"
@@ -64,7 +64,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "net_cable",
-      "narration": "And to cross oceans satellites are barely used: almost everything travels through cables on the seafloor.",
+      "narration": "To cross oceans, almost everything goes through cables on the seafloor, not satellites.",
       "on_screen_text": "Cables under the sea",
       "highlight_words": [
         "sea"
@@ -77,7 +77,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "net_count",
-      "narration": "There are over a million kilometers of these cables wrapped around the planet.",
+      "narration": "There are over a million kilometers of them.",
       "on_screen_text": "Over 1 million km",
       "highlight_words": [
         "million"
@@ -90,7 +90,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "net_fiber",
-      "narration": "Inside are glass fibers, and the data travels as pulses of light bouncing off their walls.",
+      "narration": "Inside, data travels as pulses of light in glass fibers.",
       "on_screen_text": "Data made of light",
       "highlight_words": [
         "light"
@@ -103,7 +103,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "net_thin",
-      "narration": "And yet, on the deep seafloor many of those cables are only about as thick as a garden hose.",
+      "narration": "On the deep seafloor, many are only as thick as a garden hose.",
       "on_screen_text": "Garden-hose thick",
       "highlight_words": [
         "Garden-hose"

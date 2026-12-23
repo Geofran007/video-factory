@@ -76,7 +76,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "neu_collapse",
-      "narration": "When a giant star runs out of fuel, its core collapses and the rest explodes. Sometimes a neutron star is left behind.",
+      "narration": "When a giant star burns out, its core collapses and the rest explodes. Sometimes a neutron star is left.",
       "on_screen_text": "Born in an explosion",
       "highlight_words": [
         "explosion"
@@ -89,7 +89,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "neu_city",
-      "narration": "It has more mass than the whole Sun, but squeezed into a ball about twenty kilometers wide. It would fit over a city.",
+      "narration": "It has more mass than the Sun, in a ball about twenty kilometers wide.",
       "on_screen_text": "The size of a city",
       "highlight_words": [
         "city"
@@ -102,7 +102,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "neu_box",
-      "narration": "Fill a matchbox with its material, and it would weigh about three billion tonnes. Like a cube of rock eight hundred meters on each side.",
+      "narration": "A matchbox full of it would weigh about three billion tonnes.",
       "on_screen_text": "One matchbox = a mountain",
       "highlight_words": [
         "mountain"
@@ -115,7 +115,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "neu_spin",
-      "narration": "And they spin incredibly fast. The fastest one we know makes seven hundred sixteen turns every second.",
+      "narration": "And the fastest one we know spins seven hundred sixteen times a second.",
       "on_screen_text": "716 spins per second",
       "highlight_words": [
         "716"
@@ -128,7 +128,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "neu_outro",
-      "narration": "Send this to someone who loves space. Did you imagine that?",
+      "narration": "Send this to someone who loves space.",
       "on_screen_text": "Can you imagine?",
       "highlight_words": [
         "imagine?"
