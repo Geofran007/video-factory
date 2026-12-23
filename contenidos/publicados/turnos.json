@@ -1301,13 +1301,52 @@
       "hora_recomendada_utc": "2026-12-24T17:00:00+00:00"
     }
   },
-  "2026-12-24-imagen": {
+  "2026-12-24-manana": {
     "es": {
-      "guion": "018-tiburon-groenlandia",
-      "facebook_post_id": "1434853879715110_122120572455557238",
-      "instagram_id": "",
-      "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
-      "hora_recomendada_utc": "2026-12-25T00:00:00+00:00"
+      "guion": "fresa-no-es-baya-3d",
+      "firma": "fre_hook>fre_seeds>fre_flower>fre_berries>fre_berries>fre_outro",
+      "video_id": "WcYTd1Nhr1M",
+      "hora_recomendada_utc": "2026-12-24T16:00:00+00:00",
+      "programado_utc": "2026-12-24T16:00:00Z"
+    },
+    "en": {
+      "guion": "strawberry-not-a-berry-3d",
+      "firma": "fre_hook>fre_seeds>fre_flower>fre_berries>fre_berries>fre_outro",
+      "video_id": "hsElk3DyHvs",
+      "hora_recomendada_utc": "2026-12-24T16:00:00+00:00",
+      "programado_utc": "2026-12-24T16:00:00Z"
+    }
+  },
+  "2026-12-24-tarde": {
+    "es": {
+      "guion": "medusa-inmortal-3d",
+      "firma": "med_hook>med_size>med_cycle>med_polyp>med_cycle>med_danger>med_outro",
+      "video_id": "zw74ZhuF8LU",
+      "hora_recomendada_utc": "2026-12-24T22:00:00+00:00",
+      "programado_utc": "2026-12-24T22:00:00Z"
+    },
+    "en": {
+      "guion": "immortal-jellyfish-3d",
+      "firma": "med_hook>med_size>med_cycle>med_polyp>med_cycle>med_danger>med_outro",
+      "video_id": "QscNN9FdiJY",
+      "hora_recomendada_utc": "2026-12-24T22:00:00+00:00",
+      "programado_utc": "2026-12-24T22:00:00Z"
+    }
+  },
+  "2026-12-24-largo": {
+    "es": {
+      "guion": "viaje-al-centro-de-la-tierra",
+      "firma": "ima_core>mit_hook>and_hook>sub_plates>sub_plates>sub_plates>sub_plates>sub_plates>sub_push>sub_melt>sub_melt>sub_rise>sub_rise>gal_hotspot>dia_deep>dia_pipe>ima_core>ima_north>aur_shield>sol_surface>ima_core>tsu_quake>tsu_quake>tsu_spread>and_globe>mit_bulge>sub_row>dia_hard>ima_moving>ima_flip>tsu_pacific>and_cotopaxi>gal_plate>dia_age>aur_poles>mit_spin>ima_core>and_outro",
+      "video_id": "puByq91-apU",
+      "hora_recomendada_utc": "2026-12-24T23:00:00+00:00",
+      "programado_utc": "2026-12-24T23:00:00Z"
+    },
+    "en": {
+      "guion": "journey-to-the-center-of-the-earth",
+      "firma": "ima_core>mit_hook>and_hook>sub_plates>sub_plates>sub_plates>sub_plates>sub_plates>sub_push>sub_melt>sub_melt>sub_rise>sub_rise>gal_hotspot>dia_deep>dia_pipe>ima_core>ima_north>aur_shield>sol_surface>ima_core>tsu_quake>tsu_quake>tsu_spread>and_globe>mit_bulge>sub_row>dia_hard>ima_moving>ima_flip>tsu_pacific>and_cotopaxi>gal_plate>dia_age>aur_poles>mit_spin>ima_core>and_outro",
+      "video_id": "qRsfpinUhls",
+      "hora_recomendada_utc": "2026-12-24T23:00:00+00:00",
+      "programado_utc": "2026-12-24T23:00:00Z"
     }
   }
 }
