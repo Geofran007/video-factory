@@ -73,7 +73,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_bra_count",
-      "narration": "Uruguay, Argentina, Paraguay, Bolivia, Perú, Colombia, Venezuela, Guyana, Surinam y la Guayana Francesa. Son diez.",
+      "narration": "Uruguay, Argentina, Paraguay, Bolivia y Perú. Colombia, Venezuela, Guyana y Surinam. Y también la Guayana Francesa. Son diez.",
       "on_screen_text": "Diez vecinos",
       "highlight_words": [
         "Diez"
