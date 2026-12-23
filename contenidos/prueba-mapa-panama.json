@@ -1,0 +1,124 @@
+{
+  "topic": "El atajo del Canal de Panamá",
+  "language": "es",
+  "category": "curiosidades",
+  "title": "El atajo entre dos océanos 🇵🇦🚢",
+  "hook": "Mira este canal en Panamá. Ahora voy a marcar el camino que se ahorran los barcos.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "Antes de 1914, los barcos que iban del Atlántico al Pacífico tenían que dar la vuelta por el sur de Sudamérica. El Canal de Panamá mide 82 km y sube los barcos hasta el lago Gatún, a 26 m sobre el mar. Por la forma del istmo, la salida al Pacífico queda más al este que la entrada desde el Atlántico. Mapa animado con contornos de Natural Earth.",
+  "hashtags": [
+    "panama",
+    "canaldepanama",
+    "barcos",
+    "geografia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Panama Canal",
+      "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Cape Horn",
+      "url": "https://en.wikipedia.org/wiki/Cape_Horn",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "La apertura del Canal de Panamá en 1914 redujo mucho la necesidad de rodear el Cabo de Hornos.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cape_Horn",
+        "https://en.wikipedia.org/wiki/Panama_Canal"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El canal mide 82 km y el lago Gatún está a 26 m sobre el nivel del mar.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Panama_Canal"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El extremo del canal en el Pacífico queda al este del extremo de Colón, en el Atlántico.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Panama_Canal"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_pan_hook",
+      "narration": "Mira este canal en Panamá. Ahora voy a marcar el camino que se ahorran los barcos.",
+      "on_screen_text": "El atajo de los barcos",
+      "highlight_words": [
+        "atajo"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_pan_horn",
+      "narration": "Antes de mil novecientos catorce, para pasar del Atlántico al Pacífico había que dar la vuelta por el sur de Sudamérica, junto al Cabo de Hornos.",
+      "on_screen_text": "La vuelta larga",
+      "highlight_words": [
+        "larga"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_pan_canal",
+      "narration": "El canal mide solo ochenta y dos kilómetros. Los barcos suben hasta un lago a veintiséis metros sobre el mar y vuelven a bajar.",
+      "on_screen_text": "Solo 82 km",
+      "highlight_words": [
+        "82"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_pan_east",
+      "narration": "Y algo raro: entras por el Atlántico y sales al Pacífico más al este de donde entraste.",
+      "on_screen_text": "Sales más al este",
+      "highlight_words": [
+        "este"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_pan_outro",
+      "narration": "¿Has visto pasar un barco por el canal? Cuéntame.",
+      "on_screen_text": "¿Lo has visto?",
+      "highlight_words": [
+        "visto"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

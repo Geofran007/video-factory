@@ -1,0 +1,124 @@
+{
+  "topic": "La Avenida de los Volcanes de Ecuador",
+  "language": "es",
+  "category": "curiosidades",
+  "title": "La calle de volcanes de Ecuador 🇪🇨🌋",
+  "hook": "Mira este volcán, el Cotopaxi. Ahora voy a marcar los que tiene alrededor.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "En Ecuador, muchos volcanes forman dos filas a lo largo de los Andes: la Avenida de los Volcanes. La cumbre del Chimborazo (6.263 m) se considera el punto de la superficie más alejado del centro de la Tierra, y el Cotopaxi (5.897 m) es uno de los volcanes activos más altos del mundo. Mapa animado con contornos de Natural Earth.",
+  "hashtags": [
+    "ecuador",
+    "volcanes",
+    "chimborazo",
+    "cotopaxi",
+    "geografia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Chimborazo",
+      "url": "https://en.wikipedia.org/wiki/Chimborazo",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Cotopaxi",
+      "url": "https://en.wikipedia.org/wiki/Cotopaxi",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "El Chimborazo está en la llamada Avenida de los Volcanes.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Chimborazo"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "La cumbre del Chimborazo (6.263 m) se considera el punto de la superficie más alejado del centro de la Tierra.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Chimborazo"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El Cotopaxi (5.897 m) está entre los volcanes activos más altos del mundo.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cotopaxi"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_ecu_hook",
+      "narration": "Mira este volcán, el Cotopaxi. Ahora voy a marcar los que tiene alrededor.",
+      "on_screen_text": "El Cotopaxi y sus vecinos",
+      "highlight_words": [
+        "Cotopaxi"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_ecu_avenue",
+      "narration": "Forman dos filas a lo largo de los Andes. Por eso a este valle lo llaman la Avenida de los Volcanes.",
+      "on_screen_text": "Avenida de los Volcanes",
+      "highlight_words": [
+        "Volcanes"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_ecu_chimbo",
+      "narration": "El Chimborazo es el más alto. Como la Tierra es más ancha en el ecuador, su cumbre se considera el punto más lejano del centro del planeta. Más que el Everest.",
+      "on_screen_text": "Más lejos que el Everest",
+      "highlight_words": [
+        "Everest"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_ecu_active",
+      "narration": "Y el Cotopaxi, con casi seis mil metros, es uno de los volcanes activos más altos del mundo.",
+      "on_screen_text": "Activo y altísimo",
+      "highlight_words": [
+        "Activo"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_ecu_outro",
+      "narration": "¿Cuál de estos volcanes has visto? Cuéntame.",
+      "on_screen_text": "¿Cuál has visto?",
+      "highlight_words": [
+        "visto"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

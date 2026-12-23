@@ -1,0 +1,118 @@
+{
+  "topic": "El Amazonas nace en Perú",
+  "language": "es",
+  "category": "curiosidades",
+  "title": "Del nevado al océano 🇵🇪💧",
+  "hook": "Mira este nevado en Perú. Ahora voy a seguir el agua que baja de él.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "Del nevado Mismi, en Perú, baja el agua que forma el Apurímac, luego el Ucayali y finalmente el Amazonas, que cruza Brasil hasta el Atlántico. Es el río más caudaloso del mundo (unos 223.700 m³/s) y aporta el 20 % del agua que los ríos llevan a los océanos. Mapa animado con contornos y ríos de Natural Earth.",
+  "hashtags": [
+    "peru",
+    "amazonas",
+    "rios",
+    "geografia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Amazon River",
+      "url": "https://en.wikipedia.org/wiki/Amazon_River",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "El nevado Mismi, en Perú, figura como fuente del Amazonas (vía el río Apurímac).",
+      "scene_id": "s1",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Amazon_River"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El Amazonas es el río más caudaloso del mundo, con un caudal medio de unos 223.700 m³/s.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Amazon_River"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El Amazonas representa el 20 % del agua que los ríos descargan en los océanos.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Amazon_River"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_per_hook",
+      "narration": "Mira este nevado en Perú. Ahora voy a seguir el agua que baja de él.",
+      "on_screen_text": "Sigamos el agua",
+      "highlight_words": [
+        "agua"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_per_river",
+      "narration": "Baja por los Andes, cruza la selva y atraviesa Brasil hasta el Atlántico. Es el río Amazonas.",
+      "on_screen_text": "Hasta el Atlántico",
+      "highlight_words": [
+        "Atlántico"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_per_flow",
+      "narration": "Es el río más caudaloso del mundo: lleva más de doscientos veinte mil metros cúbicos de agua por segundo.",
+      "on_screen_text": "El más caudaloso",
+      "highlight_words": [
+        "caudaloso"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_per_share",
+      "narration": "Uno de cada cinco litros que los ríos echan al mar sale del Amazonas.",
+      "on_screen_text": "1 de cada 5 litros",
+      "highlight_words": [
+        "5"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_per_outro",
+      "narration": "¿Has visto el Amazonas? Cuéntame desde dónde.",
+      "on_screen_text": "¿Lo has visto?",
+      "highlight_words": [
+        "visto"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

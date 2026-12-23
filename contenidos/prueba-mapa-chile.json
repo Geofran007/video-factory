@@ -1,0 +1,110 @@
+{
+  "topic": "Lo largo que es Chile",
+  "language": "es",
+  "category": "curiosidades",
+  "title": "Chile sobre Europa 🇨🇱",
+  "hook": "Mira este país, Chile. Ahora lo voy a poner sobre Europa.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "Chile mide unos 4.270 km de norte a sur y en promedio solo 177 km de ancho. Si lo trasladamos sobre Europa sin girarlo, iría del norte de Noruega hasta la costa de Libia. Mapa animado con contornos de Natural Earth; el traslado conserva las distancias de norte a sur.",
+  "hashtags": [
+    "chile",
+    "europa",
+    "mapas",
+    "geografia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Geography of Chile",
+      "url": "https://en.wikipedia.org/wiki/Geography_of_Chile",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Chile se extiende 4.270 km de norte a sur y mide en promedio 177 km de ancho.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Geography_of_Chile"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Chile va de unos 17° S a 56° S; trasladado sin girar, ese rango de latitud va del norte de Noruega (71° N) a la costa de Libia (32,5° N).",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Geography_of_Chile"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_chl_hook",
+      "narration": "Mira este país, Chile. Ahora lo voy a poner sobre Europa.",
+      "on_screen_text": "Chile sobre Europa",
+      "highlight_words": [
+        "Europa"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_chl_fly",
+      "narration": "Mide unos cuatro mil doscientos setenta kilómetros de norte a sur.",
+      "on_screen_text": "4.270 km de largo",
+      "highlight_words": [
+        "largo"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_chl_europe",
+      "narration": "Sobre Europa iría desde el norte de Noruega hasta la costa de Libia, en África.",
+      "on_screen_text": "De Noruega a África",
+      "highlight_words": [
+        "África"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_chl_width",
+      "narration": "Pero en promedio mide solo ciento setenta y siete kilómetros de ancho.",
+      "on_screen_text": "Y muy angosto",
+      "highlight_words": [
+        "angosto"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_chl_outro",
+      "narration": "¿Sabías que Chile era tan largo? Cuéntame.",
+      "on_screen_text": "¿Lo sabías?",
+      "highlight_words": [
+        "sabías"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

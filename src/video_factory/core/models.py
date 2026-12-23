@@ -136,7 +136,13 @@ Model3D = Literal["ball", "room", "pool", "pyramid", "earth",
                   "fla_chick", "fla_food", "fla_pale", "fla_leg", "fla_outro", "neu_hook", "neu_collapse",
                   "neu_city", "neu_box", "neu_spin", "neu_outro",
                   # Cenotes de Yucatán (cenotes-3d.js)
-                  "cen_hook", "cen_ring", "cen_dive", "cen_form", "cen_cave", "cen_halo", "cen_maya", "cen_outro"]
+                  "cen_hook", "cen_ring", "cen_dive", "cen_form", "cen_cave", "cen_halo", "cen_maya", "cen_outro",
+                  # Mapas de Latinoamérica (mapas-3d.js, contornos de Natural Earth)
+                  "map_bra_hook", "map_bra_count", "map_bra_two", "map_bra_size", "map_bra_outro",
+                  "map_ecu_hook", "map_ecu_avenue", "map_ecu_chimbo", "map_ecu_active", "map_ecu_outro",
+                  "map_chl_hook", "map_chl_fly", "map_chl_europe", "map_chl_width", "map_chl_outro",
+                  "map_per_hook", "map_per_river", "map_per_flow", "map_per_share", "map_per_outro",
+                  "map_pan_hook", "map_pan_horn", "map_pan_canal", "map_pan_east", "map_pan_outro"]
 # Caricatura: personajes originales del proyecto que actúan sobre un escenario (templates/runtime/cartoon.js).
 Setting = Literal["house", "street", "train", "great_hall", "sky", "corridor", "forest", "chessboard", "castle_night",
                   "mirror_room"]

@@ -736,13 +736,17 @@
     for (const s of scenes) {
       const { start, end } = s.ts;
       const isLast = s.ts.index === scenes.length - 1;
-      const visible = t >= start && (isLast ? t <= end + 1 : t < end + EXIT);
+      // v3: si la siguiente escena entra con "fade" (continúa la toma), esta sigue entera debajo hasta que la otra
+      // termina de aparecer; así no se ve el fondo entre las dos.
+      const next = scenes[s.ts.index + 1];
+      const hold = VF.look === 'v3' && next && next.ts.scene.transition === 'fade';
+      const visible = t >= start && (isLast ? t <= end + 1 : t < (hold ? next.ts.start + ENTER : end + EXIT));
       s.node.style.display = visible ? 'flex' : 'none';
       if (!visible) continue;
       const lt = t - start;
       const dur = end - start;
       const pIn = s.ts.index === 0 ? 1 : prog(lt, 0, ENTER);
-      const pOut = isLast ? 0 : prog(t, end - 0.05, EXIT);
+      const pOut = isLast || hold ? 0 : prog(t, end - 0.05, EXIT);
       applyTransition(s.node, s.ts.scene.transition, pIn, pOut);
       // Zoom lento continuo (efecto Ken Burns) para que ninguna escena quede estática.
       s.inner.style.transform = `scale(${(1 + 0.05 * clamp(lt / Math.max(dur, 0.1))).toFixed(4)})`;

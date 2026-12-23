@@ -1,0 +1,124 @@
+{
+  "topic": "Los vecinos de Brasil",
+  "language": "es",
+  "category": "curiosidades",
+  "title": "El país que toca a casi todos 🇧🇷",
+  "hook": "Mira este país, Brasil. Ahora voy a marcar los que toca.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "Brasil tiene frontera con diez países y territorios: todos los de Sudamérica menos Chile y Ecuador, contando la Guayana Francesa. Su frontera terrestre mide 16.885 km y ocupa casi la mitad de Sudamérica. Mapa animado con contornos de Natural Earth.",
+  "hashtags": [
+    "brasil",
+    "sudamerica",
+    "mapas",
+    "geografia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Borders of Brazil",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_Brazil",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Brazil",
+      "url": "https://en.wikipedia.org/wiki/Brazil",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Brasil limita con diez países y territorios de Sudamérica, contando la Guayana Francesa.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Borders_of_Brazil"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Chile y Ecuador son los únicos países sudamericanos sin frontera con Brasil.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Borders_of_Brazil"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "La frontera terrestre de Brasil mide 16.885 km y el país ocupa el 47,7 % de Sudamérica.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Borders_of_Brazil",
+        "https://en.wikipedia.org/wiki/Brazil"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_bra_hook",
+      "narration": "Mira este país, Brasil. Ahora voy a marcar los que toca.",
+      "on_screen_text": "Brasil y sus vecinos",
+      "highlight_words": [
+        "Brasil"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_bra_count",
+      "narration": "Uruguay, Argentina, Paraguay, Bolivia, Perú, Colombia, Venezuela, Guyana, Surinam y la Guayana Francesa. Son diez.",
+      "on_screen_text": "Diez vecinos",
+      "highlight_words": [
+        "Diez"
+      ],
+      "sfx": "pop",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_bra_two",
+      "narration": "En Sudamérica solo hay dos países que no tocan a Brasil: Chile y Ecuador.",
+      "on_screen_text": "Los únicos que no",
+      "highlight_words": [
+        "no"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_bra_size",
+      "narration": "Su frontera terrestre mide casi diecisiete mil kilómetros. Y Brasil ocupa casi la mitad de Sudamérica.",
+      "on_screen_text": "Casi la mitad",
+      "highlight_words": [
+        "mitad"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_bra_outro",
+      "narration": "¿Tu país toca a Brasil? Cuéntame en los comentarios.",
+      "on_screen_text": "¿Y tu país?",
+      "highlight_words": [
+        "país"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}
