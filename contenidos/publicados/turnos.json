@@ -1373,5 +1373,21 @@
       "hora_recomendada_utc": "2026-12-25T16:00:00+00:00",
       "programado_utc": "2026-12-25T16:00:00Z"
     }
+  },
+  "2026-12-25-tarde": {
+    "es": {
+      "guion": "bostezos-3d",
+      "firma": "bos_hook>bos_spread>bos_dogs>bos_brain>bos_brain>bos_spread>bos_outro",
+      "video_id": "bztFHx1QiMY",
+      "hora_recomendada_utc": "2026-12-25T22:00:00+00:00",
+      "programado_utc": "2026-12-25T22:00:00Z"
+    },
+    "en": {
+      "guion": "yawns-3d",
+      "firma": "bos_hook>bos_spread>bos_dogs>bos_brain>bos_brain>bos_spread>bos_outro",
+      "video_id": "HM5uvxim1F8",
+      "hora_recomendada_utc": "2026-12-25T22:00:00+00:00",
+      "programado_utc": "2026-12-25T22:00:00Z"
+    }
   }
 }
