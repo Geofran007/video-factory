@@ -1357,5 +1357,21 @@
       "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
       "hora_recomendada_utc": "2026-12-25T00:00:00+00:00"
     }
+  },
+  "2026-12-25-manana": {
+    "es": {
+      "guion": "estrella-de-neutrones-3d",
+      "firma": "neu_hook>neu_collapse>neu_city>neu_box>neu_spin>neu_outro",
+      "video_id": "UZezp2bguII",
+      "hora_recomendada_utc": "2026-12-25T16:00:00+00:00",
+      "programado_utc": "2026-12-25T16:00:00Z"
+    },
+    "en": {
+      "guion": "neutron-star-3d",
+      "firma": "neu_hook>neu_collapse>neu_city>neu_box>neu_spin>neu_outro",
+      "video_id": "T4h9Svimp-M",
+      "hora_recomendada_utc": "2026-12-25T16:00:00+00:00",
+      "programado_utc": "2026-12-25T16:00:00Z"
+    }
   }
 }
