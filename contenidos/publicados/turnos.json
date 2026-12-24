@@ -1389,5 +1389,14 @@
       "hora_recomendada_utc": "2026-12-25T22:00:00+00:00",
       "programado_utc": "2026-12-25T22:00:00Z"
     }
+  },
+  "2026-12-25-imagen": {
+    "es": {
+      "guion": "020-primer-arbol",
+      "facebook_post_id": "1434853879715110_122120966721557238",
+      "instagram_id": "",
+      "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
+      "hora_recomendada_utc": "2026-12-26T00:00:00+00:00"
+    }
   }
 }
