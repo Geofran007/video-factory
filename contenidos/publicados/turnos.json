@@ -1432,5 +1432,14 @@
       "hora_recomendada_utc": "2026-12-26T23:00:00+00:00",
       "programado_utc": "2026-12-26T23:00:00Z"
     }
+  },
+  "2026-12-26-imagen": {
+    "es": {
+      "guion": "021-renacuajo-hipo",
+      "facebook_post_id": "1434853879715110_122121275973557238",
+      "instagram_id": "",
+      "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
+      "hora_recomendada_utc": "2026-12-27T00:00:00+00:00"
+    }
   }
 }
