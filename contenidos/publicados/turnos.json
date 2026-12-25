@@ -1407,5 +1407,30 @@
       "hora_recomendada_utc": "2026-12-26T16:00:00+00:00",
       "programado_utc": "2026-12-26T16:00:00Z"
     }
+  },
+  "2026-12-26-tarde": {
+    "en": {
+      "guion": "how-the-internet-travels-3d",
+      "firma": "net_hook>net_packets>net_routes>net_rebuild>net_cable>net_count>net_fiber>net_thin>net_shark>net_outro",
+      "video_id": "AhEGGHoPMP0",
+      "hora_recomendada_utc": "2026-12-26T22:00:00+00:00",
+      "programado_utc": "2026-12-26T22:00:00Z"
+    }
+  },
+  "2026-12-26-largo": {
+    "es": {
+      "guion": "los-superpoderes-de-tu-cuerpo",
+      "firma": "cor_hook>ojo_hook>hue_hook>cor_size>cor_hook>cor_two>cor_spark>cor_liters>ojo_parts>ojo_cells>ojo_flip>ojo_blind>ojo_blind>ojo_saccade>hue_ridges>hue_twins>hue_touch>hue_koala>die_enamel>die_norepair>die_count>cor_body>cor_body>cor_valves>cor_lungs>cor_squeeze>ojo_pupil>ojo_colors>hue_patterns>hue_police>die_roots>die_cavity>ojo_rays>hue_unique>die_shark>die_jaw>cor_hook>cor_outro",
+      "video_id": "-X-dFhDDJT8",
+      "hora_recomendada_utc": "2026-12-26T23:00:00+00:00",
+      "programado_utc": "2026-12-26T23:00:00Z"
+    },
+    "en": {
+      "guion": "your-bodys-superpowers",
+      "firma": "cor_hook>ojo_hook>hue_hook>cor_size>cor_hook>cor_two>cor_spark>cor_liters>ojo_parts>ojo_cells>ojo_flip>ojo_blind>ojo_blind>ojo_saccade>hue_ridges>hue_twins>hue_touch>hue_koala>die_enamel>die_norepair>die_count>cor_body>cor_body>cor_valves>cor_lungs>cor_squeeze>ojo_pupil>ojo_colors>hue_patterns>hue_police>die_roots>die_cavity>ojo_rays>hue_unique>die_shark>die_jaw>cor_hook>cor_outro",
+      "video_id": "teKhzlJ5034",
+      "hora_recomendada_utc": "2026-12-26T23:00:00+00:00",
+      "programado_utc": "2026-12-26T23:00:00Z"
+    }
   }
 }
