@@ -1398,5 +1398,14 @@
       "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
       "hora_recomendada_utc": "2026-12-26T00:00:00+00:00"
     }
+  },
+  "2026-12-26-manana": {
+    "en": {
+      "guion": "seasons-3d",
+      "firma": "est_hook>est_distance>est_tilt>est_june>est_rays>est_december>est_orbit>est_equator>est_outro",
+      "video_id": "Wc4cxSQR_hM",
+      "hora_recomendada_utc": "2026-12-26T16:00:00+00:00",
+      "programado_utc": "2026-12-26T16:00:00Z"
+    }
   }
 }
