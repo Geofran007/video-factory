@@ -59,7 +59,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_chl_fly",
-      "narration": "Mide unos cuatro mil doscientos setenta kilómetros de norte a sur.",
+      "narration": "De norte a sur mide unos cuatro mil doscientos setenta kilómetros.",
       "on_screen_text": "4.270 km de largo",
       "highlight_words": [
         "largo"
