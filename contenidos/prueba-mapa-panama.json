@@ -112,7 +112,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "map_pan_outro",
-      "narration": "¿Has visto pasar un barco por el canal? Cuéntame.",
+      "narration": "¿Has visto pasar un barco por el canal? Cuéntame en los comentarios.",
       "on_screen_text": "¿Lo has visto?",
       "highlight_words": [
         "visto"
