@@ -98,7 +98,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "map_chl_outro",
-      "narration": "¿Sabías que Chile era tan largo? Cuéntame.",
+      "narration": "¿Sabías que Chile era tan largo? Cuéntame en los comentarios.",
       "on_screen_text": "¿Lo sabías?",
       "highlight_words": [
         "sabías"

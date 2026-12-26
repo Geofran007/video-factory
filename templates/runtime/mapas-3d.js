@@ -91,7 +91,8 @@
     const N = Math.max(40, pts.length * seg), RAD = 8;
     const geo = new T.TubeGeometry(curve, N, r, RAD, false);
     const m = mesh(scene, geo, basic(color)); if (glow) onGlow(m); geo.setDrawRange(0, 0); m.visible = false;
-    return { m, curve, set(u) { const k = clamp(u); m.visible = k > 0.002; geo.setDrawRange(0, Math.floor(k * N) * RAD * 6); }, at: (u) => curve.getPointAt(clamp(u)).toArray() };
+    const total = geo.index.count, ring = (geo.parameters.radialSegments || RAD) * 6; // en alta calidad (det=2) el motor multiplica los segmentos
+    return { m, curve, set(u) { const k = clamp(u); m.visible = k > 0.002; geo.setDrawRange(0, Math.floor(total * k / ring) * ring); }, at: (u) => curve.getPointAt(clamp(u)).toArray() };
   }
 
   // Cámara: { c: [lon, lat], h: altura, back: cuánto se aleja hacia el sur (inclinación) }.
@@ -193,14 +194,14 @@
       M.C.ECU.look(0.1);
       const R = 2.6 * smooth(prog(lt, d * 0.5, d * 0.45));
       V.forEach(({ v, o }, i) => o.set(i === 0 ? 1 : clamp((R - vdist(v)) / 0.25)));
-      cam(st.camera, { c: [COTO[1], COTO[2] + 0.1], h: 1.3, back: 1.9 }, ECU_V, prog(lt, d * 0.35, d * 0.65));
+      cam(st.camera, { c: [COTO[1], COTO[2] + 0.55], h: 1.3, back: 1.9 }, ECU_V, prog(lt, d * 0.35, d * 0.65));
       st.draw(lt, d);
     };
   }
   function ecuAvenue(canvas) {
     const { st, M, V } = ecuWorld(canvas);
     ['Cotopaxi', 'Chimborazo', 'Cayambe', 'Tungurahua', 'Sangay', 'Antisana'].forEach((n, i) => {
-      const o = V.find((x) => x.v[0] === n).o; st.label({ text: n, p: o.top, t0: (d) => d * (0.08 + 0.1 * i), color: COL.white, size: 32, dy: 40 });
+      const o = V.find((x) => x.v[0] === n).o; st.label({ text: n, p: o.top, t0: (d) => d * (0.08 + 0.1 * i), t1: (d) => d * (0.18 + 0.1 * i), color: COL.white, size: 44, dy: 40 });
     });
     st.label({ text: say('Avenida de los Volcanes', 'Avenue of the Volcanoes'), screen: [540, 1000], t0: (d) => d * 0.7, color: COL.gold, size: 50 });
     const west = route(st.scene, [[-78.35, 0.9], [-78.6, -0.15], [-78.75, -0.7], [-78.85, -1.45], [-78.7, -2.1]], { color: 0xffd86a, r: 0.025, h: 0.06 });
@@ -232,7 +233,7 @@
       ctx.globalAlpha = 1;
       if (k1 > 0.9) st.pill('Chimborazo', chx - 40, chy + 70, { color: COL.gold, size: 38, alpha: a });
       if (k2 > 0.9) st.pill('Everest', ex - 40, ey - 50, { color: COL.white, size: 38, alpha: a });
-      st.pill(say('centro de la Tierra', "Earth's center"), cx, cy + 70, { color: COL.white, size: 32, alpha: a });
+      st.pill(say('centro de la Tierra', "Earth's center"), cx - 130, cy + 70, { color: COL.white, size: 32, alpha: a });
     };
     return (lt, d) => {
       M.C.ECU.look(0.1); V.forEach(({ o }) => o.set(1));
@@ -248,9 +249,9 @@
     const plume = [];
     for (let i = 0; i < 18; i++) { const s = K.glowSprite(0xe8e8e8, 0.12 + (i % 4) * 0.03, 0.55); st.scene.add(s); plume.push({ s, ph: i / 18 }); }
     return (lt, d) => {
-      M.C.ECU.look(0.1); V.forEach(({ o }) => o.set(1));
+      M.C.ECU.look(0.1); V.forEach(({ v, o }) => o.set(v[2] >= COTO[2] ? 1 : 0)); // los del sur taparían la vista
       plume.forEach(({ s, ph }) => { const f = (lt * 0.25 + ph) % 1; s.position.set(coto.top[0] + f * 0.5 + Math.sin(ph * 9) * 0.04, coto.top[1] + f * 0.7, coto.top[2] - f * 0.15); s.material.opacity = 0.55 * (1 - f) * smooth(prog(lt, 0.2, 0.6)); });
-      cam(st.camera, { c: [COTO[1], COTO[2] + 0.15], h: 1.2, back: 1.9 }, { c: [COTO[1] + 0.05, COTO[2] + 0.1], h: 1.0, back: 1.6 }, lt / d);
+      cam(st.camera, { c: [COTO[1], COTO[2] + 0.6], h: 1.2, back: 1.9 }, { c: [COTO[1] + 0.05, COTO[2] + 0.55], h: 1.05, back: 1.75 }, lt / d);
       st.draw(lt, d);
     };
   }
@@ -326,18 +327,18 @@
     const longest = (n) => DATA.rivers[n].reduce((a, b) => (b.length > a.length ? b : a));
     const uca = longest('Ucayali').slice(); if (uca[0][1] > uca[uca.length - 1][1]) uca.reverse();
     const ama = longest('Amazonas').slice(); if (ama[0][0] > ama[ama.length - 1][0]) ama.reverse();
-    return [MISMI, ...uca, ...ama.slice(1)];
+    return [MISMI, ...uca, ...ama.slice(1), [-51.6, -1.1], [-50.4, -0.2], [-49.4, 0.8]]; // hasta la desembocadura
   }
   const PER_CLOSE = { c: [MISMI[0], MISMI[1] + 0.15], h: 1.6, back: 2.4 };
   const BASIN = { c: [-62, -7], h: 64, back: 20 };
-  function perWorld(canvas) {
+  function perWorld(canvas, r = 0.3) {
     const { st, M } = mapStage(canvas);
     const peak = volcano(st.scene, ...MISMI, { h: 0.6, r: 0.22, snow: 0.5 }); peak.set(1);
-    const R = route(st.scene, amazon(), { color: 0x6ff4ff, r: 0.34, seg: 3, glow: false });
+    const R = route(st.scene, amazon(), { color: 0x1fd8ff, r, seg: 3, glow: false });
     return { st, M, peak, R };
   }
   function perHook(canvas) {
-    const { st, M, peak, R } = perWorld(canvas);
+    const { st, M, peak, R } = perWorld(canvas, 0.09);
     st.label({ text: say('nevado Mismi · Perú', 'Mismi peak · Peru'), p: peak.top, t0: -0.4, color: COL.white, size: 44, dy: 70 });
     return (lt, d) => {
       M.C.PER.look(0, 0xffd86a, 0.35);
@@ -349,10 +350,10 @@
   function perRiver(canvas) {
     const { st, M, R } = perWorld(canvas);
         st.label({ text: 'Ucayali', p: P(-74.3, -8, 0.5), t0: (d) => d * 0.25, t1: (d) => d * 0.6, color: COL.white, size: 38 });
-    st.label({ text: say('río Amazonas', 'Amazon River'), p: P(-58, -3, 0.5), t0: (d) => d * 0.6, color: COL.blue, size: 46 });
-    st.label({ text: say('océano Atlántico', 'Atlantic Ocean'), p: P(-46, 1.5, 0.5), t0: (d) => d * 0.85, color: COL.white, size: 38 });
+    st.label({ text: say('río Amazonas', 'Amazon River'), p: P(-58, -3, 0.5), t0: (d) => d * 0.6, t1: (d) => d * 0.82, color: COL.blue, size: 46 });
+    st.label({ text: say('océano Atlántico', 'Atlantic Ocean'), p: P(-46, 1.5, 0.5), t0: (d) => d * 0.85, color: COL.white, size: 38, dy: -90 });
     return (lt, d) => {
-      M.C.PER.look(0, 0xffd86a, 0.35); M.C.BRA.look(0, CYAN, 0.2);
+      M.C.PER.look(0, 0xffd86a, 0.35);
       const u = 0.06 + 0.94 * smooth(prog(lt, 0.1, d * 0.85)); R.set(u);
       cam(st.camera, { c: [-73, -13], h: 9, back: 5 }, BASIN, prog(lt, 0, d * 0.7));
       st.draw(lt, d);
@@ -377,7 +378,7 @@
       for (let i = 0; i < 5; i++) {
         const x = W / 2 + (i - 2) * 150, y = 560, s = 52 * lerp(0.6, 1, smooth(prog(lt, 0.2 + i * 0.12, 0.4)));
         const on = i === 2 && lt > d * 0.45;
-        ctx.globalAlpha = a; ctx.fillStyle = on ? '#2ee6ff' : 'rgba(255,255,255,.85)';
+        ctx.globalAlpha = a; ctx.fillStyle = on ? '#ffc93a' : 'rgba(255,255,255,.85)';
         ctx.beginPath(); ctx.moveTo(x, y - s * 1.4); ctx.bezierCurveTo(x + s, y - s * 0.2, x + s, y + s, x, y + s); ctx.bezierCurveTo(x - s, y + s, x - s, y - s * 0.2, x, y - s * 1.4); ctx.fill();
       }
       ctx.globalAlpha = 1;
@@ -402,13 +403,13 @@
   const PAN_CLOSE = { c: [-79.72, 9.25], h: 2.6, back: 2.0 };
   function panWorld(canvas) {
     const { st, M } = mapStage(canvas);
-    const canal = route(st.scene, CANAL, { color: 0xffd000, r: 0.03, seg: 6, glow: false });
+    const canal = route(st.scene, CANAL, { color: 0x0a6cff, r: 0.035, seg: 6, glow: false });
     const horn = route(st.scene, HORN, { color: 0xff3b2e, r: 0.7, seg: 6, glow: false });
     return { st, M, canal, horn };
   }
   function panHook(canvas) {
     const { st, M, canal, horn } = panWorld(canvas);
-    st.label({ text: say('Canal de Panamá', 'Panama Canal'), p: P(-79.75, 9.12, 0.15), t0: -0.4, t1: (d) => d * 0.5, color: COL.gold, size: 48, dy: 60 });
+    st.label({ text: say('Canal de Panamá', 'Panama Canal'), p: P(-79.75, 9.12, 0.15), t0: -0.4, t1: (d) => d * 0.5, color: COL.gold, size: 48, dy: 150 });
     return (lt, d) => {
       M.C.PAN.look(0, 0xffd86a, 0.3); canal.set(1);
       horn.set(0.08 * smooth(prog(lt, d * 0.6, d * 0.4)));
@@ -446,7 +447,7 @@
     const meridian = route(st.scene, [[-79.92, 9.6], [-79.92, 8.55]], { color: 0xffffff, r: 0.015, seg: 2 });
     st.label({ text: say('entras: Atlántico', 'in: Atlantic'), p: P(-79.92, 9.38, 0.05), t0: 0.2, color: COL.white, size: 38, dy: 70 });
     st.label({ text: say('sales: Pacífico', 'out: Pacific'), p: P(-79.53, 8.88, 0.05), t0: (d) => d * 0.35, color: COL.gold, size: 40, dy: -70 });
-    st.label({ text: say('¡más al este!', 'further east!'), screen: [540, 1000], t0: (d) => d * 0.55, color: COL.orange, size: 54 });
+    st.label({ text: say('¡más al este!', 'further east!'), screen: [540, 700], t0: (d) => d * 0.55, color: COL.orange, size: 54 });
     return (lt, d) => {
       M.C.PAN.look(0, 0xffd86a, 0.3); canal.set(1); meridian.set(reveal(lt, d * 0.4, 0.6));
       cam(st.camera, { c: [-79.72, 9.35], h: 2.4, back: 1.5 }, { c: [-79.72, 9.32], h: 2.2, back: 1.4 }, lt / d);

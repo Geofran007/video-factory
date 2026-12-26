@@ -112,7 +112,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "map_ecu_outro",
-      "narration": "¿Cuál de estos volcanes has visto? Cuéntame.",
+      "narration": "¿Cuál de estos volcanes has visto? Cuéntame en los comentarios.",
       "on_screen_text": "¿Cuál has visto?",
       "highlight_words": [
         "visto"

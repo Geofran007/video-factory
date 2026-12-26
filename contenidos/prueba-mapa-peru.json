@@ -67,7 +67,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_per_river",
-      "narration": "Baja por los Andes, cruza la selva y atraviesa Brasil hasta el Atlántico. Es el río Amazonas.",
+      "narration": "El agua baja por los Andes, cruza la selva y atraviesa Brasil hasta el Atlántico. Es el río Amazonas.",
       "on_screen_text": "Hasta el Atlántico",
       "highlight_words": [
         "Atlántico"
