@@ -126,13 +126,13 @@
   function braCount(canvas) {
     const { st, M } = mapStage(canvas);
     BRA_N.forEach((iso, i) => {
-      const at = (d) => d * (0.05 + 0.08 * i);
-      st.label({ text: `${i + 1}. ${nameOf(iso)}`, p: P(...M.C[iso].center, 1), t0: at, color: COL.white, size: 34, dy: 30 });
+      const at = (d) => d * (0.02 + 0.075 * i);
+      st.label({ text: `${i + 1}. ${nameOf(iso)}`, p: P(...M.C[iso].center, 1), t0: at, t1: (d) => at(d) + d * 0.075, color: COL.white, size: 46, dy: 30 }); // de a una: juntas se enciman
     });
     st.label({ text: say('10 vecinos', '10 neighbors'), screen: [540, 1000], t0: (d) => d * 0.86, color: COL.gold, size: 60 });
     return (lt, d) => {
       M.C.BRA.look(1, GOLD, 0.7);
-      BRA_N.forEach((iso, i) => { const a = reveal(lt, d * (0.05 + 0.08 * i) - 0.1, 0.35); M.C[iso].look(0.5 + 0.5 * a, CYAN, 0.8); });
+      BRA_N.forEach((iso, i) => { const a = reveal(lt, d * (0.02 + 0.075 * i) - 0.1, 0.35); M.C[iso].look(0.5 + 0.5 * a, CYAN, 0.8); });
       cam(st.camera, { c: [-57, -14], h: 80, back: 28 }, SA, lt / d);
       st.draw(lt, d);
     };

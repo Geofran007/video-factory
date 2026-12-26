@@ -73,7 +73,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_bra_count",
-      "narration": "Uruguay, Argentina, Paraguay, Bolivia y Perú. Colombia, Venezuela, Guyana y Surinam. Y también la Guayana Francesa. Son diez.",
+      "narration": "Uruguay, Argentina, Paraguay, Bolivia y Perú. Colombia, Venezuela, Guyana y Surinam. Y también la Guayana Francesa. En total son diez vecinos.",
       "on_screen_text": "Diez vecinos",
       "highlight_words": [
         "Diez"
@@ -86,7 +86,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "map_bra_two",
-      "narration": "En Sudamérica solo hay dos países que no tocan a Brasil: Chile y Ecuador.",
+      "narration": "De toda Sudamérica, solo Chile y Ecuador no tienen frontera con Brasil.",
       "on_screen_text": "Los únicos que no",
       "highlight_words": [
         "no"
