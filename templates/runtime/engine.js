@@ -736,11 +736,12 @@
     for (const s of scenes) {
       const { start, end } = s.ts;
       const isLast = s.ts.index === scenes.length - 1;
-      // v3: si la siguiente escena entra con "fade" (continúa la toma), esta sigue entera debajo hasta que la otra
-      // termina de aparecer; así no se ve el fondo entre las dos.
+      // v3: cada escena sigue entera debajo hasta que la siguiente la tapa (con "fade", hasta que termina de
+      // aparecer; con corte, hasta su primer cuadro); así no se ve el fondo entre las dos.
       const next = scenes[s.ts.index + 1];
-      const hold = VF.look === 'v3' && next && next.ts.scene.transition === 'fade';
-      const visible = t >= start && (isLast ? t <= end + 1 : t < (hold ? next.ts.start + ENTER : end + EXIT));
+      const hold = VF.look === 'v3' && !!next;
+      const until = !hold ? end + EXIT : next.ts.start + (next.ts.scene.transition === 'cut' ? 0 : ENTER);
+      const visible = t >= start && (isLast ? t <= end + 1 : t < until);
       s.node.style.display = visible ? 'flex' : 'none';
       if (!visible) continue;
       const lt = t - start;

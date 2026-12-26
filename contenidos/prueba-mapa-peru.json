@@ -3,7 +3,7 @@
   "language": "es",
   "category": "curiosidades",
   "title": "Del nevado al océano 🇵🇪💧",
-  "hook": "Mira este nevado en Perú. Ahora voy a seguir el agua que baja de él.",
+  "hook": "Mira este nevado en Perú. Ahora voy a seguir su agua hasta el mar.",
   "presenter": "perro",
   "look": "v3",
   "description": "Del nevado Mismi, en Perú, baja el agua que forma el Apurímac, luego el Ucayali y finalmente el Amazonas, que cruza Brasil hasta el Atlántico. Es el río más caudaloso del mundo (unos 223.700 m³/s) y aporta el 20 % del agua que los ríos llevan a los océanos. Mapa animado con contornos y ríos de Natural Earth.",
@@ -54,7 +54,7 @@
       "role": "hook",
       "type": "scene3d",
       "model3d": "map_per_hook",
-      "narration": "Mira este nevado en Perú. Ahora voy a seguir el agua que baja de él.",
+      "narration": "Mira este nevado en Perú. Ahora voy a seguir su agua hasta el mar.",
       "on_screen_text": "Sigamos el agua",
       "highlight_words": [
         "agua"

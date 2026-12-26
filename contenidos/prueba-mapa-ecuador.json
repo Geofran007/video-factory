@@ -86,7 +86,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "map_ecu_chimbo",
-      "narration": "El Chimborazo es el más alto. Como la Tierra es más ancha en el ecuador, su cumbre se considera el punto más lejano del centro del planeta. Más que el Everest.",
+      "narration": "El Chimborazo es el más alto. Nuestro planeta es más ancho en el ecuador, y por eso su cumbre se considera el punto más lejano del centro. Más que el Everest.",
       "on_screen_text": "Más lejos que el Everest",
       "highlight_words": [
         "Everest"

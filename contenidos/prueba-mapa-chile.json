@@ -72,7 +72,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "map_chl_europe",
-      "narration": "Sobre Europa iría desde el norte de Noruega hasta la costa de Libia, en África.",
+      "narration": "Si estuviera en Europa, iría desde el norte de Noruega hasta la costa de Libia, en África.",
       "on_screen_text": "De Noruega a África",
       "highlight_words": [
         "África"
