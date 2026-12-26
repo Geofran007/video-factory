@@ -1415,6 +1415,13 @@
       "video_id": "AhEGGHoPMP0",
       "hora_recomendada_utc": "2026-12-26T22:00:00+00:00",
       "programado_utc": "2026-12-26T22:00:00Z"
+    },
+    "es": {
+      "guion": "mapa-brasil-3d",
+      "firma": "map_bra_hook>map_bra_count>map_bra_two>map_bra_size>map_bra_outro",
+      "video_id": "d6AwUy_TvwE",
+      "hora_recomendada_utc": "2026-12-26T22:00:00+00:00",
+      "programado_utc": "2026-12-26T22:00:00Z"
     }
   },
   "2026-12-26-largo": {
