@@ -1475,5 +1475,30 @@
       "hora_recomendada_utc": "2026-12-29T16:00:00+00:00",
       "programado_utc": "2026-12-29T16:00:00Z"
     }
+  },
+  "2026-12-29-tarde": {
+    "es": {
+      "guion": "mapa-chile-3d",
+      "firma": "map_chl_hook>map_chl_fly>map_chl_europe>map_chl_width>map_chl_outro",
+      "video_id": "5Kqwtgcv9M4",
+      "hora_recomendada_utc": "2026-12-29T22:00:00+00:00",
+      "programado_utc": "2026-12-29T22:00:00Z"
+    }
+  },
+  "2026-12-29-largo": {
+    "es": {
+      "guion": "animales-con-superpoderes-reales",
+      "firma": "pul_hook>col_hook>gato_hook>pul_hearts>pul_blue>pul_brain>pul_camo>col_beats>col_hover>col_heart>col_ecuador>gato_upside>gato_front>gato_kitten>ceb_hook>ceb_miss>ceb_experiment>pez_gills>pez_counter>pez_shark>abe_shapes>pul_swim>pul_squeeze>pul_taste>col_lift>col_torpor>gato_ear>gato_photo>ceb_unique>pez_lamellae>pul_ink>col_eight>gato_tuck>gato_land>ceb_skin>pez_oxygen>abe_less>col_hook>pul_outro",
+      "video_id": "5mVZ_9b56xk",
+      "hora_recomendada_utc": "2026-12-29T23:00:00+00:00",
+      "programado_utc": "2026-12-29T23:00:00Z"
+    },
+    "en": {
+      "guion": "animals-with-real-superpowers",
+      "firma": "pul_hook>col_hook>gato_hook>pul_hearts>pul_blue>pul_brain>pul_camo>col_beats>col_hover>col_heart>col_ecuador>gato_upside>gato_front>gato_kitten>ceb_hook>ceb_miss>ceb_experiment>pez_gills>pez_counter>pez_shark>abe_shapes>pul_swim>pul_squeeze>pul_taste>col_lift>col_torpor>gato_ear>gato_photo>ceb_unique>pez_lamellae>pul_ink>col_eight>gato_tuck>gato_land>ceb_skin>pez_oxygen>abe_less>col_hook>pul_outro",
+      "video_id": "60iyCTbQQs8",
+      "hora_recomendada_utc": "2026-12-29T23:00:00+00:00",
+      "programado_utc": "2026-12-29T23:00:00Z"
+    }
   }
 }
