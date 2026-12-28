@@ -1448,5 +1448,32 @@
       "instagram_error": "Publicar imagen en Instagram falló (403): Application request limit reached",
       "hora_recomendada_utc": "2026-12-27T00:00:00+00:00"
     }
+  },
+  "2026-12-28-manana": {
+    "es": {
+      "guion": "mapa-panama-3d",
+      "firma": "map_pan_hook>map_pan_horn>map_pan_canal>map_pan_east>map_pan_outro",
+      "video_id": "Ndcc1Da-vJU",
+      "hora_recomendada_utc": "2026-12-28T16:00:00+00:00",
+      "programado_utc": "2026-12-28T16:00:00Z"
+    }
+  },
+  "2026-12-28-tarde": {
+    "es": {
+      "guion": "mapa-peru-3d",
+      "firma": "map_per_hook>map_per_river>map_per_flow>map_per_share>map_per_outro",
+      "video_id": "QZUkmBCTw0U",
+      "hora_recomendada_utc": "2026-12-28T22:00:00+00:00",
+      "programado_utc": "2026-12-28T22:00:00Z"
+    }
+  },
+  "2026-12-29-manana": {
+    "es": {
+      "guion": "mapa-ecuador-3d",
+      "firma": "map_ecu_hook>map_ecu_avenue>map_ecu_chimbo>map_ecu_active>map_ecu_outro",
+      "video_id": "rFXQ6q81iHc",
+      "hora_recomendada_utc": "2026-12-29T16:00:00+00:00",
+      "programado_utc": "2026-12-29T16:00:00Z"
+    }
   }
 }
