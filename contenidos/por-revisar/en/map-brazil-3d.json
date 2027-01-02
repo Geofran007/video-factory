@@ -112,8 +112,8 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "map_bra_outro",
-      "narration": "Is your country next to Brazil? Tell me in the comments.",
-      "on_screen_text": "Does yours?",
+      "narration": "Are you from one of these countries? Tell me in the comments.",
+      "on_screen_text": "Is yours here?",
       "highlight_words": [
         "yours"
       ],
