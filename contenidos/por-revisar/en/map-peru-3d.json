@@ -1,0 +1,119 @@
+{
+  "topic": "The Amazon begins in Peru",
+  "language": "en",
+  "category": "curiosidades",
+  "title": "From snowy peak to ocean 🇵🇪💧",
+  "hook": "Look at this snowy peak in Peru. Now I'm going to follow its water all the way to the sea.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "Water from Mismi peak, in Peru, feeds the Apurímac, then the Ucayali and finally the Amazon, which crosses Brazil to the Atlantic. It is the largest river in the world by flow (about 223,700 m³/s) and carries 20% of the water rivers bring to the oceans. Animated map with Natural Earth outlines.",
+  "hashtags": [
+    "peru",
+    "amazon",
+    "rivers",
+    "maps",
+    "geography",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Amazon River",
+      "url": "https://en.wikipedia.org/wiki/Amazon_River",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Mismi peak, in Peru, is listed as a source of the Amazon (via the Apurímac River).",
+      "scene_id": "s1",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Amazon_River"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The Amazon is the largest river in the world by flow, averaging about 223,700 m³/s.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Amazon_River"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The Amazon accounts for 20% of the water rivers discharge into the oceans.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Amazon_River"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_per_hook",
+      "narration": "Look at this snowy peak in Peru. Now I'm going to follow its water all the way to the sea.",
+      "on_screen_text": "Let's follow the water",
+      "highlight_words": [
+        "water"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_per_river",
+      "narration": "The water runs down the Andes, crosses the jungle and goes through Brazil to the Atlantic. It's the Amazon River.",
+      "on_screen_text": "All the way to the Atlantic",
+      "highlight_words": [
+        "Atlantic"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_per_flow",
+      "narration": "No river in the world carries more water: over two hundred and twenty thousand cubic meters every second.",
+      "on_screen_text": "The biggest flow",
+      "highlight_words": [
+        "biggest"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_per_share",
+      "narration": "One out of every five liters that rivers pour into the sea comes from the Amazon.",
+      "on_screen_text": "1 in every 5 liters",
+      "highlight_words": [
+        "5"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_per_outro",
+      "narration": "Have you seen the Amazon? Tell me where you're watching from.",
+      "on_screen_text": "Have you seen it?",
+      "highlight_words": [
+        "seen"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

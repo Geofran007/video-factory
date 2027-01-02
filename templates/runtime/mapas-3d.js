@@ -459,6 +459,8 @@
     return (lt, d) => { M.C.PAN.look(0, 0xffd86a, 0.3); canal.set(1); cam(st.camera, { c: [-79.72, 9.32], h: 2.2, back: 1.4 }, { c: [-79.7, 9.3], h: 4.5, back: 2.4 }, lt / d); st.draw(lt, d); };
   }
 
+  K.mapas = { DATA, DEPTH, LON0, LAT0, P, geos, center, nameOf, marker, volcano, route, cam, mapStage, reveal, say, HORN }; // para mapas2-3d.js
+
   const reg = (name, fn) => window.VF.three.register(name, fn, { full: true });
   reg('map_bra_hook', braHook); reg('map_bra_count', braCount); reg('map_bra_two', braTwo); reg('map_bra_size', braSize); reg('map_bra_outro', braOutro);
   reg('map_ecu_hook', ecuHook); reg('map_ecu_avenue', ecuAvenue); reg('map_ecu_chimbo', ecuChimbo); reg('map_ecu_active', ecuActive); reg('map_ecu_outro', ecuOutro);

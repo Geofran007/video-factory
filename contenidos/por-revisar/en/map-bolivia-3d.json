@@ -1,0 +1,132 @@
+{
+  "topic": "Salar de Uyuni",
+  "language": "en",
+  "category": "curiosidades",
+  "title": "Bolivia's giant white spot 🇧🇴",
+  "hook": "Look at this white spot in Bolivia. Now I'm going to show you how big it is.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "Salar de Uyuni, in Bolivia, is the largest salt flat in the world: about 10,582 km². Its height changes by less than one meter, which helps calibrate satellites, and after rain it becomes a giant mirror. Animated map with Natural Earth outlines. The outline of the salt flat is approximate.",
+  "hashtags": [
+    "bolivia",
+    "uyuni",
+    "saltflat",
+    "maps",
+    "geography",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Salar de Uyuni",
+      "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Puerto Rico",
+      "url": "https://en.wikipedia.org/wiki/Puerto_Rico",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Salar de Uyuni is the largest salt flat in the world, about 10,582 km².",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Puerto Rico covers about 9,100 km².",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Puerto_Rico"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Its elevation varies by less than one meter and it is used to calibrate satellite altimeters.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "After rain, a layer of water turns it into the largest mirror in the world.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_bol_hook",
+      "narration": "Look at this white spot in Bolivia. Now I'm going to show you how big it is.",
+      "on_screen_text": "What is this spot?",
+      "highlight_words": [
+        "spot"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_bol_size",
+      "narration": "It's Salar de Uyuni, the largest salt flat in the world. It's bigger than the island of Puerto Rico.",
+      "on_screen_text": "The largest",
+      "highlight_words": [
+        "largest"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_bol_flat",
+      "narration": "It's so flat that its height changes by less than one meter. That's why it helps calibrate satellites.",
+      "on_screen_text": "Really flat",
+      "highlight_words": [
+        "flat"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_bol_mirror",
+      "narration": "And when it rains, a thin layer of water turns it into the largest mirror in the world.",
+      "on_screen_text": "A giant mirror",
+      "highlight_words": [
+        "mirror"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_bol_outro",
+      "narration": "Would you like to walk on it? Tell me in the comments.",
+      "on_screen_text": "Would you walk here?",
+      "highlight_words": [
+        "walk"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

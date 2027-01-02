@@ -1,0 +1,125 @@
+{
+  "topic": "The shortcut of the Panama Canal",
+  "language": "en",
+  "category": "curiosidades",
+  "title": "The shortcut between two oceans 🇵🇦🚢",
+  "hook": "Look at this canal in Panama. Now I'm going to mark the route it saves ships from taking.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "Before 1914, going from the Atlantic to the Pacific by sea usually meant rounding Cape Horn. The Panama Canal is 82 km long, lifts ships to a lake 26 m above sea level and, strangely, its Pacific end lies east of its Atlantic end. Animated map with Natural Earth outlines.",
+  "hashtags": [
+    "panama",
+    "panamacanal",
+    "ships",
+    "maps",
+    "geography",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Panama Canal",
+      "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Cape Horn",
+      "url": "https://en.wikipedia.org/wiki/Cape_Horn",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "The opening of the Panama Canal in 1914 greatly reduced the need to sail around Cape Horn.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cape_Horn",
+        "https://en.wikipedia.org/wiki/Panama_Canal"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The canal is 82 km long and Gatun Lake is 26 m above sea level.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Panama_Canal"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The Pacific end of the canal lies east of its Atlantic end at Colón.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Panama_Canal"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_pan_hook",
+      "narration": "Look at this canal in Panama. Now I'm going to mark the route it saves ships from taking.",
+      "on_screen_text": "The ships' shortcut",
+      "highlight_words": [
+        "shortcut"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_pan_horn",
+      "narration": "Before nineteen fourteen, to go from the Atlantic to the Pacific, ships went around the south of South America, near Cape Horn.",
+      "on_screen_text": "The long way",
+      "highlight_words": [
+        "long"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_pan_canal",
+      "narration": "The canal is only eighty-two kilometers long. Ships climb up to a lake twenty-six meters above the sea and then come back down.",
+      "on_screen_text": "Only 82 km",
+      "highlight_words": [
+        "82"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_pan_east",
+      "narration": "And here's something strange: you enter from the Atlantic and come out in the Pacific, farther east than where you started.",
+      "on_screen_text": "You come out farther east",
+      "highlight_words": [
+        "east"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_pan_outro",
+      "narration": "Have you seen a ship go through the canal? Tell me in the comments.",
+      "on_screen_text": "Have you seen it?",
+      "highlight_words": [
+        "seen"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

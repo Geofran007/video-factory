@@ -1,0 +1,116 @@
+{
+  "topic": "The peninsula moving away from Mexico",
+  "language": "en",
+  "category": "curiosidades",
+  "title": "Mexico is splitting apart 🇲🇽",
+  "hook": "Look at this peninsula in Mexico. Now I'm going to show you which way it's moving.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "The Baja California peninsula was once joined to the rest of Mexico. About 5 million years ago the land opened and the Gulf of California was born, and the peninsula still moves northwest a few centimeters a year. Animated map with Natural Earth outlines. The movement is exaggerated.",
+  "hashtags": [
+    "mexico",
+    "bajacalifornia",
+    "plates",
+    "maps",
+    "geography",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Baja California peninsula",
+      "url": "https://en.wikipedia.org/wiki/Baja_California_peninsula",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Gulf of California",
+      "url": "https://en.wikipedia.org/wiki/Gulf_of_California",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "The peninsula moves northwest with the Pacific Plate.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Baja_California_peninsula"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The Gulf of California formed about 5.3 million years ago as the peninsula split away.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Gulf_of_California"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_mex_hook",
+      "narration": "Look at this peninsula in Mexico. Now I'm going to show you which way it's moving.",
+      "on_screen_text": "It's moving",
+      "highlight_words": [
+        "moving"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_mex_join",
+      "narration": "It's Baja California. Millions of years ago, it was joined to the rest of the country.",
+      "on_screen_text": "It used to be joined",
+      "highlight_words": [
+        "joined"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_mex_open",
+      "narration": "But the land opened up and the sea came in. That's how the Gulf of California was born, about five million years ago.",
+      "on_screen_text": "And the sea came in",
+      "highlight_words": [
+        "sea"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_mex_move",
+      "narration": "And it hasn't stopped. Every year it moves a few centimeters to the northwest.",
+      "on_screen_text": "Still moving",
+      "highlight_words": [
+        "Still"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_mex_outro",
+      "narration": "Have you been to Baja California? Tell me in the comments.",
+      "on_screen_text": "Have you been there?",
+      "highlight_words": [
+        "been"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

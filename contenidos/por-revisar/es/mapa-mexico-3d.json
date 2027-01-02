@@ -1,0 +1,116 @@
+{
+  "topic": "La península que se separa de México",
+  "language": "es",
+  "category": "curiosidades",
+  "title": "México se está separando 🇲🇽",
+  "hook": "Mira esta península en México. Ahora voy a mostrarte hacia dónde se mueve.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "La península de Baja California estaba unida al resto de México. Hace unos 5 millones de años la tierra se abrió y nació el golfo de California, y la península sigue moviéndose hacia el noroeste unos centímetros al año. Mapa animado con contornos de Natural Earth. El movimiento está exagerado.",
+  "hashtags": [
+    "mexico",
+    "bajacalifornia",
+    "placas",
+    "mapas",
+    "geografia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Baja California peninsula",
+      "url": "https://en.wikipedia.org/wiki/Baja_California_peninsula",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Gulf of California",
+      "url": "https://en.wikipedia.org/wiki/Gulf_of_California",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "La península se mueve con la placa del Pacífico hacia el noroeste.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Baja_California_peninsula"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "El golfo de California se formó hace unos 5,3 millones de años al separarse la península.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Gulf_of_California"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_mex_hook",
+      "narration": "Mira esta península en México. Ahora voy a mostrarte hacia dónde se mueve.",
+      "on_screen_text": "Se está moviendo",
+      "highlight_words": [
+        "moviendo"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_mex_join",
+      "narration": "Es Baja California. Hace millones de años estaba pegada al resto del país.",
+      "on_screen_text": "Antes estaba pegada",
+      "highlight_words": [
+        "pegada"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_mex_open",
+      "narration": "Pero la tierra se abrió y entró el mar. Así nació el golfo de California, hace unos cinco millones de años.",
+      "on_screen_text": "Y entró el mar",
+      "highlight_words": [
+        "mar"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_mex_move",
+      "narration": "Y todavía no se detiene. Cada año avanza unos centímetros hacia el noroeste.",
+      "on_screen_text": "Sigue avanzando",
+      "highlight_words": [
+        "Sigue"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_mex_outro",
+      "narration": "¿Conoces Baja California? Cuéntame en los comentarios.",
+      "on_screen_text": "¿La conoces?",
+      "highlight_words": [
+        "conoces"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

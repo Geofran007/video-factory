@@ -142,7 +142,13 @@ Model3D = Literal["ball", "room", "pool", "pyramid", "earth",
                   "map_ecu_hook", "map_ecu_avenue", "map_ecu_chimbo", "map_ecu_active", "map_ecu_outro",
                   "map_chl_hook", "map_chl_fly", "map_chl_europe", "map_chl_width", "map_chl_outro",
                   "map_per_hook", "map_per_river", "map_per_flow", "map_per_share", "map_per_outro",
-                  "map_pan_hook", "map_pan_horn", "map_pan_canal", "map_pan_east", "map_pan_outro"]
+                  "map_pan_hook", "map_pan_horn", "map_pan_canal", "map_pan_east", "map_pan_outro",
+                  # Segunda tanda de mapas (mapas2-3d.js)
+                  "map_col_hook", "map_col_seas", "map_col_only", "map_col_ship", "map_col_outro",
+                  "map_bol_hook", "map_bol_size", "map_bol_flat", "map_bol_mirror", "map_bol_outro",
+                  "map_arg_hook", "map_arg_high", "map_arg_low", "map_arg_both", "map_arg_outro",
+                  "map_ven_hook", "map_ven_fall", "map_ven_towers", "map_ven_mist", "map_ven_outro",
+                  "map_mex_hook", "map_mex_join", "map_mex_open", "map_mex_move", "map_mex_outro"]
 # Caricatura: personajes originales del proyecto que actúan sobre un escenario (templates/runtime/cartoon.js).
 Setting = Literal["house", "street", "train", "great_hall", "sky", "corridor", "forest", "chessboard", "castle_night",
                   "mirror_room"]

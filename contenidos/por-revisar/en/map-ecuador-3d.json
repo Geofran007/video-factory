@@ -1,0 +1,124 @@
+{
+  "topic": "Ecuador's Avenue of the Volcanoes",
+  "language": "en",
+  "category": "curiosidades",
+  "title": "Ecuador's street of volcanoes 🇪🇨🌋",
+  "hook": "Look at this volcano, Cotopaxi. Now I'm going to mark the ones around it.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "In Ecuador, many volcanoes form two rows along the Andes: the Avenue of the Volcanoes. The summit of Chimborazo (6,263 m) is considered the point on the surface farthest from Earth's center, and Cotopaxi (5,897 m) is one of the highest active volcanoes in the world. Animated map with Natural Earth outlines.",
+  "hashtags": [
+    "ecuador",
+    "volcanoes",
+    "chimborazo",
+    "maps",
+    "geography",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Chimborazo",
+      "url": "https://en.wikipedia.org/wiki/Chimborazo",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Cotopaxi",
+      "url": "https://en.wikipedia.org/wiki/Cotopaxi",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Chimborazo is part of the so-called Avenue of the Volcanoes.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Chimborazo"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The summit of Chimborazo (6,263 m) is considered the point on the surface farthest from Earth's center.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Chimborazo"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Cotopaxi (5,897 m) is among the highest active volcanoes in the world.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Cotopaxi"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_ecu_hook",
+      "narration": "Look at this volcano, Cotopaxi. Now I'm going to mark the ones around it.",
+      "on_screen_text": "Cotopaxi and its neighbors",
+      "highlight_words": [
+        "Cotopaxi"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_ecu_avenue",
+      "narration": "They form two rows along the Andes. That's why this valley is called the Avenue of the Volcanoes.",
+      "on_screen_text": "Avenue of the Volcanoes",
+      "highlight_words": [
+        "Volcanoes"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_ecu_chimbo",
+      "narration": "Chimborazo is the highest one. Our planet is wider at the equator, so its summit is considered the farthest point from the center. Farther than Everest.",
+      "on_screen_text": "Farther than Everest",
+      "highlight_words": [
+        "Everest"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_ecu_active",
+      "narration": "And Cotopaxi, almost six thousand meters high, is one of the highest active volcanoes in the world.",
+      "on_screen_text": "Active and very high",
+      "highlight_words": [
+        "Active"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_ecu_outro",
+      "narration": "Which of these volcanoes have you seen? Tell me in the comments.",
+      "on_screen_text": "Which one?",
+      "highlight_words": [
+        "Which"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

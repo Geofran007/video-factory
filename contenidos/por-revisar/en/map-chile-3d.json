@@ -1,0 +1,110 @@
+{
+  "topic": "How long Chile is",
+  "language": "en",
+  "category": "curiosidades",
+  "title": "Chile on top of Europe 🇨🇱",
+  "hook": "Look at this country, Chile. Now I'm going to put it on top of Europe.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "Chile is about 4,270 km from north to south and only 177 km wide on average. Moved over Europe without turning it, it would stretch from northern Norway to the coast of Libya. Moving it keeps north-south distances. Animated map with Natural Earth outlines.",
+  "hashtags": [
+    "chile",
+    "europe",
+    "maps",
+    "geography",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Geography of Chile",
+      "url": "https://en.wikipedia.org/wiki/Geography_of_Chile",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Chile stretches 4,270 km from north to south and averages 177 km in width.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Geography_of_Chile"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Chile spans about 17° S to 56° S; moved without turning, that latitude range goes from northern Norway (71° N) to the coast of Libya (32.5° N).",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Geography_of_Chile"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_chl_hook",
+      "narration": "Look at this country, Chile. Now I'm going to put it on top of Europe.",
+      "on_screen_text": "Chile on top of Europe",
+      "highlight_words": [
+        "Europe"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_chl_fly",
+      "narration": "From north to south, it's about four thousand two hundred and seventy kilometers long.",
+      "on_screen_text": "4,270 km long",
+      "highlight_words": [
+        "long"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_chl_europe",
+      "narration": "If it were in Europe, it would go from the north of Norway to the coast of Libya, in Africa.",
+      "on_screen_text": "From Norway to Africa",
+      "highlight_words": [
+        "Africa"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_chl_width",
+      "narration": "But on average, it's only one hundred and seventy-seven kilometers wide.",
+      "on_screen_text": "And very narrow",
+      "highlight_words": [
+        "narrow"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_chl_outro",
+      "narration": "Did you know Chile was this long? Tell me in the comments.",
+      "on_screen_text": "Did you know?",
+      "highlight_words": [
+        "know"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

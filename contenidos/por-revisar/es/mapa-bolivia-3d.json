@@ -1,0 +1,132 @@
+{
+  "topic": "El Salar de Uyuni",
+  "language": "es",
+  "category": "curiosidades",
+  "title": "La mancha blanca de Bolivia 🇧🇴",
+  "hook": "Mira esta mancha blanca en Bolivia. Ahora voy a mostrarte qué tan grande es.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "El Salar de Uyuni, en Bolivia, es el desierto de sal más grande del mundo: unos 10.582 km². Su altura cambia menos de un metro, por eso ayuda a calibrar satélites, y cuando llueve se vuelve un espejo gigante. Mapa animado con contornos de Natural Earth. El contorno del salar es aproximado.",
+  "hashtags": [
+    "bolivia",
+    "uyuni",
+    "salar",
+    "mapas",
+    "geografia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Salar de Uyuni",
+      "url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Puerto Rico",
+      "url": "https://en.wikipedia.org/wiki/Puerto_Rico",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "El Salar de Uyuni es el mayor desierto de sal del mundo, con unos 10.582 km².",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Puerto Rico mide unos 9.100 km².",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Puerto_Rico"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Su altura varía menos de un metro y sirve para calibrar altímetros de satélites.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Tras la lluvia, una capa de agua lo convierte en el espejo más grande del mundo.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_bol_hook",
+      "narration": "Mira esta mancha blanca en Bolivia. Ahora voy a mostrarte qué tan grande es.",
+      "on_screen_text": "¿Qué es esta mancha?",
+      "highlight_words": [
+        "mancha"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_bol_size",
+      "narration": "Es el Salar de Uyuni, el desierto de sal más grande del mundo. Es más grande que la isla de Puerto Rico.",
+      "on_screen_text": "El más grande",
+      "highlight_words": [
+        "grande"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_bol_flat",
+      "narration": "Es tan plano que su altura cambia menos de un metro. Por eso ayuda a calibrar satélites.",
+      "on_screen_text": "Plano de verdad",
+      "highlight_words": [
+        "Plano"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_bol_mirror",
+      "narration": "Y cuando llueve, una capa fina de agua lo convierte en el espejo más grande del mundo.",
+      "on_screen_text": "Un espejo gigante",
+      "highlight_words": [
+        "espejo"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_bol_outro",
+      "narration": "¿Te gustaría caminar sobre él? Cuéntame en los comentarios.",
+      "on_screen_text": "¿Caminarías ahí?",
+      "highlight_words": [
+        "Caminarías"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "topic": "El punto más alto y el más bajo de América",
+  "language": "es",
+  "category": "curiosidades",
+  "title": "El más alto y el más bajo 🇦🇷",
+  "hook": "Mira esta montaña en Argentina, el Aconcagua. Ahora voy a marcar el punto más bajo de América.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "El Aconcagua (unos 6.960 m) es la montaña más alta fuera de Asia, y la Laguna del Carbón (105 m bajo el nivel del mar) es el punto más bajo de América. Los dos están en Argentina. Mapa animado con contornos de Natural Earth. Las alturas están exageradas.",
+  "hashtags": [
+    "argentina",
+    "aconcagua",
+    "patagonia",
+    "mapas",
+    "geografia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Aconcagua",
+      "url": "https://en.wikipedia.org/wiki/Aconcagua",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Laguna del Carbón",
+      "url": "https://en.wikipedia.org/wiki/Laguna_del_Carb%C3%B3n",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "El Aconcagua mide unos 6.960 m y es la montaña más alta fuera de Asia.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Aconcagua"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "La Laguna del Carbón, a 105 m bajo el nivel del mar, es el punto más bajo de América.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Laguna_del_Carb%C3%B3n"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_arg_hook",
+      "narration": "Mira esta montaña en Argentina, el Aconcagua. Ahora voy a marcar el punto más bajo de América.",
+      "on_screen_text": "El más alto y el más bajo",
+      "highlight_words": [
+        "bajo"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_arg_high",
+      "narration": "El Aconcagua mide casi siete mil metros. Es la montaña más alta del mundo fuera de Asia.",
+      "on_screen_text": "Casi 7.000 metros",
+      "highlight_words": [
+        "Casi"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_arg_low",
+      "narration": "Y al sur está la Laguna del Carbón. Queda a ciento cinco metros por debajo del nivel del mar.",
+      "on_screen_text": "Bajo el nivel del mar",
+      "highlight_words": [
+        "Bajo"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_arg_both",
+      "narration": "El punto más alto y el más bajo de toda América, en un solo país.",
+      "on_screen_text": "En un solo país",
+      "highlight_words": [
+        "solo"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_arg_outro",
+      "narration": "¿Sabías que Argentina tenía los dos? Cuéntame en los comentarios.",
+      "on_screen_text": "¿Lo sabías?",
+      "highlight_words": [
+        "sabías"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

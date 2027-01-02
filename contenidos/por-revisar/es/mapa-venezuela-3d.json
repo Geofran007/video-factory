@@ -1,0 +1,116 @@
+{
+  "topic": "El Salto Ángel",
+  "language": "es",
+  "category": "curiosidades",
+  "title": "La cascada más alta del mundo 🇻🇪",
+  "hook": "Mira esta montaña plana en Venezuela. Ahora voy a mostrarte el agua que cae desde arriba.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "El Salto Ángel, en Venezuela, es la cascada ininterrumpida más alta del mundo: 979 metros, casi como tres torres Eiffel apiladas (330 m cada una). Mapa animado con contornos de Natural Earth. Las montañas son una recreación, no están a escala.",
+  "hashtags": [
+    "venezuela",
+    "saltoangel",
+    "cascada",
+    "mapas",
+    "geografia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Angel Falls",
+      "url": "https://en.wikipedia.org/wiki/Angel_Falls",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Eiffel Tower",
+      "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "El Salto Ángel es la cascada ininterrumpida más alta del mundo, con 979 m.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Angel_Falls"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "La torre Eiffel mide 330 m; tres suman 990 m.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Eiffel_Tower"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_ven_hook",
+      "narration": "Mira esta montaña plana en Venezuela. Ahora voy a mostrarte el agua que cae desde arriba.",
+      "on_screen_text": "Agua desde arriba",
+      "highlight_words": [
+        "arriba"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_ven_fall",
+      "narration": "Es el Salto Ángel, la cascada más alta del mundo. Mide novecientos setenta y nueve metros.",
+      "on_screen_text": "La más alta",
+      "highlight_words": [
+        "alta"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_ven_towers",
+      "narration": "Es casi como poner tres torres Eiffel, una encima de otra.",
+      "on_screen_text": "3 torres Eiffel",
+      "highlight_words": [
+        "3"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_ven_mist",
+      "narration": "En época seca, parte del agua se convierte en niebla antes de llegar al suelo.",
+      "on_screen_text": "Se vuelve niebla",
+      "highlight_words": [
+        "niebla"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_ven_outro",
+      "narration": "¿Te pararías en el borde? Cuéntame en los comentarios.",
+      "on_screen_text": "¿Te atreves?",
+      "highlight_words": [
+        "atreves"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

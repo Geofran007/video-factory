@@ -1,0 +1,116 @@
+{
+  "topic": "Angel Falls",
+  "language": "en",
+  "category": "curiosidades",
+  "title": "The world's tallest waterfall 🇻🇪",
+  "hook": "Look at this flat mountain in Venezuela. Now I'm going to show you the water that falls from the top.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "Angel Falls, in Venezuela, is the tallest uninterrupted waterfall in the world: 979 meters, almost three Eiffel Towers stacked up (330 m each). Animated map with Natural Earth outlines. The mountains are a recreation, not to scale.",
+  "hashtags": [
+    "venezuela",
+    "angelfalls",
+    "waterfall",
+    "maps",
+    "geography",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Angel Falls",
+      "url": "https://en.wikipedia.org/wiki/Angel_Falls",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Eiffel Tower",
+      "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Angel Falls is the tallest uninterrupted waterfall in the world, at 979 m.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Angel_Falls"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "The Eiffel Tower is 330 m tall; three add up to 990 m.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Eiffel_Tower"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_ven_hook",
+      "narration": "Look at this flat mountain in Venezuela. Now I'm going to show you the water that falls from the top.",
+      "on_screen_text": "Water from the top",
+      "highlight_words": [
+        "top"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_ven_fall",
+      "narration": "It's Angel Falls, the tallest waterfall in the world. It's nine hundred and seventy-nine meters high.",
+      "on_screen_text": "The tallest",
+      "highlight_words": [
+        "tallest"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_ven_towers",
+      "narration": "That's almost like stacking three Eiffel Towers, one on top of the other.",
+      "on_screen_text": "3 Eiffel Towers",
+      "highlight_words": [
+        "3"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_ven_mist",
+      "narration": "In the dry season, some of the water turns into mist before it reaches the ground.",
+      "on_screen_text": "It turns into mist",
+      "highlight_words": [
+        "mist"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_ven_outro",
+      "narration": "Would you stand on the edge? Tell me in the comments.",
+      "on_screen_text": "Would you dare?",
+      "highlight_words": [
+        "dare"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

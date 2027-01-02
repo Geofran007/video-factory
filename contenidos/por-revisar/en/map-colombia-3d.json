@@ -1,0 +1,103 @@
+{
+  "topic": "Colombia's two seas",
+  "language": "en",
+  "category": "curiosidades",
+  "title": "The only one with two seas 🇨🇴",
+  "hook": "Look at this country, Colombia. Now I'm going to mark the two seas it touches.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "Colombia is the only country in South America with coasts on both the Pacific Ocean and the Caribbean Sea. To sail from one coast to the other you cross the Panama Canal or go around the continent. Animated map with Natural Earth outlines.",
+  "hashtags": [
+    "colombia",
+    "caribbean",
+    "pacific",
+    "maps",
+    "geography",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "The World Factbook: Colombia",
+      "url": "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/colombia",
+      "publisher": "CIA"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Colombia is the only South American country with coasts on both the Pacific and the Caribbean.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/colombia"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_col_hook",
+      "narration": "Look at this country, Colombia. Now I'm going to mark the two seas it touches.",
+      "on_screen_text": "Colombia and its two seas",
+      "highlight_words": [
+        "two"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_col_seas",
+      "narration": "At the top is the Caribbean Sea, which is part of the Atlantic. And on the left, the Pacific Ocean.",
+      "on_screen_text": "Caribbean and Pacific",
+      "highlight_words": [
+        "Pacific"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_col_only",
+      "narration": "It's the only country in South America with coasts on both.",
+      "on_screen_text": "The only one",
+      "highlight_words": [
+        "only"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_col_ship",
+      "narration": "To sail from one coast to the other, you have to cross the Panama Canal. Or go around all of South America.",
+      "on_screen_text": "Coast to coast",
+      "highlight_words": [
+        "Coast"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_col_outro",
+      "narration": "Which of the two seas have you seen? Tell me in the comments.",
+      "on_screen_text": "Which one?",
+      "highlight_words": [
+        "Which"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}

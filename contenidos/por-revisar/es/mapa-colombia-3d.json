@@ -1,0 +1,103 @@
+{
+  "topic": "Los dos mares de Colombia",
+  "language": "es",
+  "category": "curiosidades",
+  "title": "El único con dos mares 🇨🇴",
+  "hook": "Mira este país, Colombia. Ahora voy a marcar los dos mares que toca.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "Colombia es el único país de Sudamérica con costas en el océano Pacífico y en el mar Caribe. Para ir en barco de una costa a la otra hay que cruzar el Canal de Panamá o rodear el continente. Mapa animado con contornos de Natural Earth.",
+  "hashtags": [
+    "colombia",
+    "caribe",
+    "pacifico",
+    "mapas",
+    "geografia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "The World Factbook: Colombia",
+      "url": "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/colombia",
+      "publisher": "CIA"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Colombia es el único país de Sudamérica con costas en el Pacífico y en el Caribe.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/colombia"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_col_hook",
+      "narration": "Mira este país, Colombia. Ahora voy a marcar los dos mares que toca.",
+      "on_screen_text": "Colombia y sus dos mares",
+      "highlight_words": [
+        "dos"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_col_seas",
+      "narration": "Arriba está el mar Caribe, que es parte del Atlántico. Y a la izquierda, el océano Pacífico.",
+      "on_screen_text": "Caribe y Pacífico",
+      "highlight_words": [
+        "Pacífico"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_col_only",
+      "narration": "Es el único país de Sudamérica que tiene costas en los dos.",
+      "on_screen_text": "El único",
+      "highlight_words": [
+        "único"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_col_ship",
+      "narration": "Para ir en barco de una costa a la otra, hay que cruzar el Canal de Panamá. O dar la vuelta a toda Sudamérica.",
+      "on_screen_text": "De costa a costa",
+      "highlight_words": [
+        "costa"
+      ],
+      "sfx": "pop",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_col_outro",
+      "narration": "¿Cuál de los dos mares conoces? Cuéntame en los comentarios.",
+      "on_screen_text": "¿Cuál conoces?",
+      "highlight_words": [
+        "conoces"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}
