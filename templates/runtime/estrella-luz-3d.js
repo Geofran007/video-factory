@@ -113,7 +113,13 @@
     };
   }
 
+  // Cierre sin final emotivo: los dos miran la estrella y la cámara se aleja.
+  function outro(canvas) {
+    const w = hill(canvas); const { st, kid, s } = w, gr = granny(w); K.piezas.fade(st);
+    return (lt, d) => { s.set(1, lt); gr.head.rotation.set(0.25, 0, -0.1); kid.head.rotation.set(0.25, 0, 0.12); look(st.camera, [[0.15, 1.0, 5.8], [0.15, 0.72, 0]], WIDE, lt / d); st.draw(lt, d); };
+  }
+
   const reg = (n, fn) => window.VF.three.register(`luz_${n}`, fn, { full: true });
   reg('hook', hook); reg('travel', (c) => trip(c, false)); reg('off', (c) => trip(c, true));
-  reg('shine', shine); reg('grand', grand); reg('hug', hug);
+  reg('shine', shine); reg('grand', grand); reg('hug', hug); reg('outro', outro);
 })();

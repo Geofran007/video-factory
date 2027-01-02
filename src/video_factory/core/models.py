@@ -150,7 +150,7 @@ Model3D = Literal["ball", "room", "pool", "pyramid", "earth",
                   "map_ven_hook", "map_ven_fall", "map_ven_towers", "map_ven_mist", "map_ven_outro",
                   "map_mex_hook", "map_mex_join", "map_mex_open", "map_mex_move", "map_mex_outro",
                   # La luz de las estrellas, con final emotivo (estrella-luz-3d.js)
-                  "luz_hook", "luz_travel", "luz_off", "luz_shine", "luz_grand", "luz_hug"]
+                  "luz_hook", "luz_travel", "luz_off", "luz_shine", "luz_grand", "luz_hug", "luz_outro"]
 # Caricatura: personajes originales del proyecto que actúan sobre un escenario (templates/runtime/cartoon.js).
 Setting = Literal["house", "street", "train", "great_hall", "sky", "corridor", "forest", "chessboard", "castle_night",
                   "mirror_room"]

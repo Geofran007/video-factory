@@ -1,0 +1,102 @@
+{
+  "topic": "La luz de la estrella Polar",
+  "language": "es",
+  "category": "ciencia",
+  "title": "Si esta estrella se apagara, no lo notarías ⭐",
+  "hook": "Mira esta estrella. Ahora voy a mostrarte cuánto tarda su luz en llegar.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "La luz de la estrella Polar tarda unos 430 años en llegar a la Tierra. Si se apagara hoy, la seguirías viendo brillar cientos de años. Animación 3D original.",
+  "hashtags": [
+    "estrellas",
+    "estrellapolar",
+    "espacio",
+    "ciencia",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Polaris",
+      "url": "https://en.wikipedia.org/wiki/Polaris",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "La estrella Polar está a unos 430 años luz, así que su luz tarda unos 430 años en llegar.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Polaris"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "luz_hook",
+      "narration": "Mira esta estrella. Ahora voy a mostrarte cuánto tarda su luz en llegar.",
+      "on_screen_text": "Luz de hace 400 años",
+      "highlight_words": [
+        "400"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "luz_travel",
+      "narration": "Es la estrella Polar. Está muy lejos, y su luz tarda cientos de años en llegar.",
+      "on_screen_text": "Un viaje larguísimo",
+      "highlight_words": [
+        "larguísimo"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "luz_off",
+      "narration": "Entonces, si hoy se apagara, no lo notarías.",
+      "on_screen_text": "¿Y si se apagara hoy?",
+      "highlight_words": [
+        "apagara"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "luz_shine",
+      "narration": "La seguirías viendo brillar todas las noches, durante cientos de años.",
+      "on_screen_text": "Seguiría brillando",
+      "highlight_words": [
+        "brillando"
+      ],
+      "sfx": "pop",
+      "transition": "fade"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "luz_outro",
+      "narration": "¿Ya encontraste la estrella Polar? Cuéntame en los comentarios.",
+      "on_screen_text": "¿Ya la encontraste?",
+      "highlight_words": [
+        "encontraste"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}
