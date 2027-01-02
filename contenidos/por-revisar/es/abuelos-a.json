@@ -1,0 +1,115 @@
+{
+  "topic": "La luz de las estrellas y los abuelos",
+  "language": "es",
+  "category": "ciencia",
+  "title": "Esta estrella te va a recordar a alguien ✨",
+  "hook": "Mira esta estrella. La luz que ves salió de ella hace unos cuatrocientos años.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "La luz de la estrella Polar tarda unos 430 años en llegar a la Tierra. Si se apagara hoy, la seguirías viendo brillar cientos de años. Como pasa con la gente que nos quiere. Animación 3D original.",
+  "hashtags": [
+    "estrellas",
+    "abuelos",
+    "familia",
+    "espacio",
+    "sabiasque",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Polaris",
+      "url": "https://en.wikipedia.org/wiki/Polaris",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "La estrella Polar está a unos 430 años luz, así que su luz tarda unos 430 años en llegar.",
+      "scene_id": "s1",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Polaris"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "luz_hook",
+      "narration": "Mira esta estrella. La luz que ves salió de ella hace unos cuatrocientos años.",
+      "on_screen_text": "Luz de hace 400 años",
+      "highlight_words": [
+        "400"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "luz_travel",
+      "narration": "Es la estrella Polar. Está muy lejos, y su luz tarda cientos de años en llegar.",
+      "on_screen_text": "Un viaje larguísimo",
+      "highlight_words": [
+        "larguísimo"
+      ],
+      "sfx": "whoosh",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "luz_off",
+      "narration": "Entonces, si hoy se apagara, no lo notarías.",
+      "on_screen_text": "¿Y si se apagara hoy?",
+      "highlight_words": [
+        "apagara"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "luz_shine",
+      "narration": "La seguirías viendo brillar todas las noches, durante cientos de años.",
+      "on_screen_text": "Seguiría brillando",
+      "highlight_words": [
+        "brillando"
+      ],
+      "sfx": "pop",
+      "transition": "fade"
+    },
+    {
+      "id": "s5",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "luz_grand",
+      "narration": "Lo mismo pasa con tus abuelos. Aunque un día ya no estén, su luz te va a seguir llegando.",
+      "on_screen_text": "Como tus abuelos",
+      "highlight_words": [
+        "abuelos"
+      ],
+      "sfx": "none",
+      "transition": "fade"
+    },
+    {
+      "id": "s6",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "luz_hug",
+      "narration": "Dales un abrazo muy fuerte.",
+      "on_screen_text": "Abrázalos hoy",
+      "highlight_words": [
+        "Abrázalos"
+      ],
+      "sfx": "none",
+      "transition": "fade"
+    }
+  ]
+}

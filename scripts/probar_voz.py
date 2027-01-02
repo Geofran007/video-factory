@@ -2,7 +2,7 @@
 
 Sirve para descubrir palabras inventadas u omitidas por la voz antes de poner el guion en la cola.
 
-    python scripts/probar_voz.py contenidos/por-revisar/es/mapa.json --voz voz_zueria --salida output/voz
+    python scripts/probar_voz.py contenidos/por-revisar/es/mapa.json --voz voz_nino --salida output/voz
 """
 
 from __future__ import annotations
@@ -42,7 +42,7 @@ def load_16k(path: Path):
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("guion", type=Path)
-    ap.add_argument("--voz", default="voz_zueria")
+    ap.add_argument("--voz", default="voz_nino")
     ap.add_argument("--salida", type=Path, default=Path("output/voz"))
     ap.add_argument("--modelos", default="small,medium")
     args = ap.parse_args()

@@ -51,7 +51,7 @@ def generate(content: Path, voice: str) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--canal", choices=["es", "en"], required=True)
-    ap.add_argument("--voice", default="voz_zueria")
+    ap.add_argument("--voice", default="voz_nino")
     ap.add_argument("--visibility", choices=["private", "unlisted", "public"], default="private")
     ap.add_argument("--dry-run", action="store_true", help="Genera el video pero no lo sube ni mueve el guion")
     ap.add_argument("--orden", choices=["aleatorio", "alfabetico"], default="aleatorio",

@@ -130,14 +130,14 @@ jobs:
             .venv-chatterbox/bin/python -m pip install chatterbox-tts==0.1.7
           fi
           .venv-chatterbox/bin/python scripts/setup_chatterbox.py
-      - name: Descifrar la voz (voz_zueria)
+      - name: Descifrar la voz (voz_nino)
         if: steps.cola.outputs.pendientes != '0'
         env:
-          VOICE_PASSPHRASE: ${{ secrets.VOICE_PASSPHRASE }}
+          VOICE_PASSPHRASE: ${{ secrets.VOICE_NINO_PASSPHRASE }}
         run: |
-          mkdir -p models/voz-zueria
+          mkdir -p models/voz-nino
           gpg --batch --quiet --pinentry-mode loopback --passphrase-fd 0 \
-            --output models/voz-zueria/referencia.wav --decrypt voces/voz-zueria.wav.gpg <<< "$VOICE_PASSPHRASE"
+            --output models/voz-nino/referencia.wav --decrypt voces/voz-nino.wav.gpg <<< "$VOICE_PASSPHRASE"
 
       - name: Generar y subir
         if: steps.cola.outputs.pendientes != '0'
@@ -241,4 +241,4 @@ jobs:
 
       - name: Borrar la voz descifrada
         if: always()
-        run: rm -f models/voz-zueria/referencia.wav
+        run: rm -f models/voz-nino/referencia.wav

@@ -11,8 +11,8 @@ on:
       voz:
         description: "Voz"
         type: choice
-        options: [voz_zueria, voz_nino, voz_nino_grave]
-        default: voz_zueria
+        options: [voz_nino, voz_zueria]
+        default: voz_nino
 
 permissions:
   contents: read
@@ -75,9 +75,6 @@ jobs:
           mkdir -p "$dst"
           gpg --batch --quiet --pinentry-mode loopback --passphrase-fd 0 \
             --output "$dst/referencia.wav" --decrypt "$src" <<< "$CLAVE"
-          if [ "$VOZ" = "voz_nino_grave" ]; then
-            ffmpeg -v error -i "$dst/referencia.wav" -af "asetrate=19049,aresample=24000" "$dst/referencia-grave.wav"
-          fi
       - name: Narrar y transcribir
         env:
           GUION: ${{ matrix.guion }}
