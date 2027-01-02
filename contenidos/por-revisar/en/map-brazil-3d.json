@@ -99,7 +99,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_bra_size",
-      "narration": "Its land border is almost seventeen thousand kilometers long. And Brazil covers almost half of South America.",
+      "narration": "Its land border is almost seventeen thousand kilometers long. The country covers almost half of South America.",
       "on_screen_text": "Almost half",
       "highlight_words": [
         "half"

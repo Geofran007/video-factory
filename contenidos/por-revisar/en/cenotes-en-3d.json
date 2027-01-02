@@ -106,7 +106,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "cen_form",
-      "narration": "The rock here is limestone. Rain seeps in, slowly dissolves it and opens caves. When the roof collapses, a cenote appears.",
+      "narration": "This kind of rock is called limestone. Rainwater slowly dissolves it and opens caves. When the roof collapses, a cenote appears.",
       "on_screen_text": "How it forms",
       "highlight_words": [
         "forms"

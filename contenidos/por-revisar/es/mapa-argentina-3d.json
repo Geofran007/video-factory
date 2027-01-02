@@ -65,7 +65,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_arg_high",
-      "narration": "El Aconcagua mide casi siete mil metros. Es la montaña más alta del mundo fuera de Asia.",
+      "narration": "Esta montaña mide casi siete mil metros. Es la montaña más alta del mundo fuera de Asia.",
       "on_screen_text": "Casi 7.000 metros",
       "highlight_words": [
         "Casi"
@@ -104,7 +104,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "map_arg_outro",
-      "narration": "¿Sabías que Argentina tenía los dos? Cuéntame en los comentarios.",
+      "narration": "¿Sabías que los dos están en Argentina? Cuéntame en los comentarios.",
       "on_screen_text": "¿Lo sabías?",
       "highlight_words": [
         "sabías"

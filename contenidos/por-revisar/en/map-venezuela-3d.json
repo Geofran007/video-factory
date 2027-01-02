@@ -65,7 +65,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_ven_fall",
-      "narration": "It's Angel Falls, the tallest waterfall in the world. It's nine hundred and seventy-nine meters high.",
+      "narration": "It's Angel Falls, the tallest waterfall in the world. The water falls nine hundred and seventy-nine meters.",
       "on_screen_text": "The tallest",
       "highlight_words": [
         "tallest"
@@ -78,7 +78,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "map_ven_towers",
-      "narration": "That's almost like stacking three Eiffel Towers, one on top of the other.",
+      "narration": "It's almost as tall as three Eiffel Towers, one on top of the other.",
       "on_screen_text": "3 Eiffel Towers",
       "highlight_words": [
         "3"

@@ -78,7 +78,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "map_ven_towers",
-      "narration": "Es casi como poner tres torres Eiffel, una encima de otra.",
+      "narration": "Es casi tan alta como tres torres Eiffel, una encima de otra.",
       "on_screen_text": "3 torres Eiffel",
       "highlight_words": [
         "3"
@@ -91,7 +91,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_ven_mist",
-      "narration": "En época seca, parte del agua se convierte en niebla antes de llegar al suelo.",
+      "narration": "Cuando llueve poco, mucha agua se vuelve niebla antes de tocar el suelo.",
       "on_screen_text": "Se vuelve niebla",
       "highlight_words": [
         "niebla"

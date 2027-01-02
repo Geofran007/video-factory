@@ -81,7 +81,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_bol_size",
-      "narration": "It's Salar de Uyuni, the largest salt flat in the world. It's bigger than the island of Puerto Rico.",
+      "narration": "It's the Uyuni salt flat, the largest one in the world. It's bigger than the island of Puerto Rico.",
       "on_screen_text": "The largest",
       "highlight_words": [
         "largest"

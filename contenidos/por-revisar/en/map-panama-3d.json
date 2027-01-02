@@ -3,7 +3,7 @@
   "language": "en",
   "category": "curiosidades",
   "title": "The shortcut between two oceans 🇵🇦🚢",
-  "hook": "Look at this canal in Panama. Now I'm going to mark the route it saves ships from taking.",
+  "hook": "Look at this canal in Panama. Now I'm going to mark the long way ships used to take.",
   "presenter": "perro",
   "look": "v3",
   "description": "Before 1914, going from the Atlantic to the Pacific by sea usually meant rounding Cape Horn. The Panama Canal is 82 km long, lifts ships to a lake 26 m above sea level and, strangely, its Pacific end lies east of its Atlantic end. Animated map with Natural Earth outlines.",
@@ -61,7 +61,7 @@
       "role": "hook",
       "type": "scene3d",
       "model3d": "map_pan_hook",
-      "narration": "Look at this canal in Panama. Now I'm going to mark the route it saves ships from taking.",
+      "narration": "Look at this canal in Panama. Now I'm going to mark the long way ships used to take.",
       "on_screen_text": "The ships' shortcut",
       "highlight_words": [
         "shortcut"
@@ -74,7 +74,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_pan_horn",
-      "narration": "Before nineteen fourteen, to go from the Atlantic to the Pacific, ships went around the south of South America, near Cape Horn.",
+      "narration": "Before nineteen fourteen, to go from the Atlantic to the Pacific, ships had to go all the way around South America.",
       "on_screen_text": "The long way",
       "highlight_words": [
         "long"
@@ -87,7 +87,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_pan_canal",
-      "narration": "The canal is only eighty-two kilometers long. Ships climb up to a lake twenty-six meters above the sea and then come back down.",
+      "narration": "The canal is only eighty-two kilometers long. Ships go up to a lake, twenty-six meters above the sea, and then come back down.",
       "on_screen_text": "Only 82 km",
       "highlight_words": [
         "82"
@@ -113,10 +113,10 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "map_pan_outro",
-      "narration": "Have you seen a ship go through the canal? Tell me in the comments.",
-      "on_screen_text": "Have you seen it?",
+      "narration": "Would you like to cross it on a ship? Tell me in the comments.",
+      "on_screen_text": "Would you cross it?",
       "highlight_words": [
-        "seen"
+        "cross"
       ],
       "sfx": "none",
       "transition": "cut"
