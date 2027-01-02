@@ -51,7 +51,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "luz_travel",
-      "narration": "Es la estrella Polar. Está tan lejos que su luz tarda siglos en llegar hasta aquí.",
+      "narration": "Es la estrella Polar. Queda lejísimos, y su luz tarda siglos en llegar a la Tierra.",
       "on_screen_text": "Un viaje larguísimo",
       "highlight_words": [
         "larguísimo"
@@ -90,8 +90,8 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "luz_grand",
-      "narration": "Así como tus abuelos. Aunque un día ya no estén, su luz te va a seguir llegando.",
-      "on_screen_text": "Así como tus abuelos",
+      "narration": "Lo mismo pasa con tus abuelos. Aunque un día ya no estén, su luz te va a seguir llegando.",
+      "on_screen_text": "Como tus abuelos",
       "highlight_words": [
         "abuelos"
       ],
@@ -103,7 +103,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "luz_hug",
-      "narration": "Hoy dales un abrazo.",
+      "narration": "Dales hoy un abrazo muy fuerte.",
       "on_screen_text": "Dales un abrazo",
       "highlight_words": [
         "abrazo"
