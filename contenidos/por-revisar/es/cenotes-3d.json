@@ -106,7 +106,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "cen_form",
-      "narration": "Esta roca se llama caliza. La lluvia se filtra, la va disolviendo y abre cuevas. Cuando el techo se cae, aparece un cenote.",
+      "narration": "El suelo de aquí es de piedra caliza. La lluvia se filtra, la va disolviendo y abre cuevas. Cuando el techo se cae, aparece un cenote.",
       "on_screen_text": "Así se forma",
       "highlight_words": [
         "forma"

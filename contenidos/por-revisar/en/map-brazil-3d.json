@@ -112,7 +112,7 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "map_bra_outro",
-      "narration": "Does your country touch Brazil? Tell me in the comments.",
+      "narration": "Is your country next to Brazil? Tell me in the comments.",
       "on_screen_text": "Does yours?",
       "highlight_words": [
         "yours"
