@@ -3,7 +3,7 @@
   "language": "es",
   "category": "ciencia",
   "title": "Si esta estrella se apagara, no lo notarías ⭐",
-  "hook": "Mira esta estrella. Ahora voy a mostrarte cuánto tarda su luz en llegar.",
+  "hook": "Mira esta estrella. Ahora voy a mostrarte el viaje de su luz.",
   "presenter": "perro",
   "look": "v3",
   "description": "La luz de la estrella Polar tarda unos 430 años en llegar a la Tierra. Si se apagara hoy, la seguirías viendo brillar cientos de años. Animación 3D original.",
@@ -38,7 +38,7 @@
       "role": "hook",
       "type": "scene3d",
       "model3d": "luz_hook",
-      "narration": "Mira esta estrella. Ahora voy a mostrarte cuánto tarda su luz en llegar.",
+      "narration": "Mira esta estrella. Ahora voy a mostrarte el viaje de su luz.",
       "on_screen_text": "Luz de hace 400 años",
       "highlight_words": [
         "400"
