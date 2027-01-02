@@ -73,7 +73,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_bra_count",
-      "narration": "Uruguay and Argentina, then Paraguay, Bolivia and Peru. Colombia and Venezuela, then Guyana and Suriname. And also French Guiana. That's ten neighbors.",
+      "narration": "Uruguay is one, then Argentina and Paraguay. Bolivia is next, then Peru and Colombia. Venezuela is next, then Guyana and Suriname. And also French Guiana. That's ten neighbors.",
       "on_screen_text": "Ten neighbors",
       "highlight_words": [
         "Ten"

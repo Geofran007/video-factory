@@ -73,7 +73,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "map_bra_count",
-      "narration": "First Uruguay, Argentina, Paraguay, Bolivia, and Peru. Next come Colombia, Venezuela, Guyana, and Suriname. And also French Guiana. That's ten neighbors.",
+      "narration": "To the south are Uruguay, Argentina and Paraguay. To the west are Bolivia, Peru and Colombia. To the north are Venezuela, Guyana and Suriname. And also French Guiana. That's ten neighbors.",
       "on_screen_text": "Ten neighbors",
       "highlight_words": [
         "Ten"

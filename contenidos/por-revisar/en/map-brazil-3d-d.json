@@ -1,0 +1,124 @@
+{
+  "topic": "Countries that border Brazil",
+  "language": "en",
+  "category": "curiosidades",
+  "title": "The country that touches almost all 🇧🇷",
+  "hook": "Look at this country, Brazil. Now I'm going to mark the ones it touches.",
+  "presenter": "perro",
+  "look": "v3",
+  "description": "Brazil borders ten countries and territories: every one in South America except Chile and Ecuador, counting French Guiana. Its land border is 16,885 km long and it covers almost half of South America. Animated map with Natural Earth outlines.",
+  "hashtags": [
+    "brazil",
+    "southamerica",
+    "maps",
+    "geography",
+    "didyouknow",
+    "shorts"
+  ],
+  "sources": [
+    {
+      "title": "Borders of Brazil",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_Brazil",
+      "publisher": "Wikipedia"
+    },
+    {
+      "title": "Brazil",
+      "url": "https://en.wikipedia.org/wiki/Brazil",
+      "publisher": "Wikipedia"
+    }
+  ],
+  "claims": [
+    {
+      "statement": "Brazil borders ten countries and territories in South America, counting French Guiana.",
+      "scene_id": "s2",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Borders_of_Brazil"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Chile and Ecuador are the only South American countries that don't border Brazil.",
+      "scene_id": "s3",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Borders_of_Brazil"
+      ],
+      "confidence": "alta"
+    },
+    {
+      "statement": "Brazil's land border is 16,885 km long and the country covers 47.7% of South America.",
+      "scene_id": "s4",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Borders_of_Brazil",
+        "https://en.wikipedia.org/wiki/Brazil"
+      ],
+      "confidence": "alta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "role": "hook",
+      "type": "scene3d",
+      "model3d": "map_bra_hook",
+      "narration": "Look at this country, Brazil. Now I'm going to mark the ones it touches.",
+      "on_screen_text": "Brazil and its neighbors",
+      "highlight_words": [
+        "Brazil"
+      ],
+      "sfx": "impact",
+      "transition": "cut"
+    },
+    {
+      "id": "s2",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_bra_count",
+      "narration": "It touches Uruguay, Argentina and Paraguay. It touches Bolivia, Peru and Colombia. It touches Venezuela, Guyana and Suriname. And also French Guiana. That's ten neighbors.",
+      "on_screen_text": "Ten neighbors",
+      "highlight_words": [
+        "Ten"
+      ],
+      "sfx": "pop",
+      "transition": "fade"
+    },
+    {
+      "id": "s3",
+      "role": "surprise",
+      "type": "scene3d",
+      "model3d": "map_bra_two",
+      "narration": "In all of South America, only Chile and Ecuador don't share a border with Brazil.",
+      "on_screen_text": "The only two",
+      "highlight_words": [
+        "two"
+      ],
+      "sfx": "ding",
+      "transition": "cut"
+    },
+    {
+      "id": "s4",
+      "role": "development",
+      "type": "scene3d",
+      "model3d": "map_bra_size",
+      "narration": "Its land border is almost seventeen thousand kilometers long. And Brazil covers almost half of South America.",
+      "on_screen_text": "Almost half",
+      "highlight_words": [
+        "half"
+      ],
+      "sfx": "whoosh",
+      "transition": "cut"
+    },
+    {
+      "id": "s5",
+      "role": "closing",
+      "type": "scene3d",
+      "model3d": "map_bra_outro",
+      "narration": "Does your country touch Brazil? Tell me in the comments.",
+      "on_screen_text": "Does yours?",
+      "highlight_words": [
+        "yours"
+      ],
+      "sfx": "none",
+      "transition": "cut"
+    }
+  ]
+}
