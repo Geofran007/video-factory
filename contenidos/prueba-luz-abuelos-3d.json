@@ -51,7 +51,7 @@
       "role": "development",
       "type": "scene3d",
       "model3d": "luz_travel",
-      "narration": "Es la estrella Polar. Queda lejísimos, y su luz tarda siglos en llegar a la Tierra.",
+      "narration": "Es la estrella Polar. Está muy lejos, y su luz tarda cientos de años en llegar.",
       "on_screen_text": "Un viaje larguísimo",
       "highlight_words": [
         "larguísimo"
@@ -64,7 +64,7 @@
       "role": "surprise",
       "type": "scene3d",
       "model3d": "luz_off",
-      "narration": "Entonces, si hoy se apagara, no te darías cuenta.",
+      "narration": "Entonces, si hoy se apagara, no lo notarías.",
       "on_screen_text": "¿Y si se apagara hoy?",
       "highlight_words": [
         "apagara"
@@ -103,10 +103,10 @@
       "role": "closing",
       "type": "scene3d",
       "model3d": "luz_hug",
-      "narration": "Dales hoy un abrazo muy fuerte.",
-      "on_screen_text": "Dales un abrazo",
+      "narration": "Abrázalos muy fuerte.",
+      "on_screen_text": "Abrázalos hoy",
       "highlight_words": [
-        "abrazo"
+        "Abrázalos"
       ],
       "sfx": "none",
       "transition": "fade"
