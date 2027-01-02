@@ -32,7 +32,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: false
-      max-parallel: 8
+      max-parallel: 12
       matrix:
         guion: ${{ fromJSON(needs.lista.outputs.guiones) }}
     steps:
@@ -69,9 +69,10 @@ jobs:
         env:
           GUION: ${{ matrix.guion }}
         run: |
-          python scripts/probar_voz.py "$GUION"
           echo "nombre=$(basename "$GUION" .json)" >> "$GITHUB_ENV"
+          python scripts/probar_voz.py "$GUION"
       - uses: actions/upload-artifact@v4
+        if: always() && env.nombre
         with:
           name: voz-${{ env.nombre }}
           path: |

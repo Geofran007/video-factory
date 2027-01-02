@@ -11,6 +11,7 @@ import argparse
 import difflib
 import json
 import re
+import subprocess
 import unicodedata
 from pathlib import Path
 
@@ -25,6 +26,17 @@ def differences(expected: str, heard: str) -> list[str]:
     a, b = words(expected), words(heard)
     ops = difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes()
     return [f"[{' '.join(a[i1:i2])}] -> [{' '.join(b[j1:j2])}]" for tag, i1, i2, j1, j2 in ops if tag != "equal"]
+
+
+def load_16k(path: Path):
+    """Audio mono a 16 kHz como espera whisper, leído con ffmpeg (sin depender de la versión de PyAV)."""
+    import numpy as np
+
+    from video_factory.core.media import binary
+
+    raw = subprocess.run([binary("ffmpeg"), "-v", "error", "-i", str(path), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, dtype=np.float32)
 
 
 def main() -> None:
@@ -49,9 +61,10 @@ def main() -> None:
     result = build_narration(content, tts, voice=args.voz, speed=1.0, audio_cfg=cfg.audio, work_dir=out / "partes")
     expected = " ".join(s.text for s in result.sentences)
     report = {"guion": str(args.guion), "duracion_s": round(result.duration, 1), "texto": expected, "modelos": {}}
+    audio = load_16k(result.path)
     for size in args.modelos.split(","):
         model = WhisperModel(size, device="cpu", compute_type="int8")
-        segments, _ = model.transcribe(str(result.path), language=content.language, beam_size=5,
+        segments, _ = model.transcribe(audio, language=content.language, beam_size=5,
                                        condition_on_previous_text=False)
         heard = " ".join(s.text.strip() for s in segments)
         report["modelos"][size] = {"oido": heard, "diferencias": differences(expected, heard)}
