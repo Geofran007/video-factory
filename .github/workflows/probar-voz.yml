@@ -8,6 +8,11 @@ on:
       guiones:
         description: "Guiones separados por espacios (vacío = todos los de contenidos/por-revisar)"
         default: ""
+      voz:
+        description: "Voz"
+        type: choice
+        options: [voz_zueria, voz_nino, voz_nino_grave]
+        default: voz_zueria
 
 permissions:
   contents: read
@@ -60,25 +65,34 @@ jobs:
           .venv-chatterbox/bin/python scripts/setup_chatterbox.py
       - name: Descifrar la voz de referencia
         env:
-          VOICE_PASSPHRASE: ${{ secrets.VOICE_PASSPHRASE }}
+          VOZ: ${{ inputs.voz }}
+          CLAVE: ${{ inputs.voz == 'voz_zueria' && secrets.VOICE_PASSPHRASE || secrets.VOICE_NINO_PASSPHRASE }}
         run: |
-          mkdir -p models/voz-zueria
+          case "$VOZ" in
+            voz_zueria) src=voces/voz-zueria.wav.gpg; dst=models/voz-zueria ;;
+            *)          src=voces/voz-nino.wav.gpg;   dst=models/voz-nino ;;
+          esac
+          mkdir -p "$dst"
           gpg --batch --quiet --pinentry-mode loopback --passphrase-fd 0 \
-            --output models/voz-zueria/referencia.wav --decrypt voces/voz-zueria.wav.gpg <<< "$VOICE_PASSPHRASE"
+            --output "$dst/referencia.wav" --decrypt "$src" <<< "$CLAVE"
+          if [ "$VOZ" = "voz_nino_grave" ]; then
+            ffmpeg -v error -i "$dst/referencia.wav" -af "asetrate=19049,aresample=24000" "$dst/referencia-grave.wav"
+          fi
       - name: Narrar y transcribir
         env:
           GUION: ${{ matrix.guion }}
+          VOZ: ${{ inputs.voz }}
         run: |
           echo "nombre=$(basename "$GUION" .json)" >> "$GITHUB_ENV"
-          python scripts/probar_voz.py "$GUION"
+          python scripts/probar_voz.py "$GUION" --voz "$VOZ"
       - uses: actions/upload-artifact@v4
         if: always() && env.nombre
         with:
-          name: voz-${{ env.nombre }}
+          name: ${{ inputs.voz }}-${{ env.nombre }}
           path: |
             output/voz/**/narration.wav
             output/voz/**/informe.json
           retention-days: 3
       - name: Borrar la voz descifrada
         if: always()
-        run: rm -f models/voz-zueria/referencia.wav
+        run: rm -rf models/voz-zueria models/voz-nino

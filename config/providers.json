@@ -74,6 +74,32 @@
         "cfg_weight": 0.5,
         "temperature": 0.8,
         "seed": 1234
+      },
+      "voz_nino": {
+        "engine": "chatterbox",
+        "model_dir": "models/chatterbox-es-latam",
+        "audio_prompt": "models/voz-nino/referencia.wav",
+        "label": "Voz de niño (propia) · en prueba",
+        "license": "Voz propia del autor",
+        "attribution": null,
+        "exaggeration": 0.5,
+        "tempo": 1.0,
+        "cfg_weight": 0.5,
+        "temperature": 0.8,
+        "seed": 1234
+      },
+      "voz_nino_grave": {
+        "engine": "chatterbox",
+        "model_dir": "models/chatterbox-es-latam",
+        "audio_prompt": "models/voz-nino/referencia-grave.wav",
+        "label": "Voz de niño (propia), referencia 4 semitonos más grave · en prueba",
+        "license": "Voz propia del autor",
+        "attribution": null,
+        "exaggeration": 0.5,
+        "tempo": 1.0,
+        "cfg_weight": 0.5,
+        "temperature": 0.8,
+        "seed": 1234
       }
     }
   },
